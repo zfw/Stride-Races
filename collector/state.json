@@ -8,7 +8,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "e8b8aada1ac2275ffda92a05",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "904b50575b79ece9f4c16333"
         },
         "sig": "3249c93287f2714df45962e7"
       },
@@ -19,8 +21,10 @@
         "previous": {
           "close": "5a13f6cac6e6dc9b3aeeb73c",
           "day": "d221c5e90ca9792976346967",
+          "detail": "e90017e16b7e296355740db8",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "4a02548e583b98db75533c8c"
         },
         "sig": "acd3b7b84846c55f68e62daf"
       },
@@ -30,7 +34,9 @@
         ],
         "previous": {
           "day": "0fca2ec2472b325328663fe2",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "c21d83116c7b7396977e5c49",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "344bef7fc0705677afc5006a"
         },
         "sig": "dd32885002509ac17672927a"
       },
@@ -40,7 +46,9 @@
         ],
         "previous": {
           "day": "17f20002e19ffd5233dd17d5",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "04cd39934e6f76f35a950d06",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "90ca99b4402a60045ace3e10"
         },
         "sig": "1ec90a274eb1f198a3fa232e"
       },
@@ -51,9 +59,11 @@
         "previous": {
           "close": "80341b0b927da5fd980608b3",
           "day": "f460a9f2e45d5582db4b6431",
+          "detail": "5851c4d07745fea269e7bceb",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "a0b1cdbdb8c27c2d034010c6"
+          "open": "a0b1cdbdb8c27c2d034010c6",
+          "race": "1174a63f293ba1e3c0ac0679"
         },
         "sig": "463878d69e3051879b5f1c1a"
       },
@@ -63,7 +73,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "747781ae40cda06d037a9f74",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "bc4e4694b25250aa6eef7298"
         },
         "sig": "820ed35d03b75d75a19304e2"
       },
@@ -73,7 +85,9 @@
         ],
         "previous": {
           "day": "3f028dffd2e1d39212732567",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "10aa607b813d363468fb13d5",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "b8418f7512f569bed387b9eb"
         },
         "sig": "4872a431e2906723e64f3256"
       },
@@ -83,7 +97,9 @@
         ],
         "previous": {
           "day": "cf2ce1ec7788fa465bed595b",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "5774d11dbf97f9deb978714e",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "ce5d36eaf3d3a64c48637b8f"
         },
         "sig": "8c40f13fab12cf150885a04b"
       },
@@ -93,7 +109,9 @@
         ],
         "previous": {
           "day": "74150891b8b01a7c3f590c9f",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "84d4743934943a4c7c5be429",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "8ac70dfe733d1d228362032f"
         },
         "sig": "fa97fcace08ffcbba7a9f959"
       },
@@ -103,7 +121,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "f22fd9a4ef823ce4298b2f2b",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "b85766bb44ba17ad27acdb6c"
         },
         "sig": "f20c17ffe4d776b4c4cb6307"
       },
@@ -114,7 +134,9 @@
         "previous": {
           "close": "35a51470b62f4afb312f9bda",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "06382c97018ea1ddd927f3ea",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "d512fc0e6683efc72a66384d"
         },
         "sig": "4840f467d1c6312e24e93152"
       },
@@ -124,7 +146,9 @@
         ],
         "previous": {
           "day": "8b6fb02ab95d766646053ea5",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "4e66cae43bec0202130c8a76",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "1fd75d8c98123a0b23897386"
         },
         "sig": "dcb08ee18379d31ae90867b7"
       },
@@ -134,7 +158,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "456d56589136c64377151508",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "1cead1ca34dc546fd8a3f59c"
         },
         "sig": "cf8b6480c2a1e22dd4da5125"
       },
@@ -145,7 +171,9 @@
         "previous": {
           "close": "18f0fc2de438214bbc744727",
           "day": "f2d4dba171ea9dff1008e8ee",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "285a09554a9bc671199dd2cb",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "d6072636d83b0a7cb807a1a4"
         },
         "sig": "78640e648011720f66111c54"
       },
@@ -156,8 +184,10 @@
         "previous": {
           "close": "bd59270615f1a5a4d024071a",
           "day": "17f20002e19ffd5233dd17d5",
+          "detail": "c9c47388064e9f136ca6abdd",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "ac665108723e720c8f5a4f5e"
         },
         "sig": "91eded1b1f8615f712847c8b"
       },
@@ -168,9 +198,11 @@
         "previous": {
           "close": "35a51470b62f4afb312f9bda",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "36deef2fcd6740c74be5d623",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "41e02517bd3cb9c6cbec7e95"
+          "open": "41e02517bd3cb9c6cbec7e95",
+          "race": "1c02885e8985077e0005f2eb"
         },
         "sig": "32189a4cd9da03855d06f51f"
       },
@@ -180,7 +212,9 @@
         ],
         "previous": {
           "day": "1e04780192a5d6a9f791fcc7",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "8676ff649a60d9e59b4eebc7",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "a72021fe3238adccf0c80ac7"
         },
         "sig": "813612db9e128cc595306370"
       },
@@ -191,9 +225,11 @@
         "previous": {
           "close": "89606cdf77ad60131cabecf4",
           "day": "f460a9f2e45d5582db4b6431",
+          "detail": "a67908bada76fb93a1905f7c",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "d766135bba10a0da5a8b9799"
+          "open": "d766135bba10a0da5a8b9799",
+          "race": "ce2e7a756b03723bbef49e23"
         },
         "sig": "4b73d4c0d72d5a65e4d7a1b6"
       },
@@ -203,7 +239,9 @@
         ],
         "previous": {
           "day": "6046ba0f0f97aba951c80ad2",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "2388a693d9038e2b34a845d2",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "4452a1b9ad29c4767b89ed10"
         },
         "sig": "2cc4799d6cc472e273c4a526"
       },
@@ -213,7 +251,9 @@
         ],
         "previous": {
           "day": "229ea911cc4d7b04434b5a03",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "32dab4d8fd593c8382bb08e6",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "1d5b3d7c3bca592407b7ccfa"
         },
         "sig": "97794299383d6ab7fa3bf312"
       },
@@ -223,7 +263,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "19cff6996635cee65006f83c",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "65ba95f71e83b228e897627e"
         },
         "sig": "d1cac059206e4ae5c78bf440"
       },
@@ -234,9 +276,11 @@
         "previous": {
           "close": "3af714c68b37648fc58d03c3",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "00d24d253a65329164de5cbd",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "54beaccf566430cfa917de5f"
+          "open": "54beaccf566430cfa917de5f",
+          "race": "9964b2feab3e4982243206c7"
         },
         "sig": "fc8ea0e7645db302a8492c5b"
       },
@@ -247,8 +291,10 @@
         "previous": {
           "close": "184b91b5f4ad4a3fc66f856e",
           "day": "e14ca82c376575603e25d91c",
+          "detail": "e68916bb5aec1e2f9a6c9a68",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "58de14ab3e1b418e663dc980"
         },
         "sig": "3771b98c10c7124b74d16fcf"
       },
@@ -259,8 +305,10 @@
         "previous": {
           "close": "184b91b5f4ad4a3fc66f856e",
           "day": "cf2ce1ec7788fa465bed595b",
+          "detail": "5da7c9a9c98d6e208de951cc",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "002333f57cfa4ef1251bb7e8"
         },
         "sig": "4c5e6332cb172eb66bb92dfb"
       },
@@ -270,7 +318,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "ba3a68019cca1c887e8c4c8e",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "07905a37abbff2ce480b62c0"
         },
         "sig": "adfaac34a0858b15e6ba4c83"
       },
@@ -280,7 +330,9 @@
         ],
         "previous": {
           "day": "74150891b8b01a7c3f590c9f",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "47079408b6872c9fa93ae606",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "d919ea754d6b25ce24f77bbf"
         },
         "sig": "ee99d521036d2ccfcf2c9c4f"
       },
@@ -291,9 +343,11 @@
         "previous": {
           "close": "5a13f6cac6e6dc9b3aeeb73c",
           "day": "8b6fb02ab95d766646053ea5",
+          "detail": "fb10129ec324e9bdee2ed07c",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "3af714c68b37648fc58d03c3"
+          "open": "3af714c68b37648fc58d03c3",
+          "race": "0d2d703b8884eacdd836b07e"
         },
         "sig": "4cda3e4791ad18b8fec0e0ec"
       },
@@ -303,7 +357,9 @@
         ],
         "previous": {
           "day": "3f028dffd2e1d39212732567",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "71ad82387bfe4e1f2c535768",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "744ff814abe04003d98ea364"
         },
         "sig": "e489b211226b07d966d2b7fc"
       },
@@ -313,7 +369,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "642d5378c20b2c789f38b1f8",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "6458a74bd60ae51c8b604046"
         },
         "sig": "30d3fc266a1a702e1f6cbbea"
       },
@@ -324,8 +382,10 @@
         "previous": {
           "close": "1e4498179dba66872eab4e14",
           "day": "b8e23573a1bbcd8665ddfde5",
+          "detail": "208b8280c7e95c6fe68d99d6",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "c7d75abb9aa12362235b2e23"
         },
         "sig": "8e602904a08f3e649c9106a1"
       },
@@ -335,7 +395,9 @@
         ],
         "previous": {
           "day": "e1011fc620f9badd73e287b2",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "959eb955a0cb490dc07058ea",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "8c235d6ed1d222658633716c"
         },
         "sig": "d1f5fa9a6accfb7da2a87cb6"
       },
@@ -346,7 +408,9 @@
         "previous": {
           "close": "472c77180a6ef8bd8318052c",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "7565cc3a9f897f95fa2de0be",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "238591983e917a27516bb4ae"
         },
         "sig": "3bd1a5dd9be4b9f6d7105c73"
       },
@@ -356,7 +420,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "ea4dcbba9bfe56951800c5e8",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "fd88c5d9b6feb19038f99761"
         },
         "sig": "9499a0fa62019d453f945a60"
       },
@@ -367,7 +433,9 @@
         "previous": {
           "close": "184b91b5f4ad4a3fc66f856e",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "285a09554a9bc671199dd2cb",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "a34f64bbb2f2f3829aacfeab"
         },
         "sig": "578e28d1e5ca6a1b1bdd5bba"
       },
@@ -377,7 +445,9 @@
         ],
         "previous": {
           "day": "0b81b06321824b3df6bd3ed9",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "7a6cbc224253f1bd20bf5e4a",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "396ed56dc967a6eef869f97d"
         },
         "sig": "007ef18e0a98a88e6d0c1abb"
       },
@@ -387,7 +457,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "2f81c217d7246c36c937e255",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "8740fcd9415225a741c42c3c"
         },
         "sig": "6edea028a7d765ddbe8c4279"
       },
@@ -397,7 +469,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "7f83b1b0c20c70505f390f4b",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "d8bf309f21bbe2915cd4a95d"
         },
         "sig": "f844732245e9f5812eb3c272"
       },
@@ -407,7 +481,9 @@
         ],
         "previous": {
           "day": "51e07541511929efdb1fb2b7",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "3bfc0abfa54199e4a17b56c8",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "a22a35057f93b581efcc2e89"
         },
         "sig": "654be22cf2f9cca5949e6e6b"
       },
@@ -417,7 +493,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "bb1372696bc8ef87014d2316",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "936a1704ad556b9fee7b014e"
         },
         "sig": "419bd0d47d5ebc7fef66def2"
       },
@@ -427,7 +505,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "233669c14b490905f4afdfb3",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "5ea6c520ca49dcfe3cbf68eb"
         },
         "sig": "c1487cf3e1cf5f05461b1e58"
       },
@@ -437,7 +517,9 @@
         ],
         "previous": {
           "day": "51e07541511929efdb1fb2b7",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "12b5fbea9badde1ee9d84caa",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "151f46fbaebe47885f533843"
         },
         "sig": "d7186324ef9120f5d9f5b293"
       },
@@ -447,7 +529,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "548330e53a18a94ca840c4a2",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "0679fe4bccd3276ca0a26c6f"
         },
         "sig": "615c3aa071f9617a3dfc2886"
       },
@@ -457,7 +541,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "204ea098e3b60a9ae9653b0c",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "77745f4ceb43ead4572faaa0"
         },
         "sig": "497c5f0061807473b1fb1aff"
       },
@@ -468,8 +554,10 @@
         "previous": {
           "close": "3bab053883f4fab10889524c",
           "day": "d221c5e90ca9792976346967",
+          "detail": "192b8aed2e3ff78c2ad7c35a",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "1f6800bab10b63685095d9f4"
         },
         "sig": "d821b89282f31791a57ef921"
       },
@@ -479,7 +567,9 @@
         ],
         "previous": {
           "day": "9696085d55ac3299046100b7",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "d94058e6eeadc6124f868605",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "6b6afc2adcd4454ff995e75e"
         },
         "sig": "0f874aeb49ab3d21134740c1"
       },
@@ -490,9 +580,11 @@
         "previous": {
           "close": "aaa1ba21885c95fb6d5ead0e",
           "day": "0bddb1d999f0a56711c48c76",
+          "detail": "9b540a723a36afb939497e3a",
           "groups": "88ede2ec52f1742e2d58f705",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "5ba684addec9ee8b3a0ebc4e"
+          "open": "5ba684addec9ee8b3a0ebc4e",
+          "race": "919e70d7aa72f45d609e0c67"
         },
         "sig": "995f612c7d35b5dfe4dbaa4f"
       },
@@ -502,7 +594,9 @@
         ],
         "previous": {
           "day": "66d27a8e846e153d9fccc482",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "c181d9b348e44eea5beaa063",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "1fcc7410262ccfbb63bf9d13"
         },
         "sig": "8ef4affdb626d443ac9dbf20"
       },
@@ -512,7 +606,9 @@
         ],
         "previous": {
           "day": "74150891b8b01a7c3f590c9f",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "f8801f14b2fd91950f2d658a",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "22f57594c60abd1d694ddf45"
         },
         "sig": "ca0ab9dfb3630f704b010f44"
       },
@@ -523,9 +619,11 @@
         "previous": {
           "close": "8816706d49597fea8300de8e",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "3df77f3b48c9ebf4832fd2c9",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "4ac8a726c75e6345683a77b6"
+          "open": "4ac8a726c75e6345683a77b6",
+          "race": "d17cbb4cd31788637c3b4688"
         },
         "sig": "bfa44ebdfd38150b31b4b3ec"
       },
@@ -535,7 +633,9 @@
         ],
         "previous": {
           "day": "fdeac215e29c7bcde10c4ad0",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "a2df5cff770902826f1e7e84",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "15d5dfedf1d0731dc6f421d5"
         },
         "sig": "1ba4c047a19044719bea5000"
       },
@@ -546,8 +646,10 @@
         "previous": {
           "close": "5101853db8ede43ce7cf9250",
           "day": "f460a9f2e45d5582db4b6431",
+          "detail": "76af8f13d9e3e25270ff98cb",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "4ba011e2c34eae2b63b20d94"
         },
         "sig": "46cccf4d5dc027a42ac97133"
       },
@@ -558,7 +660,9 @@
         "previous": {
           "close": "35a51470b62f4afb312f9bda",
           "day": "82e52215e20721d7ba16a09e",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "9b6e048fb93ce31c2df48c94",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "6eaeff32173ce952d7430074"
         },
         "sig": "cf7f360d37cef41d5fd1c47b"
       },
@@ -568,7 +672,9 @@
         ],
         "previous": {
           "day": "cf2ce1ec7788fa465bed595b",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "2f1322c173aab529605d4ad1",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "5874e6c3feeab6b528f217dc"
         },
         "sig": "9f1298d69069c5950a40df8e"
       },
@@ -579,7 +685,9 @@
         "previous": {
           "close": "5101853db8ede43ce7cf9250",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "29e2281e13dccfb8a9e88ff7",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f2f1a84aba31bb421f5d4ba4"
         },
         "sig": "b49252e23fd23eaad0ad48d8"
       },
@@ -590,8 +698,10 @@
         "previous": {
           "close": "66d0a7cde956824eb0e7bc13",
           "day": "bbcb097b69901c46c5a5e711",
+          "detail": "99f9026dbce66345d7b79fef",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "d3b8e862889cea6b51de1e1b"
         },
         "sig": "aae21e3f75834ea58fe91739"
       },
@@ -602,7 +712,9 @@
         "previous": {
           "close": "8566746d8f45824983aa0068",
           "day": "9b073ef17f00199e1a8c56b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "285a09554a9bc671199dd2cb",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "6cd2af218817e3fd87aa14d3"
         },
         "sig": "74cdcc562398cfe2aa6baced"
       },
@@ -613,9 +725,11 @@
         "previous": {
           "close": "ba843d9df7b2a0fac3b44b84",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "ba907e83cb0cde90c280a34d",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "74122a028d6e79f6d8e0e1c7"
+          "open": "74122a028d6e79f6d8e0e1c7",
+          "race": "c020380908b1f12f0a05ce18"
         },
         "sig": "c8bf3888656c1f24164c3bd7"
       },
@@ -626,8 +740,10 @@
         "previous": {
           "close": "7da48cf4d041a85e72517231",
           "day": "e14ca82c376575603e25d91c",
+          "detail": "fc81f7924381453ceecf61f7",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "07d068e1cf439f0834d62c2b"
         },
         "sig": "734515b61adc51b63a1e6582"
       },
@@ -637,7 +753,9 @@
         ],
         "previous": {
           "day": "e1011fc620f9badd73e287b2",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "3b44f3212e2bb928abe28da1",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "c2ff17bad37443cb19fe98b3"
         },
         "sig": "bec69891fa1ac8833e1a8d3f"
       },
@@ -647,7 +765,9 @@
         ],
         "previous": {
           "day": "ac903d9ab9615ef1b4e0b261",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "507ddf4d0fbc3591992b7694",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "4b282efbeb89cb9390c114cd"
         },
         "sig": "7dddd4a4d0dd6cf9e60bde77"
       },
@@ -657,7 +777,9 @@
         ],
         "previous": {
           "day": "ac903d9ab9615ef1b4e0b261",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "097c54a655b886348e8baacc",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "2bb9dc25f601d5608c957834"
         },
         "sig": "dc9266ab5b6a300d8c401a3e"
       },
@@ -667,7 +789,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "11ec30396e0c30c227d8e120",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "a9984690b94af865c35cfb8f"
         },
         "sig": "6b7d38ef887ceae6f1723d71"
       },
@@ -677,7 +801,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "aa0d9e47d093cf9df1f109e4",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "60dd6501e0d1d7828d33d7cd"
         },
         "sig": "89466501a2195dc03355834c"
       },
@@ -687,7 +813,9 @@
         ],
         "previous": {
           "day": "9ae0c180a72f108af66ac1cb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "ea3c601cb70b689b2a29a63f",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "f162bfaf5ed46d5434eebded"
         },
         "sig": "40bd6d74b3bfdb1b789e19dc"
       },
@@ -697,7 +825,9 @@
         ],
         "previous": {
           "day": "9ae0c180a72f108af66ac1cb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "7cf9b641c1246d8b6c166242",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "9c25962322d3ff9ffe382e11"
         },
         "sig": "a7b7a7d6aedd85f494223c72"
       },
@@ -707,7 +837,9 @@
         ],
         "previous": {
           "day": "0fca2ec2472b325328663fe2",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "bb58ed59b2a5a41f18d910bf",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "42fbf12b50e34f9f926a117b"
         },
         "sig": "1c24401c56c3daa4d6edd391"
       },
@@ -717,7 +849,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "9f5fec832bc1bc35aa59956d",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "b4b314b9292d17787eed0c84"
         },
         "sig": "5e7e1e578519336d5ef22ef2"
       },
@@ -727,7 +861,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "d51fd09e419f9dfbcb980b10",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "130fda302fc92eb6656aec86"
         },
         "sig": "935dee61ea12077456aa6f52"
       },
@@ -737,7 +873,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "1ad005956ce8e41d875948d3",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "70334f4d5e8987b8da900c6e"
         },
         "sig": "7c33e0317b001dcb29bb734e"
       },
@@ -747,7 +885,9 @@
         ],
         "previous": {
           "day": "7a2023da4e84d6c96b7fee2d",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "f4b91b4879334fa4a6c774bc",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "4f746274c50cba96c1105013"
         },
         "sig": "f79fcb09619a13ff9d736da4"
       },
@@ -757,7 +897,9 @@
         ],
         "previous": {
           "day": "23bd9f67a02272ecd9ad06ac",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "116b4a3d84118a361956a295",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "ee19e1769035c780a788c8af"
         },
         "sig": "c62e35e2cb4c07905259b107"
       },
@@ -767,7 +909,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "b0f4aa61b99b5f07c87d1e28",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "7bfe133ea1f315b40e9c9ff0"
         },
         "sig": "2b5575eba2e81075755a1f42"
       },
@@ -777,7 +921,9 @@
         ],
         "previous": {
           "day": "7a2023da4e84d6c96b7fee2d",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "c3947d53fd0480583dc9022b",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "9376e2a93db42e2e8be35a2e"
         },
         "sig": "15f687bf3280736224617691"
       },
@@ -787,7 +933,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "a2c6b489b44948b017f31aec",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "9b50f21e62b72f8459aae9cd"
         },
         "sig": "421db7115960808e0b5e6e6e"
       },
@@ -797,7 +945,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "650b1ff1ea4e0754787e8ee3",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "b9dd44cb4d3f0e2c77bd9591"
         },
         "sig": "ea1f02b07bdd8b034f2b133b"
       },
@@ -807,7 +957,9 @@
         ],
         "previous": {
           "day": "fc418826c615fbe85542f5dc",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "bd30af55515faccc136cfa72",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "692ef0162e3791dd437ab23a"
         },
         "sig": "9c02f60c6bd064f2a418bb25"
       },
@@ -817,7 +969,9 @@
         ],
         "previous": {
           "day": "9ae0c180a72f108af66ac1cb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "11363f4343f4f29f3bf65040",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "d74424c4ea5f51d0b90aa1ee"
         },
         "sig": "8bf8a69d0da0e9cb6f57e950"
       },
@@ -827,7 +981,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "3d538219bb22e35c4a9f2e90",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "04c7f88031f3c5e543f77b78"
         },
         "sig": "1b9b7189d5c03a6544acf297"
       },
@@ -837,7 +993,9 @@
         ],
         "previous": {
           "day": "cf2ce1ec7788fa465bed595b",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "63b813e19e01cce1f5686f83",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "82ffbaa5fdfed7af4b2740b6"
         },
         "sig": "dfb0e217b44abf71afc864f3"
       },
@@ -848,7 +1006,9 @@
         "previous": {
           "close": "a5d737211e917879a8d0e202",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "872c97ff3e89f74af741b041",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "a37e84034a4ce6754b6d8a94"
         },
         "sig": "c50373a6d537797e015c0bc8"
       },
@@ -859,9 +1019,11 @@
         "previous": {
           "close": "467f66232836f38654327783",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "d7b8efe1aba4db1f221eafa4",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "74530bc6f70ba52e38ae9be8"
+          "open": "74530bc6f70ba52e38ae9be8",
+          "race": "fd53e611490a1a1963bd7f2f"
         },
         "sig": "5a8f2d2a614972c4a3f32a0b"
       },
@@ -871,7 +1033,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "b8fc30e01410e3a111765166",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "edcd8cf2135c70c045bef0cc"
         },
         "sig": "82950ca73d745f4c3e168efa"
       },
@@ -881,7 +1045,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "a0fa64bd89ec3c2e7868e6cf",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "63b7ce1c0efc7d11e0a1b0c2"
         },
         "sig": "9d9ebe4637682ce1ae33816e"
       },
@@ -892,9 +1058,11 @@
         "previous": {
           "close": "76ad06b55d5b721383ffc76f",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "8ffbc0fb3facda1800eb20b7",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "5101853db8ede43ce7cf9250"
+          "open": "5101853db8ede43ce7cf9250",
+          "race": "182aa4b598c4ca862452e2b5"
         },
         "sig": "b0acdf8723c6ee48629029ac"
       },
@@ -904,7 +1072,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "7d3ca3475b025782a912831d",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "4c155418e528a0d8e637b650"
         },
         "sig": "fad9cc82f51385d5c5794b01"
       },
@@ -914,7 +1084,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "5ea8e145c42982b4f7f1296f",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "c63ee5b0bdd4667fecff3788"
         },
         "sig": "e72f3c43fdd1215bc72af776"
       },
@@ -924,7 +1096,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "ff3f6e9a268523ca745150d9",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "40887ba895d4cc470c5baf44"
         },
         "sig": "b8cb0df6a3a9fd61f3557047"
       },
@@ -935,9 +1109,11 @@
         "previous": {
           "close": "dbdfc7995b4495745a282ae9",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "00ff88ab14147a92faf77ba9",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "41e02517bd3cb9c6cbec7e95"
+          "open": "41e02517bd3cb9c6cbec7e95",
+          "race": "5206a8aac9d004d91736348f"
         },
         "sig": "1a629686417f4f94c0006881"
       },
@@ -947,7 +1123,9 @@
         ],
         "previous": {
           "day": "622298e3a8fe0fd104b99566",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "e8b78ec5e61655108dabd68b",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "e5d6177088817fb822cd8d1e"
         },
         "sig": "bc7f7d9b00d7536bb1d61ddc"
       },
@@ -957,7 +1135,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "f2a21cfca48d3197daf0d367",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "e53a0e4493a3273d9e4ce641"
         },
         "sig": "6508dfde33d3467bd5fe6501"
       },
@@ -967,7 +1147,9 @@
         ],
         "previous": {
           "day": "7291c654c58e511e48c6b092",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "b886e658359409f6f13b6cac",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "8b655196f46d3007b1c9d116"
         },
         "sig": "fb33ede88186d609b6b5834b"
       },
@@ -977,7 +1159,9 @@
         ],
         "previous": {
           "day": "fdeac215e29c7bcde10c4ad0",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "842285e239e7a38babe7fa78",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "80e794b8217280350b4877a4"
         },
         "sig": "2fefd79511e0d04c0c005314"
       },
@@ -988,9 +1172,11 @@
         "previous": {
           "close": "184b91b5f4ad4a3fc66f856e",
           "day": "c985f5b58b2c1c3094b7b9fb",
+          "detail": "f3b343d24cb65c4fc7c7f8c2",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "ae5dafabcefca91a5791a8ab"
+          "open": "ae5dafabcefca91a5791a8ab",
+          "race": "83af390ee76f523dee410087"
         },
         "sig": "5f36149e4a8209f6085582d6"
       },
@@ -1001,7 +1187,9 @@
         "previous": {
           "close": "3af714c68b37648fc58d03c3",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "467ba68c11041317ac081874",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "ded0db66116a80a5782ea544"
         },
         "sig": "a3a7a1d144452c48de8aee7d"
       },
@@ -1011,7 +1199,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "0188aeb6502349df9ce336fd",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "ca4be2e2c236c6c931e70004"
         },
         "sig": "aed7035353b3152a274cb317"
       },
@@ -1021,7 +1211,9 @@
         ],
         "previous": {
           "day": "dae2b4f49165fddf7aa58322",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "0a68875a149489df229d877e",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "18bb6b296c0cc890ebded7e3"
         },
         "sig": "e14ffe1333971de4fe077d22"
       },
@@ -1032,7 +1224,9 @@
         "previous": {
           "close": "06d6965d7851a0fb7a3e6a55",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "ae342daac7febf498c5a0e33",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "77dc3dd4fbe52729eb5940bf"
         },
         "sig": "e8639a63673af8e269b12f6b"
       },
@@ -1043,8 +1237,10 @@
         "previous": {
           "close": "fedbc833a529d5951377d3b5",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "500840abf912fedcdcf0a42e",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "85cae25f24d43cf0056388c5"
         },
         "sig": "e2f0b34e89b5d735dced0f5a"
       },
@@ -1054,7 +1250,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "1ea16d9e9e1fae8d8cc71801",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "9adafd4d09b3cfc702dd627f"
         },
         "sig": "6c073cd11d259f78f989245a"
       },
@@ -1064,7 +1262,9 @@
         ],
         "previous": {
           "day": "9696085d55ac3299046100b7",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "1200bd4d5dbf083f5bfc6359",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "3be61c447e940e4205bd5328"
         },
         "sig": "199ad1f17ac1e3c9c18a2297"
       },
@@ -1075,9 +1275,11 @@
         "previous": {
           "close": "89606cdf77ad60131cabecf4",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "f354bce9755759d2829a68ab",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "d766135bba10a0da5a8b9799"
+          "open": "d766135bba10a0da5a8b9799",
+          "race": "761b265387edeae6b4d29854"
         },
         "sig": "f3f0f17fe03e5ef7577f4f65"
       },
@@ -1088,9 +1290,11 @@
         "previous": {
           "close": "3af714c68b37648fc58d03c3",
           "day": "74150891b8b01a7c3f590c9f",
+          "detail": "743bf2ce3f8a8d42da250f28",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "2d859f25578d6a5f8341153c"
+          "open": "2d859f25578d6a5f8341153c",
+          "race": "82f7dda384f7c0244204ed52"
         },
         "sig": "fc66e128faf4ef647bdb3091"
       },
@@ -1100,7 +1304,9 @@
         ],
         "previous": {
           "day": "4f8a6667a5dc3c2afb5b0708",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "e6209af9639942669ca9e478",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "41294420d476b56a8e71469a"
         },
         "sig": "98cc2c66c405ddf6a17fb229"
       },
@@ -1110,7 +1316,9 @@
         ],
         "previous": {
           "day": "17f20002e19ffd5233dd17d5",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "2388a693d9038e2b34a845d2",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "c9c5a54882f695aee447c302"
         },
         "sig": "798ba9ef22a857d036e91327"
       },
@@ -1120,7 +1328,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "d5012b0973b21c065022729a",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "31229935a6bcfba6fbd70768"
         },
         "sig": "d583b5a066381e498d3a8fb5"
       },
@@ -1130,7 +1340,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "de23a8919bb6bf75c47ab7ef",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "e20c8bbf8a18f6c3c7f48ecb"
         },
         "sig": "bc30193ac2f8db0a5d6845d9"
       },
@@ -1140,7 +1352,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "17564c35ee77cb7c63a43bf3",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "f8e99e4fa94eb17448ede03c"
         },
         "sig": "5a8e79e3bb98cf8890b0c83d"
       },
@@ -1150,7 +1364,9 @@
         ],
         "previous": {
           "day": "abb4cdbeab9267da181f431f",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "6af64852157e229c086ce578",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "c8b94b9551c4bf4a87196909"
         },
         "sig": "31ce88f0c1cf7969cfb85eac"
       },
@@ -1160,7 +1376,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "a7a74f22933878e1b19eb218",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "3744b68c09366ce0a6beba42"
         },
         "sig": "452670c738bd06d52cf821f6"
       },
@@ -1170,7 +1388,9 @@
         ],
         "previous": {
           "day": "cf2ce1ec7788fa465bed595b",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "fb0440c35183224e46e2c4ef",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "0a9a3fcfc93d0c1ac20d6d0d"
         },
         "sig": "fe5ce83043f17ebb75c834bf"
       },
@@ -1180,7 +1400,9 @@
         ],
         "previous": {
           "day": "827043941c7d48df57f2e3eb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "617d35aed68c7c2d8fcf115c",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "76db47a7a449c7ec19c48091"
         },
         "sig": "0d900202bde8d0a2d6ffbe9a"
       },
@@ -1190,7 +1412,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "5cbaf8ddba26461b028b2966",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "fe002b6dee090b8557d3c5ff"
         },
         "sig": "958390a5bc3f8809af3cff3b"
       },
@@ -1200,7 +1424,9 @@
         ],
         "previous": {
           "day": "5a13f6cac6e6dc9b3aeeb73c",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "cddb6d1f240106d7db120858",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "2f8bd45e7fe82616952fe8be"
         },
         "sig": "d23af441665fb20cd5627092"
       },
@@ -1210,7 +1436,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "7eaf9d42aecb93c85480a1a8",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "612344f893d603b1a4fc9a47"
         },
         "sig": "c4e15e6c9eb1429966b848f1"
       },
@@ -1220,7 +1448,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "579b7cb35bd724bcbb878a53",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "2532afc48a3450745096f843"
         },
         "sig": "1bcaf2e4e2c5254167a1fc3c"
       },
@@ -1230,7 +1460,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "ee651ec9494ba44793b2316f",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "815b3fdabf47d28e1ec961d3"
         },
         "sig": "985ac635e17d1af7408e6c98"
       },
@@ -1240,7 +1472,9 @@
         ],
         "previous": {
           "day": "abb4cdbeab9267da181f431f",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "af6cd0e81a268769156cfb25",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "00238f52d396ef7673b8a3de"
         },
         "sig": "ff0fc1af2037efc629bab5c4"
       },
@@ -1251,7 +1485,9 @@
         "previous": {
           "close": "1fd3e395b647d2dc8c45dedc",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "d25c8d494e46cb142a23cebb",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "ccfdf3fc63d1a96681a8de4e"
         },
         "sig": "968d93f98727024836183b68"
       },
@@ -1261,7 +1497,9 @@
         ],
         "previous": {
           "day": "8301b1d89bdbedb283e1d2fd",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "8b7f441b089fa02cc5181462",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "c85ef3b5b5f81eb1f5936a94"
         },
         "sig": "6e727a533ec181cf19c78040"
       },
@@ -1271,7 +1509,9 @@
         ],
         "previous": {
           "day": "9696085d55ac3299046100b7",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "02dd46133ccc4fc6cdd3003b",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "c3a8c862926cfe114724348a"
         },
         "sig": "34a4981c8bd62a077e2e7541"
       },
@@ -1281,7 +1521,9 @@
         ],
         "previous": {
           "day": "7a2023da4e84d6c96b7fee2d",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "418901fb04d1f0561dbb6914",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "768305f0c0ab617e63ab06d4"
         },
         "sig": "316cdd6e5cd882b165b6f9c5"
       },
@@ -1292,8 +1534,10 @@
         "previous": {
           "close": "6a2f8d331876354a82333eb2",
           "day": "76ad06b55d5b721383ffc76f",
+          "detail": "f8198c4fbf6375c34afa4e31",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "8d1ca6d2dbc11028e25cbecc"
         },
         "sig": "db30b072c6e644a76e2769d7"
       },
@@ -1303,7 +1547,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "1d89061adcd01f720ff3e511",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "a62dea6fe2ce7010bcc45b4d"
         },
         "sig": "d7261cccaf17d005a7c8b5fd"
       },
@@ -1314,8 +1560,10 @@
         "previous": {
           "close": "3af714c68b37648fc58d03c3",
           "day": "74150891b8b01a7c3f590c9f",
+          "detail": "636ae946cc2a81c552665724",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "6106a135e9ca78611ec6c172"
         },
         "sig": "64670cff3b8551b2e953caf2"
       },
@@ -1325,7 +1573,9 @@
         ],
         "previous": {
           "day": "abb4cdbeab9267da181f431f",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "a3119e4b87e088684e1b5e79",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "0a5fa968c83a4c2e1ef21294"
         },
         "sig": "d60ae93e5318ce9b35a8793d"
       },
@@ -1336,7 +1586,9 @@
         "previous": {
           "close": "9accca024e6cdc5ccdf47939",
           "day": "76ad06b55d5b721383ffc76f",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "403ce238b8368557d6bd1f99",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "66ffead02d90adb9caf36a25"
         },
         "sig": "f8564f55b1141d61570cd406"
       },
@@ -1347,9 +1599,11 @@
         "previous": {
           "close": "184b91b5f4ad4a3fc66f856e",
           "day": "74150891b8b01a7c3f590c9f",
+          "detail": "2a1c45b18b6d0451e2bfc726",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "e2b2cc48ec85f40ce6570205"
+          "open": "e2b2cc48ec85f40ce6570205",
+          "race": "6a673f84f8c41470c0d7dda4"
         },
         "sig": "3a749e8627208f24931d2aae"
       },
@@ -1360,9 +1614,11 @@
         "previous": {
           "close": "ff71211757c32e76daeb2a68",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "efb51699c996f88ef6c265f1",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "4855da9e02f22234c1cad4f2"
+          "open": "4855da9e02f22234c1cad4f2",
+          "race": "59d48eb8a5530331deaf17b3"
         },
         "sig": "643016ef7cc108cd40238a34"
       },
@@ -1372,7 +1628,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "6c2ed5105396056169b43c60",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "e6d83278a57f511cc2168749"
         },
         "sig": "6a74785ecccfb0f054e7abd0"
       },
@@ -1382,7 +1640,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "a13fd12b8d52a285118f92c8",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "a978365f7110bb72b39dbdce"
         },
         "sig": "fe3e0a52450752b12d21db03"
       },
@@ -1392,7 +1652,9 @@
         ],
         "previous": {
           "day": "3f028dffd2e1d39212732567",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "e109e5eb6d108ae616916556",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "5dd94945235ece36dedb1405"
         },
         "sig": "1c161749c2fa102c210cd433"
       },
@@ -1402,7 +1664,9 @@
         ],
         "previous": {
           "day": "622298e3a8fe0fd104b99566",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "aa8314ab5f2f88513de566e5",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "6246c061cd01ea81e94eca03"
         },
         "sig": "f9a6c6348032da1bbceae02d"
       },
@@ -1412,7 +1676,9 @@
         ],
         "previous": {
           "day": "827043941c7d48df57f2e3eb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "b6e7f56a5f61eefde8c3c928",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "b829abb33440a8b6401033d3"
         },
         "sig": "8df6677b95f86dca85d2be6e"
       },
@@ -1423,8 +1689,10 @@
         "previous": {
           "close": "59ebed9c76d01e616b15e751",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "95583111d79a514049b8faaa",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "c29f12a1d9aef43fffb06db9"
         },
         "sig": "4d5d4149e440fa3bf6d1ed17"
       },
@@ -1434,7 +1702,9 @@
         ],
         "previous": {
           "day": "b8e23573a1bbcd8665ddfde5",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "373e660b244282231044c0ad",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "48a00197f7663a8fc53b45e2"
         },
         "sig": "c6863ec65b217a3aa0fc0a65"
       },
@@ -1444,7 +1714,9 @@
         ],
         "previous": {
           "day": "b8e23573a1bbcd8665ddfde5",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "4f641762afbf61d0c20db87d",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "7bb5dbf3483ad51f4fdc0324"
         },
         "sig": "bbd5ced76cc49fe0a0cd720e"
       },
@@ -1455,7 +1727,9 @@
         "previous": {
           "close": "89606cdf77ad60131cabecf4",
           "day": "d221c5e90ca9792976346967",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "8e591d740f9a42ea01a88704",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "cc756904e0721f70647ad9b7"
         },
         "sig": "1018c4a45a3c86fd0cdab0a6"
       },
@@ -1465,7 +1739,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "79ae3d8a7034f939f6dfe898",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "5285cca4ecc473995e26620a"
         },
         "sig": "79f60aa6738f9ed20e9df86d"
       },
@@ -1476,8 +1752,10 @@
         "previous": {
           "close": "1c9b58356a485fc7d8c7e357",
           "day": "bbcb097b69901c46c5a5e711",
+          "detail": "0acfea6e169f4104921fb811",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "b308eaecefdf0887e2b8c0cf"
         },
         "sig": "37ffdb8fd598e3fe1295aa9d"
       },
@@ -1487,7 +1765,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "57f2b67d04767506a2d08a2f",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "f6f205c44f0198f319e0ce16"
         },
         "sig": "02d222a099c917e775667530"
       },
@@ -1497,7 +1777,9 @@
         ],
         "previous": {
           "day": "229ea911cc4d7b04434b5a03",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "3f6f5e14ccf836bba1402d5e",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "81724a5580a3d1ed666fb590"
         },
         "sig": "44b386587e5e02a72c490bf4"
       },
@@ -1507,7 +1789,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "81f7ce6f54ccc45384b464da",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "8b27c7548a86c58beb75e9bb"
         },
         "sig": "da33052239f8ca8864214d43"
       },
@@ -1517,7 +1801,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "7d864d83a7ab9e5579e46fa7",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "b9f56546b3e0abf33234fc35"
         },
         "sig": "b0ce647a871ab56af4b40c3b"
       },
@@ -1528,7 +1814,9 @@
         "previous": {
           "close": "23f11f671e534abd9c8cb0f4",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "252d8ebab2d7c4cd592874bc",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "6c1a5b23ae289d3009f76f83"
         },
         "sig": "673faea2924d8dd807ea26c6"
       },
@@ -1539,8 +1827,10 @@
         "previous": {
           "close": "3f028dffd2e1d39212732567",
           "day": "1e04780192a5d6a9f791fcc7",
+          "detail": "17e30e82a9b3ef875bd600eb",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "303dbc5ca0b78029dc2ae2d6"
         },
         "sig": "2b391bb400fe27a2c5f3f4b0"
       },
@@ -1550,7 +1840,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "8a6841f3dbb6e1c90732eaee",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "f370bfaa9e3996f379999f2a"
         },
         "sig": "3724b49d45088828b09654d6"
       },
@@ -1561,9 +1853,11 @@
         "previous": {
           "close": "e0fd436263e6f6eb90f22b8f",
           "day": "c985f5b58b2c1c3094b7b9fb",
+          "detail": "83810fe8386e29e6422ddb82",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "5101853db8ede43ce7cf9250"
+          "open": "5101853db8ede43ce7cf9250",
+          "race": "680399dae2debceb08686411"
         },
         "sig": "8586c25054b3ef91f5fdf73d"
       },
@@ -1573,7 +1867,9 @@
         ],
         "previous": {
           "day": "9ae0c180a72f108af66ac1cb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "39bd30966d3aadf2a2e6f82d",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "7891f47fe9ef5d449e1bbe3b"
         },
         "sig": "cd14770119ca496388c47a8c"
       },
@@ -1584,8 +1880,10 @@
         "previous": {
           "close": "5101853db8ede43ce7cf9250",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "667502e3832727099bfea4d3",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f28708993bb9e561b5a03f7a"
         },
         "sig": "2a5ee093d42ed19df608e6cf"
       },
@@ -1596,8 +1894,10 @@
         "previous": {
           "close": "178ea0314d1cad578955926f",
           "day": "04c87cfc4cc6aaf65a43ec31",
+          "detail": "8d2b38649618e823ffb9a8ad",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "ce4d655d9c1712c4643ffb5b"
         },
         "sig": "415dfc7d65a385eab1bbb52f"
       },
@@ -1608,9 +1908,11 @@
         "previous": {
           "close": "467f66232836f38654327783",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
+          "detail": "e0bd31e28e662c0b5901dcfb",
           "groups": "88ede2ec52f1742e2d58f705",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "307933693f4e2e6321ef08f0"
+          "open": "307933693f4e2e6321ef08f0",
+          "race": "4de3bc13bee1b0713d384189"
         },
         "sig": "2428f8e3cff3c1964894017b"
       },
@@ -1620,7 +1922,9 @@
         ],
         "previous": {
           "day": "0bddb1d999f0a56711c48c76",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "b42dc6da35e34e734ca32907",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "efc5afc4782d38fc895df51e"
         },
         "sig": "30786dda094823215d30beb5"
       },
@@ -1630,7 +1934,9 @@
         ],
         "previous": {
           "day": "e1011fc620f9badd73e287b2",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "ac4fbd2aaf2645cf874c9dbb",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "0446030bc6e86bcfc8d90ac0"
         },
         "sig": "572a0ca9ca53bd0671d032be"
       },
@@ -1640,7 +1946,9 @@
         ],
         "previous": {
           "day": "839536cd40a1bff266a8cd54",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "2fba850e8343073384d6438e",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "9732dcdc69d35dc652b498ac"
         },
         "sig": "a5d6e451b7af46ac829d7a46"
       },
@@ -1651,7 +1959,9 @@
         "previous": {
           "close": "23bd9f67a02272ecd9ad06ac",
           "day": "b849d1d7313d7bed0d0e45c1",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "9178c290914fde67864c9333",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "a25bfb2d0da589a563ae8c89"
         },
         "sig": "245b79fbfd94810d24fe150d"
       },
@@ -1661,7 +1971,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "c360666a06ca239f7a266bbb",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "d9c0a73cd82e76928cafa233"
         },
         "sig": "1576038adaacc3b1d18d820a"
       },
@@ -1671,7 +1983,9 @@
         ],
         "previous": {
           "day": "7a2023da4e84d6c96b7fee2d",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "acb8033e1696a0f8523fde7f",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "768e78590150214d31b44eee"
         },
         "sig": "7fac2101c9031655da8f41fc"
       },
@@ -1681,7 +1995,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "3e215c2d55872576594da2fd",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "046c2166da62ba6d1b41015e"
         },
         "sig": "6b84828afb24d3d9f8308f0a"
       },
@@ -1692,8 +2008,10 @@
         "previous": {
           "close": "5615093e923197f7070b3b2d",
           "day": "c985f5b58b2c1c3094b7b9fb",
+          "detail": "1c991b94b7bb7870b1998368",
           "groups": "1fde25a4bc9a4dfc94f51b72",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "cdd03b169df82a9cecf97164"
         },
         "sig": "cd03b656345072d7aff44bc4"
       },
@@ -1704,9 +2022,11 @@
         "previous": {
           "close": "02c0862e77890e8a1c112b0d",
           "day": "74150891b8b01a7c3f590c9f",
+          "detail": "ece5cbf4f7e3e54e0722bf46",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "59ebed9c76d01e616b15e751"
+          "open": "59ebed9c76d01e616b15e751",
+          "race": "27a8f41bfa1ef86df434c6b3"
         },
         "sig": "ff8afc45fb585602b0077f53"
       },
@@ -1717,7 +2037,9 @@
         "previous": {
           "close": "35a51470b62f4afb312f9bda",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "e5d880dbdf3b739271ef2876",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "47530a2e28f3a51ce604bdc6"
         },
         "sig": "56d08ec1f5a8579752b7589e"
       },
@@ -1728,8 +2050,10 @@
         "previous": {
           "close": "6a2f8d331876354a82333eb2",
           "day": "8b6fb02ab95d766646053ea5",
+          "detail": "88e04e5bb1574f559a4b278f",
           "groups": "1fde25a4bc9a4dfc94f51b72",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "b4703dc3ba4add421cf8b8f8"
         },
         "sig": "18fb7dbd1679a401ca1fc5db"
       },
@@ -1739,7 +2063,9 @@
         ],
         "previous": {
           "day": "839536cd40a1bff266a8cd54",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "5da0654905890d2d29708a66",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "7e8a895740425c40958d364f"
         },
         "sig": "43457f82215279c4187ff0e7"
       },
@@ -1750,7 +2076,9 @@
         "previous": {
           "close": "a5d737211e917879a8d0e202",
           "day": "82e52215e20721d7ba16a09e",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "7e2bf19d4844254b84662e87",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "41b63fd22b066a213ec07f2c"
         },
         "sig": "3ee452fd592b11743d94328e"
       },
@@ -1760,7 +2088,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "a9988c5513096410827c5106",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "7a289f1a74f5ecfe622d234b"
         },
         "sig": "275cc3848a3507f7cba75f5e"
       },
@@ -1770,7 +2100,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "82b0d1cc17539191b33b29a1",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "81b01f3d061e1e2a1d3c1a49"
         },
         "sig": "3f5d957966939602e9ed14c4"
       },
@@ -1780,7 +2112,9 @@
         ],
         "previous": {
           "day": "ac903d9ab9615ef1b4e0b261",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "7a39481b3bde74ae33aa5b0a",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "a94bcc5dd8a48247d9bd34e7"
         },
         "sig": "0bc7e8c5be09b29f8c98c51e"
       },
@@ -1791,7 +2125,9 @@
         "previous": {
           "close": "5615093e923197f7070b3b2d",
           "day": "d221c5e90ca9792976346967",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "abce84f12e375cbc4cf74d37",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "055916094371107bff24822b"
         },
         "sig": "72d01947f32895c6e14d0ca9"
       },
@@ -1801,7 +2137,9 @@
         ],
         "previous": {
           "day": "839536cd40a1bff266a8cd54",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "43c5f7bcc8316da0e6f82177",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "d06b683d9ff19dedbf1ba5e4"
         },
         "sig": "476fa11c5cdea05ac0d466f5"
       },
@@ -1811,7 +2149,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "8db9fe404d529c1801256873",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "97eda954b4fcedc3cdddf85e"
         },
         "sig": "e1b32f5a831ed49eb1e2e5f2"
       },
@@ -1822,7 +2162,9 @@
         "previous": {
           "close": "5a13f6cac6e6dc9b3aeeb73c",
           "day": "82e52215e20721d7ba16a09e",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "da27b3002750dcaaf45ea636",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "a8ff324e5c3c0b453f96868c"
         },
         "sig": "be1f27c373fc203945ff514a"
       },
@@ -1832,7 +2174,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "2f656822e4d763bf82b8099d",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "9d32b241157f4aa8c8b758fb"
         },
         "sig": "343d36bfa4e113caaa9fb98a"
       },
@@ -1842,7 +2186,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "71f7fc9db89f370fce4aa188",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "09ea34ef982ef14c1aa90bb8"
         },
         "sig": "74317bfdb2726103407f589b"
       },
@@ -1853,8 +2199,10 @@
         "previous": {
           "close": "1e4498179dba66872eab4e14",
           "day": "23bd9f67a02272ecd9ad06ac",
+          "detail": "e8ff2d85e9093bcfdc9fb17f",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "89113052ce1c1d91748d678d"
         },
         "sig": "e03e68dc4fe8875c156eb870"
       },
@@ -1864,7 +2212,9 @@
         ],
         "previous": {
           "day": "17f20002e19ffd5233dd17d5",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "2aa101b1c225622ec563de32",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "e4de27f12a49116f99b81b0a"
         },
         "sig": "68fd22362539163f5d007c57"
       },
@@ -1874,7 +2224,9 @@
         ],
         "previous": {
           "day": "9696085d55ac3299046100b7",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "593d31a97ff01849cd25c3ed",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "c34478821f987647509938c9"
         },
         "sig": "54c8baf7ac121fc07fedbfc8"
       },
@@ -1884,7 +2236,9 @@
         ],
         "previous": {
           "day": "3f028dffd2e1d39212732567",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "defcca6bb8c4d1084daf296e",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "55c0486eb92b0a188b83cf42"
         },
         "sig": "601c733ca193ed3468940f7b"
       },
@@ -1894,7 +2248,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "ea5dff1872c185151c8fa7e9",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "3f3223193e042d8856012413"
         },
         "sig": "893f2f527395f0334886eb6c"
       },
@@ -1904,7 +2260,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "50b2cb1dd779f06a141300cd",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "bad7c8b842a6bf4800895ecf"
         },
         "sig": "0e62fe24012578077ba6661d"
       },
@@ -1914,7 +2272,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "f0e55b8928ee6ed3c1f32ccf",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "770a69b986a618b7de010ef6"
         },
         "sig": "d49a51690dcfdeb8e3a86876"
       },
@@ -1924,7 +2284,9 @@
         ],
         "previous": {
           "day": "abb4cdbeab9267da181f431f",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "c589484a69bcd8dae75c8598",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "4fcdc5fc52d7f13ef54afe44"
         },
         "sig": "26d7d829c918adfbd60ddb2c"
       },
@@ -1934,7 +2296,9 @@
         ],
         "previous": {
           "day": "8301b1d89bdbedb283e1d2fd",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "2a4fc3d888e20107d3a6f384",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "bf1010846ab7a71f95551a76"
         },
         "sig": "1b2985becc5f5bb284ea2673"
       },
@@ -1944,7 +2308,9 @@
         ],
         "previous": {
           "day": "fdeac215e29c7bcde10c4ad0",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "1703c2a5fb05c45cbf78e289",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "d341d8c6a186c359f3d1a79d"
         },
         "sig": "b847f7df182d23185dd5ce13"
       },
@@ -1954,7 +2320,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "e6ca609e8da54b27d6681611",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "384599f37fbdac7f877b441a"
         },
         "sig": "beaad13c5843c3d9bfd464ec"
       },
@@ -1964,7 +2332,9 @@
         ],
         "previous": {
           "day": "9ae0c180a72f108af66ac1cb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "55ac43e0707b819638432e8b",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "e1eabacc485de47250946393"
         },
         "sig": "624b9b870493cf711a0204be"
       },
@@ -1974,7 +2344,9 @@
         ],
         "previous": {
           "day": "9696085d55ac3299046100b7",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "97f8dd16cc88a1b012fcee6e",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "5be992fe37ee9d3b90f672db"
         },
         "sig": "b99132c1f06db586e31d71a6"
       },
@@ -1985,9 +2357,11 @@
         "previous": {
           "close": "8b61bade2f30fc0197441c22",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
+          "detail": "21748b6184b18f403c0dfae6",
           "groups": "88ede2ec52f1742e2d58f705",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "86318999e24c056e3657e6ab"
+          "open": "86318999e24c056e3657e6ab",
+          "race": "7f5a8cc8965b8bc3bc4fe3be"
         },
         "sig": "b00b9e54d7b852da883313d2"
       },
@@ -1998,7 +2372,9 @@
         "previous": {
           "close": "0a318f007fa1fab5f84ea1a5",
           "day": "f2d4dba171ea9dff1008e8ee",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "8cf13e0b5c724d365e4827c7",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "de0a12b3ab91c1f2e22cf8d8"
         },
         "sig": "72b94c2b326d0bc052a4fc87"
       },
@@ -2008,7 +2384,9 @@
         ],
         "previous": {
           "day": "cf2ce1ec7788fa465bed595b",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "fa43507ea92619e860dc2c61",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "41f1b9a846e680a6822ebce6"
         },
         "sig": "823a0b5f5b33fbb720b61793"
       },
@@ -2019,7 +2397,9 @@
         "previous": {
           "close": "7da48cf4d041a85e72517231",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "a8a1c38620ce5603511559d0",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "deb108ae4fc62f518046fcf2"
         },
         "sig": "a0e4ea6b5fad54434b63a803"
       },
@@ -2029,7 +2409,9 @@
         ],
         "previous": {
           "day": "74150891b8b01a7c3f590c9f",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "7d8c098ee6ee5a75ca22ca8d",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "f7076e5a92904f6bd2515098"
         },
         "sig": "fc0330d961bdd7707f2a81d2"
       },
@@ -2039,7 +2421,9 @@
         ],
         "previous": {
           "day": "7a2023da4e84d6c96b7fee2d",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "9a9ea648f672f4490d827923",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "bfe2b55a9c05e23fdf4e502b"
         },
         "sig": "f95697245e4175e893ee4493"
       },
@@ -2049,7 +2433,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "71d6ad53b7f4a4deb48e641a",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "1f174dee03fc54f2e948b987"
         },
         "sig": "2c32004a1f0e3f69a52b6567"
       },
@@ -2059,7 +2445,9 @@
         ],
         "previous": {
           "day": "cf2ce1ec7788fa465bed595b",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "89bf783ed6424dcb7fd70e0d",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "797a8073c25ab88fea28a830"
         },
         "sig": "fdd0d97d572ba25d97d951ac"
       },
@@ -2069,7 +2457,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "330af3b862a741fb666a60eb",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "a920d6e0e380c3b043eeaf8f"
         },
         "sig": "3885be4969e372204f509584"
       },
@@ -2080,7 +2470,9 @@
         "previous": {
           "close": "06d6965d7851a0fb7a3e6a55",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "06d3834bb4ccd9c4bdabb8a7",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "255f4e25505d169899620529"
         },
         "sig": "e1bf8139e4560281cc40affd"
       },
@@ -2091,7 +2483,9 @@
         "previous": {
           "close": "82e52215e20721d7ba16a09e",
           "day": "d221c5e90ca9792976346967",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "5b09f79a38dd7953e9636ae9",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "0190e10ee8f5fb72b2899cb2"
         },
         "sig": "44dbf48d936305dca8e269ae"
       },
@@ -2101,7 +2495,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "0de586ffdcd3083d07307de7",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "92474551369c4228ae0e0088"
         },
         "sig": "9a1bf3a7161f05a4b2ce8872"
       },
@@ -2112,9 +2508,11 @@
         "previous": {
           "close": "537f15c7a61012a3de8d9b2c",
           "day": "f2d4dba171ea9dff1008e8ee",
+          "detail": "817f2459eec3aacf86e8f0a8",
           "groups": "88ede2ec52f1742e2d58f705",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "c702d424069c83899dfefa61"
+          "open": "c702d424069c83899dfefa61",
+          "race": "1651274e107aea42b4ee9c52"
         },
         "sig": "4012a0fb00386cae9099c3a5"
       },
@@ -2124,7 +2522,9 @@
         ],
         "previous": {
           "day": "0fca2ec2472b325328663fe2",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "b2e7bdbf167dad6b9d27b770",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "db33aeaada2feb07392abb18"
         },
         "sig": "071d57c383ace8fcd5c17f16"
       },
@@ -2134,7 +2534,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "1df636cf0b763ffd5d03d17c",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "ef906f974444493dfe84a1d5"
         },
         "sig": "fa15104db91b5ac014625961"
       },
@@ -2144,7 +2546,9 @@
         ],
         "previous": {
           "day": "839536cd40a1bff266a8cd54",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "50a72bb65b5554d4ab0a6078",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "bbc5f55b61d28037052cfcf3"
         },
         "sig": "573d03edafc380e3eec114c6"
       },
@@ -2155,8 +2559,10 @@
         "previous": {
           "close": "02c0862e77890e8a1c112b0d",
           "day": "edb5c26564b11b1998f9da2c",
+          "detail": "a9b9160c8027ffed29503bf6",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "bf4e431dcf458a9a70891bf7"
         },
         "sig": "73dabcc62472cdb98b0eea1f"
       },
@@ -2166,7 +2572,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "a0f52c30f3fc59749d100559",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "b6b5cb46a23ab759302bea0f"
         },
         "sig": "b219818bbe1d43a4be4268c0"
       },
@@ -2176,7 +2584,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "fe4e6a148a13a989396a2d9f",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "2753dbfdd7624b13c51bcbd7"
         },
         "sig": "7d8cbf09b3080ab7e13e50c0"
       },
@@ -2187,8 +2597,10 @@
         "previous": {
           "close": "2263753b6c3e7cf9ccff7281",
           "day": "f460a9f2e45d5582db4b6431",
+          "detail": "03abbc0d4bb213042873ff28",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "a9aa422da17cbf1c8993314b"
         },
         "sig": "62df47be898aef7f55518849"
       },
@@ -2198,7 +2610,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "c80f411a8ffec135e01581c3",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "480838bccf61c1c1b9177ca9"
         },
         "sig": "4a158547fe82d3434689f862"
       },
@@ -2209,8 +2623,10 @@
         "previous": {
           "close": "bea1d7fa587de2e61dce0160",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "fe12ef54623480bfde6bfdaf",
           "groups": "1fde25a4bc9a4dfc94f51b72",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "b7424c8064a59ba11b3796e6"
         },
         "sig": "5d69179454e8f602446cd324"
       },
@@ -2220,7 +2636,9 @@
         ],
         "previous": {
           "day": "e1011fc620f9badd73e287b2",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "312c33cdbf6819b9e3d93286",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "dfb50413f5e81d8c156b5074"
         },
         "sig": "2ff2be92002577a5b537eb3e"
       },
@@ -2230,7 +2648,9 @@
         ],
         "previous": {
           "day": "cf2ce1ec7788fa465bed595b",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "834d0046c795958d702043b5",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "88ee0953e74bb7438923b637"
         },
         "sig": "a084649f2dd36ed43523cb90"
       },
@@ -2240,7 +2660,9 @@
         ],
         "previous": {
           "day": "4cab8e24f29752bb1939f3f8",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "9d4a60d75ebe1b6ee62c076c",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "74347376c6efd33c33eef030"
         },
         "sig": "c72b6a0a8de2bd906e2f20fa"
       },
@@ -2251,7 +2673,9 @@
         "previous": {
           "close": "5101853db8ede43ce7cf9250",
           "day": "66e65e4146f64db8cec735b3",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "12e41b81b8857242b0cdbb58",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "7a2a3e37edd6a2e9988495b5"
         },
         "sig": "c0c693a981234aa92d29e672"
       },
@@ -2261,7 +2685,9 @@
         ],
         "previous": {
           "day": "6046ba0f0f97aba951c80ad2",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "b20809f3f7f52afbb332b4cc",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "d84b04215118ee743bacf9ba"
         },
         "sig": "812b6c9bc08c9aefdccd0a74"
       },
@@ -2271,7 +2697,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "6ee1f891bf8ebf2b364ea500",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "d6814816f0967f9c3546ea64"
         },
         "sig": "5f8447abefc40cb043ca3041"
       },
@@ -2282,7 +2710,9 @@
         "previous": {
           "close": "8b61bade2f30fc0197441c22",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "50f7a874fad1f3babe0adfe7",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2d6cba5379077cd612754568"
         },
         "sig": "276195d38695d7cfa43f5c9d"
       },
@@ -2292,7 +2722,9 @@
         ],
         "previous": {
           "day": "9ae0c180a72f108af66ac1cb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "71d6ad53b7f4a4deb48e641a",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "e6a2422f90b755ec7a86e7af"
         },
         "sig": "cbf3bf16e3a8a9f80821f387"
       },
@@ -2303,8 +2735,10 @@
         "previous": {
           "close": "a5d737211e917879a8d0e202",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "aede0f1a3b871aefd9fbaf0c",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "84e04f054c6c732009f060a9"
         },
         "sig": "1939b7847e18840c8bf7c206"
       },
@@ -2315,9 +2749,11 @@
         "previous": {
           "close": "89606cdf77ad60131cabecf4",
           "day": "c985f5b58b2c1c3094b7b9fb",
+          "detail": "e72f527656f469a1d58cbf4b",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "3af714c68b37648fc58d03c3"
+          "open": "3af714c68b37648fc58d03c3",
+          "race": "c5d317f14ce6c9c9a2340c89"
         },
         "sig": "e7ba542482a5f3870744e677"
       },
@@ -2327,7 +2763,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "9062b34620804a36e25aed70",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "fe26cffd97fcac0152282ef0"
         },
         "sig": "3d641e230d4241fa4462d06a"
       },
@@ -2338,8 +2776,10 @@
         "previous": {
           "close": "c32e360d685cd4878a9dd0a6",
           "day": "d221c5e90ca9792976346967",
+          "detail": "0027c9e44bdc1169c06905f2",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "7ed6fb8cba9557eebdc612f5"
         },
         "sig": "ac7f7c25ab832ca52baa13e9"
       },
@@ -2350,9 +2790,11 @@
         "previous": {
           "close": "89606cdf77ad60131cabecf4",
           "day": "d221c5e90ca9792976346967",
+          "detail": "a929a688c34f869fb4a18ecc",
           "groups": "88ede2ec52f1742e2d58f705",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "ae5dafabcefca91a5791a8ab"
+          "open": "ae5dafabcefca91a5791a8ab",
+          "race": "3c9f4e11b92d6e27bcf867a7"
         },
         "sig": "17e5dd21906b8c5d8953c67b"
       },
@@ -2363,7 +2805,9 @@
         "previous": {
           "close": "747f3c1f1cb2ff49c9f0e980",
           "day": "8b6fb02ab95d766646053ea5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "94ebad8fdc13313f6e645f1a",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2ba9ce3866caf0973d2c7653"
         },
         "sig": "ae10062cf3368b4a62922ef9"
       },
@@ -2373,7 +2817,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "fc7b016deac7f934a44737aa",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "678a3e83187b3c5c5a7fa5f3"
         },
         "sig": "6cd0ce1a19405c88fe0d86c3"
       },
@@ -2383,7 +2829,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "abcd94130989fb4a2e5e7da3",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "3c47695281c72dc6c7f91091"
         },
         "sig": "b26dea65b65d24e7e873acfc"
       },
@@ -2393,7 +2841,9 @@
         ],
         "previous": {
           "day": "51e07541511929efdb1fb2b7",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "0b445682bfc1ce2d4c0468ac",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "c121719f9e34ce93acf877b0"
         },
         "sig": "680e070c237dd34f0018c0c0"
       },
@@ -2404,8 +2854,10 @@
         "previous": {
           "close": "4a6449187cab2c0de872bc92",
           "day": "f2d4dba171ea9dff1008e8ee",
+          "detail": "f1fb31984a7bd9ffa4b019a0",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "797142452a7f3d72e80d7341"
         },
         "sig": "4c18fbe887cb0322259afa95"
       },
@@ -2416,8 +2868,10 @@
         "previous": {
           "close": "06d6965d7851a0fb7a3e6a55",
           "day": "0bddb1d999f0a56711c48c76",
+          "detail": "b2e7f4110ae4d1f15db632d8",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "8b61bade2f30fc0197441c22"
+          "open": "8b61bade2f30fc0197441c22",
+          "race": "fe170aa277186e0478169f06"
         },
         "sig": "b2860af0be263884c8aa7e44"
       },
@@ -2427,7 +2881,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "83792c4bc5d5998b223d0515",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "c2f87af3060d5db3f0df5ea1"
         },
         "sig": "3a03f7ff6bfac6e70c7123fc"
       },
@@ -2437,7 +2893,9 @@
         ],
         "previous": {
           "day": "b849d1d7313d7bed0d0e45c1",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "305590cc5da8337d5945196c",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "1620b8ab8545e329d0231743"
         },
         "sig": "de003566f8937bb6b54955d5"
       },
@@ -2448,7 +2906,9 @@
         "previous": {
           "close": "35a51470b62f4afb312f9bda",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "8949868aba8d0bdc71b07b9d",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "5f4f152d3e55ef2539ab1ccf"
         },
         "sig": "2fb7fbe33df9ee56072db88b"
       },
@@ -2458,7 +2918,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "0ede33c05bc593780388ba2c",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "241ef9b264b82f11010ec427"
         },
         "sig": "d570062f26f5badb1fb53a96"
       },
@@ -2469,7 +2931,9 @@
         "previous": {
           "close": "5101853db8ede43ce7cf9250",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "d30a6d68760ca5ee3d8ed1c5",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "718dad4a79c650bcc16389ea"
         },
         "sig": "90f75865d95a910241a01229"
       },
@@ -2479,7 +2943,9 @@
         ],
         "previous": {
           "day": "7291c654c58e511e48c6b092",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "2ca4eb1ac9184c54cdfe0d73",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "835779d05c98835be50f96c0"
         },
         "sig": "215231b36bfe55f427ac358a"
       },
@@ -2489,7 +2955,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "8f4eb35ac6a2314a48d882e3",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "49b122e60b020dc20e4d85ec"
         },
         "sig": "44dad6a93dd4e030a544f13a"
       },
@@ -2499,7 +2967,9 @@
         ],
         "previous": {
           "day": "8b6fb02ab95d766646053ea5",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "9a19e872b1ce283b27f3df2a",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "2da5a927b51617c5ab0f25fe"
         },
         "sig": "21a1adccd7026ad3170bc463"
       },
@@ -2510,9 +2980,11 @@
         "previous": {
           "close": "184b91b5f4ad4a3fc66f856e",
           "day": "8b6fb02ab95d766646053ea5",
+          "detail": "fd5e246b4f8f01ca28078b4e",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "7da48cf4d041a85e72517231"
+          "open": "7da48cf4d041a85e72517231",
+          "race": "eaa9a3ffa7f3566ffda93c6e"
         },
         "sig": "a72c507db86510c33ae5a416"
       },
@@ -2522,7 +2994,9 @@
         ],
         "previous": {
           "day": "839536cd40a1bff266a8cd54",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "4a5137ef9ce02b3eb9b4f2b1",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "2f087b64636ff9764c858a66"
         },
         "sig": "452264e7b6247da56b090a48"
       },
@@ -2533,8 +3007,10 @@
         "previous": {
           "close": "59ebed9c76d01e616b15e751",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "ccdb13864aa93ae26ac5471c",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "049cd1e18aa2b7c469b175c1"
         },
         "sig": "b5487e5c63f6664a71e79db7"
       },
@@ -2544,7 +3020,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "117aef6a27c21020a3135d5d",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "dad396256363d61473bd2558"
         },
         "sig": "274160eabf17ed9a21d29db5"
       },
@@ -2554,7 +3032,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "d277bace2799d1adf22cbab9",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "1c4518bbe260fd378b669e94"
         },
         "sig": "29d1f836f64ec6c2732069f8"
       },
@@ -2564,7 +3044,9 @@
         ],
         "previous": {
           "day": "4cab8e24f29752bb1939f3f8",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "759c3e4a10741d161be4f29f",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "16cf92a26333691c2a81aec5"
         },
         "sig": "6baf589e48061118b9b84342"
       },
@@ -2574,7 +3056,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "9bab56db2c37a6d2f67f8025",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "080b4f9c749ccf703e1f6879"
         },
         "sig": "4eb363a3efab1ee1d8ed9fef"
       },
@@ -2585,8 +3069,10 @@
         "previous": {
           "close": "3f028dffd2e1d39212732567",
           "day": "ac903d9ab9615ef1b4e0b261",
+          "detail": "90bca3450b5ab9c906a5eb38",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "e48a5baea68ccfc520087d37"
         },
         "sig": "3dc8eb38280c861221f288e4"
       },
@@ -2597,8 +3083,10 @@
         "previous": {
           "close": "25948e040c16344fa8f75e9a",
           "day": "74150891b8b01a7c3f590c9f",
+          "detail": "b0cb61cddb275b11531282bf",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "dce0de157603ffde7fdeea46"
         },
         "sig": "f0fa003014ac781cf2be9c58"
       },
@@ -2608,7 +3096,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "448a4b71ff9ae53f86f679a4",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "b67a8e09c2321755f117f26c"
         },
         "sig": "1a07720dc5a92289fe538dd6"
       },
@@ -2618,7 +3108,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "8e4531959e93206cfa966bf9",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "94ae4c09c27aaf13e7412b94"
         },
         "sig": "aeda44430b38bbda60f0faf6"
       },
@@ -2628,7 +3120,9 @@
         ],
         "previous": {
           "day": "0b81b06321824b3df6bd3ed9",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "eb438bd2319fcc9ad72ec191",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "228eb7828f450d7756a799e4"
         },
         "sig": "906be8669b7c827b673d1d53"
       },
@@ -2638,7 +3132,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "ff788b0509c7b9a01f5df2e7",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "f422b840f2a8a0fa4e2c7dc4"
         },
         "sig": "d6b72fcad129a2cb8c08bac5"
       },
@@ -2648,7 +3144,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "1ff7234eb469d887fa13503e",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "312a5a08ddd33a3755fb46f9"
         },
         "sig": "b38676db8ed8a65f777f6567"
       },
@@ -2658,7 +3156,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "320a72c586f6ab01e07a3681",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "7a7bab5288d8d7d965e9b802"
         },
         "sig": "57f3cf64059ea31908eeb837"
       },
@@ -2669,8 +3169,10 @@
         "previous": {
           "close": "76ad06b55d5b721383ffc76f",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "b258c08aa1845982cf708af6",
           "groups": "54d2e636566cdc3752996896",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "949529d12beb84defa1708fe"
         },
         "sig": "fd252cc3ee3d84adc4217622"
       },
@@ -2680,7 +3182,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "3db04fde7adbb68ce68fb606",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "077475aba8e7b8e310fb03e2"
         },
         "sig": "f61485eceda68385cb5cd788"
       },
@@ -2690,7 +3194,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "a17d5bcd2a9c9dc50991bf60",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "156ef5ddac22b9bc11f836ca"
         },
         "sig": "a844b75b59d2946c7d4da9ed"
       },
@@ -2700,7 +3206,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "150a64a4ff0f84ae14521fdc",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "be48a1d3f4f78731ebd6a660"
         },
         "sig": "858d78c0720827547df9eb7a"
       },
@@ -2710,7 +3218,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "44949938c34fd6dec9fcc04a",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "0a61f5227098ff2d54ff0c38"
         },
         "sig": "61081c86f914b76ce7a55691"
       },
@@ -2721,7 +3231,9 @@
         "previous": {
           "close": "472c77180a6ef8bd8318052c",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "4fbf4fa3d97d5f4e4d8f5154",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "a6b5dee5c599fd10e496424b"
         },
         "sig": "8cb1275b62f13da6062f648c"
       },
@@ -2731,7 +3243,9 @@
         ],
         "previous": {
           "day": "b849d1d7313d7bed0d0e45c1",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "257a98f87e81bc9714e7d2c3",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "32bdc27b6ca0d72517029b11"
         },
         "sig": "63f440a68cb66138426166f3"
       },
@@ -2741,7 +3255,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "c51128c1ae89171747d49bff",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "fce33b6e8033ac78e2c37169"
         },
         "sig": "780030d8b701134e6e39e629"
       },
@@ -2752,7 +3268,9 @@
         "previous": {
           "close": "03cf9bd1f82fb6bebd96e9c6",
           "day": "3f028dffd2e1d39212732567",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "cf1c57350781d73babedc150",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "429b80673689781085f3e3dd"
         },
         "sig": "76a0955e46fd78de6549fd89"
       },
@@ -2763,7 +3281,9 @@
         "previous": {
           "close": "e0fd436263e6f6eb90f22b8f",
           "day": "76ad06b55d5b721383ffc76f",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "4b24c62a7f41acae62b249f6",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f52f282a6040d983f72bb36d"
         },
         "sig": "9e3acb8b0693f1d125fd9db2"
       },
@@ -2774,8 +3294,10 @@
         "previous": {
           "close": "e961d20aac7999c72c74fc04",
           "day": "d221c5e90ca9792976346967",
+          "detail": "b74933535fed42de642e88ee",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "c5bb71976ff47301b00ca643"
         },
         "sig": "b15c139bf06168a6531dc183"
       },
@@ -2785,7 +3307,9 @@
         ],
         "previous": {
           "day": "0b81b06321824b3df6bd3ed9",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "e7c398c84170aa2eac5c1f36",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "442640cf85ce29d6052d7766"
         },
         "sig": "6f7bf91e2f2ba4e9543e1828"
       },
@@ -2795,7 +3319,9 @@
         ],
         "previous": {
           "day": "8b6fb02ab95d766646053ea5",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "93e44c11dcc2372c3d17b865",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "aa49c4f2e666ae56332f4366"
         },
         "sig": "ed089794af87adbeeb5bea93"
       },
@@ -2805,7 +3331,9 @@
         ],
         "previous": {
           "day": "e1011fc620f9badd73e287b2",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "c0c3d8513c0965d85fe330bb",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "16a052d94509772d8d6a19f4"
         },
         "sig": "7156d7300196cc8a3ce0093c"
       },
@@ -2815,7 +3343,9 @@
         ],
         "previous": {
           "day": "8b6fb02ab95d766646053ea5",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "bdf87a94f5b66d7eecd94bfb",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "5a795d2ad1d0a70350546505"
         },
         "sig": "13a5b5a4e67db15efb6241c7"
       },
@@ -2825,7 +3355,9 @@
         ],
         "previous": {
           "day": "839536cd40a1bff266a8cd54",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "5c0103bb5c090c86ed50451e",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "45816cfdd57fa5230725b72a"
         },
         "sig": "f078d6bbc62457a0c094919b"
       },
@@ -2836,8 +3368,10 @@
         "previous": {
           "close": "25948e040c16344fa8f75e9a",
           "day": "23bd9f67a02272ecd9ad06ac",
+          "detail": "adb14ee4780c2905c7edd087",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "5b27d33d040f73bb9f7deb6d"
+          "open": "5b27d33d040f73bb9f7deb6d",
+          "race": "a54b0a1b00229474aa2b37d5"
         },
         "sig": "0f45df218917ee3df96ef390"
       },
@@ -2847,7 +3381,9 @@
         ],
         "previous": {
           "day": "b849d1d7313d7bed0d0e45c1",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "9de245b30f3da60031bb1688",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "7c3999966024a79b1286782d"
         },
         "sig": "77b3aaaf5ae1b4186defdace"
       },
@@ -2858,9 +3394,11 @@
         "previous": {
           "close": "3af714c68b37648fc58d03c3",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "6cd95e6b699ac3a984a53791",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "bea1d7fa587de2e61dce0160"
+          "open": "bea1d7fa587de2e61dce0160",
+          "race": "dbc6f7dd1df23ef08f6f3343"
         },
         "sig": "37c7309cf696d1d5d2938f06"
       },
@@ -2870,7 +3408,9 @@
         ],
         "previous": {
           "day": "7a2023da4e84d6c96b7fee2d",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "393b3974caa5a772a9725125",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "766150d7ff499530748a074d"
         },
         "sig": "88c59d7e51ecdc2c3f15415b"
       },
@@ -2880,7 +3420,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "0c97c3d90ab40bffc3245b82",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "b37f3d3b50a4dbc85009ee83"
         },
         "sig": "e6ca8cdcaa4e8fd04d5ce251"
       },
@@ -2890,7 +3432,9 @@
         ],
         "previous": {
           "day": "e1011fc620f9badd73e287b2",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "edd0ce5d3960c60f2f4b0354",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "638c35732393dc7dac3ccd1f"
         },
         "sig": "9e9f528b97222beb970b3596"
       },
@@ -2901,8 +3445,10 @@
         "previous": {
           "close": "35a51470b62f4afb312f9bda",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "92afa6994e47185fca3b45fc",
           "groups": "6ff4b90efa60606990a436b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2a9eb8913edef389a4b540ff"
         },
         "sig": "8a643507f17b1a292b415dab"
       },
@@ -2912,7 +3458,9 @@
         ],
         "previous": {
           "day": "3c4bfb96c2404387310d7979",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "31353ec161a54adc81578e1e",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "d998da74c8e2a0b8d0473aef"
         },
         "sig": "3dfbde056bc7bdf01c5c1dd1"
       },
@@ -2922,7 +3470,9 @@
         ],
         "previous": {
           "day": "9696085d55ac3299046100b7",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "bd9f58765938f611e652153c",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "9e468493a4153c7f598e5ea0"
         },
         "sig": "8926d68ab063e2f0b1aa7818"
       },
@@ -2932,7 +3482,9 @@
         ],
         "previous": {
           "day": "229ea911cc4d7b04434b5a03",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "9ac34cfff6db3646d98af450",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "1ba3c012ae3c0e0e4e8749b5"
         },
         "sig": "e3b481f7022f41268220a848"
       },
@@ -2942,7 +3494,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "0d94dfcbaebd82b164a416ba",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "266a61902726f7e21514d09c"
         },
         "sig": "d645fce5b2f9e6c980aef175"
       },
@@ -2952,7 +3506,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "9b929e1b30cd7e54adfadfa7",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "8c79214a3cc6c19f68860e03"
         },
         "sig": "5e8832f344cf486c593110d1"
       },
@@ -2962,7 +3518,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "b75ce3535760ba9b5c7c46b8",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "a1355399d2e10198d1e8abba"
         },
         "sig": "ca27f6558891bea81502055d"
       },
@@ -2972,7 +3530,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "b5820f72ded36ea1766fa19b",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "e43a9cec6d4d7992db6423a0"
         },
         "sig": "e802a218294b86570943fe2b"
       },
@@ -2983,8 +3543,10 @@
         "previous": {
           "close": "184b91b5f4ad4a3fc66f856e",
           "day": "d221c5e90ca9792976346967",
+          "detail": "4587d110f98e34e2fe3ab8bc",
           "groups": "88ede2ec52f1742e2d58f705",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "33722ace8362ec1f6da0530a"
         },
         "sig": "5e5972c44dd231ede6f352e8"
       },
@@ -2994,7 +3556,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "a7a74f22933878e1b19eb218",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "df641ac9d9199fdf479cb17a"
         },
         "sig": "a613be67da90b558a5db8e82"
       },
@@ -3005,7 +3569,9 @@
         "previous": {
           "close": "937d345141aa9a943ca484db",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "fe12ef54623480bfde6bfdaf",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "8703621117e38908113984a4"
         },
         "sig": "5cd6cb00416fe7e55ea593d5"
       },
@@ -3015,7 +3581,9 @@
         ],
         "previous": {
           "day": "839536cd40a1bff266a8cd54",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "f91224388dcd75346d2d2f27",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "5e408dea28b12c516b72267e"
         },
         "sig": "60485a9bdaddd4e3dbd30f6b"
       },
@@ -3025,7 +3593,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "c264694cb2d0d02a13c6508f",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "8207afe9997d3312a18052a5"
         },
         "sig": "83c94fef5c68e198a507b7b5"
       },
@@ -3035,7 +3605,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "d3c1a4d8eada5fa4f3a6d523",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "a93f7f64b4c2160b3542218d"
         },
         "sig": "cbeaa3159f322ced42df504e"
       },
@@ -3045,7 +3617,9 @@
         ],
         "previous": {
           "day": "f460a9f2e45d5582db4b6431",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "a9eeeed4e9641aa2c968a11d",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "e688371558d7532acbc88350"
         },
         "sig": "ad489fed68809a3e6ca386a2"
       },
@@ -3056,7 +3630,9 @@
         "previous": {
           "close": "aaa1ba21885c95fb6d5ead0e",
           "day": "8b6fb02ab95d766646053ea5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "b17dec529d687247b7657dd5",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f8f27cb46bfe8c6c0c298839"
         },
         "sig": "ad3db9f2afc7d1e4b8c79525"
       },
@@ -3066,7 +3642,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "f85922e31e8450830d5db7a0",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "84c37128f4cba238f894299d"
         },
         "sig": "0a0e6f228455a1ea51c599c8"
       },
@@ -3077,7 +3655,9 @@
         "previous": {
           "close": "c02f0a965cb0e3bf2da09d19",
           "day": "9b073ef17f00199e1a8c56b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "34a79b7b4583b76d844eab15",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "56110b65a92b295ba410ff5a"
         },
         "sig": "e84c4d355605f5749a910bfa"
       },
@@ -3087,7 +3667,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "f8c3c1860ac52458e8590025",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "1522ae529dfecf13c29a20f1"
         },
         "sig": "e801587078d311cbe4715080"
       },
@@ -3098,7 +3680,9 @@
         "previous": {
           "close": "1fd3e395b647d2dc8c45dedc",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "40c406146e29e9cf95af0f2a",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "34ffd1a37ee80281fdad5c90"
         },
         "sig": "c4b304aa93b1b45025189ef3"
       },
@@ -3109,7 +3693,9 @@
         "previous": {
           "close": "3f028dffd2e1d39212732567",
           "day": "7ab391a77e935f375cdcc7fb",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "3793a265ecac168eb6da201d",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f49ff7f75bb696735381003a"
         },
         "sig": "c4b029c555bd3902309afa6b"
       },
@@ -3119,7 +3705,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "1d4bd0a4f02af4b0dbe5056f",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "d258839e9264035457268ed3"
         },
         "sig": "e39ed76f316e0261166adc61"
       },
@@ -3129,7 +3717,9 @@
         ],
         "previous": {
           "day": "17f20002e19ffd5233dd17d5",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "913db263f16289eb3f4e0471",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "62ad788494dcda1e011f2c49"
         },
         "sig": "214f127f91bb989be35d0766"
       },
@@ -3139,7 +3729,9 @@
         ],
         "previous": {
           "day": "abb4cdbeab9267da181f431f",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "f0c50c031efc41d70af1a0b4",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "5e542ae10f909c26c9b0bbed"
         },
         "sig": "52e022db01d395bd62a8249b"
       },
@@ -3149,7 +3741,9 @@
         ],
         "previous": {
           "day": "4e1b1c1a9e6dc25c934febb5",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "eb90fe25d30793ae747bed6c",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "80aa2382fda2f7148b8493f0"
         },
         "sig": "6cb2e66f6e37bab0cb04bba4"
       },
@@ -3160,9 +3754,11 @@
         "previous": {
           "close": "89606cdf77ad60131cabecf4",
           "day": "8b6fb02ab95d766646053ea5",
+          "detail": "4a75a3a21f14a74459c4104e",
           "groups": "6ff4b90efa60606990a436b2",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "3af714c68b37648fc58d03c3"
+          "open": "3af714c68b37648fc58d03c3",
+          "race": "9a5716570214b0f6c3395f82"
         },
         "sig": "a88230938003760e57afe195"
       },
@@ -3173,9 +3769,11 @@
         "previous": {
           "close": "3af714c68b37648fc58d03c3",
           "day": "d221c5e90ca9792976346967",
+          "detail": "e556d0cf7cf65c773600a91b",
           "groups": "1fde25a4bc9a4dfc94f51b72",
           "note": "a97026916aed32cfb3e623d9",
-          "open": "e2b2cc48ec85f40ce6570205"
+          "open": "e2b2cc48ec85f40ce6570205",
+          "race": "0706331fa3d1d575629fc63d"
         },
         "sig": "26073fad370132db3bfcef4a"
       },
@@ -3185,7 +3783,9 @@
         ],
         "previous": {
           "day": "e1011fc620f9badd73e287b2",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "72a686ae39ac3b7692942b50",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "4ea009142af2e90c20c348fd"
         },
         "sig": "906cf711e244090069a2de9e"
       },
@@ -3195,7 +3795,9 @@
         ],
         "previous": {
           "day": "c985f5b58b2c1c3094b7b9fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "3fd6f448697884706f73e68d",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "b3b436f849e2a4a1ec086b41"
         },
         "sig": "155331a18bbdbf01142f0967"
       },
@@ -3205,7 +3807,9 @@
         ],
         "previous": {
           "day": "cf2ce1ec7788fa465bed595b",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "ee88ef6b450a12f0ef1469d1",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "aa47b292c82e438e1824863a"
         },
         "sig": "da4d2382d7bf56301ddf32c9"
       },
@@ -3215,7 +3819,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "ee0517218cf8d682bb9d8bc6",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "add96f85de79dfaed8d3190f"
         },
         "sig": "573177f3ff79e651bad2d53b"
       },
@@ -3225,7 +3831,9 @@
         ],
         "previous": {
           "day": "8301b1d89bdbedb283e1d2fd",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "8d4528d976b4a7518f9081d6",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "e54e0302f1c128799584319c"
         },
         "sig": "52736618e0aca37c6a135cd5"
       },
@@ -3235,7 +3843,9 @@
         ],
         "previous": {
           "day": "015e0a2711432dd3223fbf42",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "1cfc194e0a875609239c8f8c",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "6f2ce288aef38416b47592f8"
         },
         "sig": "9631db05bc369e42458e4ed9"
       },
@@ -3245,7 +3855,9 @@
         ],
         "previous": {
           "day": "9ae0c180a72f108af66ac1cb",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "94722df0109c929bc775015f",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "8b15d975cc766fffce072fe0"
         },
         "sig": "31b51aa4ffe68cf9c2ccd3ed"
       },
@@ -3255,7 +3867,9 @@
         ],
         "previous": {
           "day": "28b2f45a619017d6d33cbe95",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "a2b271a7acd03d38dd95a623",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "00d115616bfcd9a1a9cc48b9"
         },
         "sig": "d99e0d2e45ee66181e25b4ae"
       },
@@ -3265,7 +3879,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "05ffd1315074a74c9b192f83",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "4dec25c293e6b00d665333fe"
         },
         "sig": "9abe5f68afe8f0aaed5c9eac"
       },
@@ -3275,7 +3891,9 @@
         ],
         "previous": {
           "day": "3bc535ccb72bba3c715497de",
-          "groups": "6ff4b90efa60606990a436b2"
+          "detail": "836ecf841f23208290b2d1a7",
+          "groups": "6ff4b90efa60606990a436b2",
+          "race": "44eabb7f5a2fa675e7c18cd0"
         },
         "sig": "6cb9fd7316d5a00f18fc65bc"
       },
@@ -3285,7 +3903,9 @@
         ],
         "previous": {
           "day": "c652659438c5e6765a331963",
-          "groups": "1fde25a4bc9a4dfc94f51b72"
+          "detail": "7a6cbc224253f1bd20bf5e4a",
+          "groups": "1fde25a4bc9a4dfc94f51b72",
+          "race": "9f5b73faa88b7834c95b6608"
         },
         "sig": "3f428ec91b9e028dd6d0400f"
       },
@@ -3296,7 +3916,9 @@
         "previous": {
           "close": "35a51470b62f4afb312f9bda",
           "day": "fedbc833a529d5951377d3b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "detail": "28f26d983e6556f8bc603499",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "e90d95ce55a80153b371f5ca"
         },
         "sig": "cc61f75e116b51eac45c217b"
       }
@@ -3311,7 +3933,9 @@
         ],
         "previous": {
           "day": "0b81b06321824b3df6bd3ed9",
-          "groups": "5b23337e33a8bb18c7a704d2"
+          "detail": "70ad606e229624e0d54cc1d6",
+          "groups": "5b23337e33a8bb18c7a704d2",
+          "race": "6fb7535aef8243ef3b5a955c"
         },
         "sig": "90784d75f76637e10ed6f441"
       },
@@ -3322,8 +3946,10 @@
         "previous": {
           "close": "ddd7e3425e514af154870aed",
           "day": "bbcb097b69901c46c5a5e711",
+          "detail": "633cea9454cb5fe9d2122677",
           "groups": "0d7937093de97fc456684941",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "89c75c50cf701cd5040db053"
         },
         "sig": "0ebfcda0a8f6a6b545d27d16"
       },
@@ -3334,8 +3960,10 @@
         "previous": {
           "close": "b6e57e77b80ecb0a8836c886",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "d75bc3f15daffdb8307f1fc5",
           "groups": "abef4886e506a6e3172ebda8",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "db13bc9893a37b019427117b"
         },
         "sig": "202fa510968257dca91f04dd"
       },
@@ -3346,8 +3974,10 @@
         "previous": {
           "close": "34de581f375ff71945be0d70",
           "day": "f460a9f2e45d5582db4b6431",
+          "detail": "b435e8fa3a848d63abdde0bf",
           "groups": "ca076fb16051fd9e42b57fa7",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2da9b1f6fa986e4347245110"
         },
         "sig": "235162b88eb94bc8030a7f40"
       },
@@ -3358,8 +3988,10 @@
         "previous": {
           "close": "1e08c06f62337b95b9c95201",
           "day": "9fe9a868d3ec5195a1565a4f",
+          "detail": "89e74a5cadca17baf4700c25",
           "groups": "a23c3e64833441cf2e19f7e8",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2ade7fa2347b4d851d262e67"
         },
         "sig": "1eb2bd71ba048afb021f0fc1"
       },
@@ -3370,8 +4002,10 @@
         "previous": {
           "close": "31a7b81ee247af339b376e5c",
           "day": "d221c5e90ca9792976346967",
+          "detail": "5604336bf469be25eac83873",
           "groups": "ccde8add84fc9c0b6baed310",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "e7beb34914a793a3b32c12c1"
         },
         "sig": "c97d9dbf345805a0c122ff43"
       },
@@ -3382,8 +4016,10 @@
         "previous": {
           "close": "96828e14c2f61a3f1b9487e6",
           "day": "d221c5e90ca9792976346967",
+          "detail": "fd515d3b74a1979d8735ae51",
           "groups": "1ac566852060b985487e71b1",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "b8a6097743e29d0fac767bd6"
         },
         "sig": "fea94d7704b439c65f579fc8"
       },
@@ -3393,7 +4029,9 @@
         ],
         "previous": {
           "day": "53e0cf8199d2ed9537d54b18",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "52e22137a11f3f27b115f409",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "aaf74b3328ac58332562b2f5"
         },
         "sig": "29f0a5efaecd77f99109e827"
       },
@@ -3402,7 +4040,9 @@
           "z-2027-43864"
         ],
         "previous": {
-          "day": "83197bcb00239bbd6a1eda17"
+          "day": "83197bcb00239bbd6a1eda17",
+          "detail": "b1ee3812c820ee3288bf662d",
+          "race": "e8539e421de1aa0d49d56445"
         },
         "sig": "b0a1f41933fec9b9bb97131d"
       },
@@ -3413,8 +4053,10 @@
         "previous": {
           "close": "9d37ddaa502994e779f6f02f",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "97a5de40837523843fdc6760",
           "groups": "e2cf561f6eac4646e4230a96",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f3d2a5493b1f4f237defe25c"
         },
         "sig": "f40231f25f5ab4a285b07dd8"
       },
@@ -3424,7 +4066,9 @@
         ],
         "previous": {
           "day": "734d7c00acd72f7c031324d2",
-          "groups": "a78e550c3a616d2912b38189"
+          "detail": "997ae1dd6b2533815c66da4e",
+          "groups": "a78e550c3a616d2912b38189",
+          "race": "971849e45a16a6ec0eebf14f"
         },
         "sig": "29fe1ed8f5f82ac5a1803b1a"
       },
@@ -3435,8 +4079,10 @@
         "previous": {
           "close": "e2e1003a25f106d6d5957dde",
           "day": "c985f5b58b2c1c3094b7b9fb",
+          "detail": "593dfd1bfa7b69ee3abb2dcc",
           "groups": "9a8ed4b250526f363a254f1d",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "54c4d36fa725de5804bb9097"
         },
         "sig": "c11f71dd2dc2f033342de0d0"
       },
@@ -3446,7 +4092,9 @@
         ],
         "previous": {
           "day": "bb26764127f8a255a6de457a",
-          "groups": "5b23337e33a8bb18c7a704d2"
+          "detail": "70ad606e229624e0d54cc1d6",
+          "groups": "5b23337e33a8bb18c7a704d2",
+          "race": "94cdfd40a94a6de9bbcd14da"
         },
         "sig": "66b135d215fb0a7763c48c4d"
       },
@@ -3457,8 +4105,10 @@
         "previous": {
           "close": "00054e5b1c6b7e8c3d97c21c",
           "day": "4b6f4968bcf96a0e4eedbdf4",
+          "detail": "1259c9c6105be7f5ea5f8a35",
           "groups": "84f8ea57eebe6e769d8484b8",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "872725eba9a083b40e464d41"
         },
         "sig": "973d8dbcacf2ad424f4cc2ac"
       },
@@ -3469,8 +4119,10 @@
         "previous": {
           "close": "3cd562a32d4daf0535845740",
           "day": "f2d4dba171ea9dff1008e8ee",
+          "detail": "b51c8ac261445f2863110333",
           "groups": "cdc9cfba72eb631b44acdd92",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "df691fcc536fc352b93af71a"
         },
         "sig": "ca16c8ccd5988a03052fa504"
       },
@@ -3479,7 +4131,9 @@
           "z-2027-90821"
         ],
         "previous": {
-          "day": "827043941c7d48df57f2e3eb"
+          "day": "827043941c7d48df57f2e3eb",
+          "detail": "2a72c887ac0edc6028f6cbad",
+          "race": "fe570ba032d3c591cd42acc1"
         },
         "sig": "93d0165fef09ddf55457ca1e"
       },
@@ -3489,7 +4143,9 @@
         ],
         "previous": {
           "day": "94175e67e69135a7b74486c1",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "284df6483df424ef8b7fbcde",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "8d90ff5583d51ff1a49ae436"
         },
         "sig": "3a5598732ef9757d64cc7f9c"
       },
@@ -3499,7 +4155,9 @@
         ],
         "previous": {
           "day": "8301b1d89bdbedb283e1d2fd",
-          "groups": "1f479e0eeeedb8df74871cb7"
+          "detail": "6b6bafea3fe6e8d69688e9b3",
+          "groups": "1f479e0eeeedb8df74871cb7",
+          "race": "42b9d125260b2e9c352b648b"
         },
         "sig": "fa08b98595562fe9c3991c8b"
       },
@@ -3509,7 +4167,9 @@
         ],
         "previous": {
           "day": "035918fd5c4e7af941251a6a",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "acdd31374e376d54bf422f3f",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "00ea9771c2892e93f6c692f3"
         },
         "sig": "74746712e2ce96940bdd9cb6"
       },
@@ -3520,8 +4180,10 @@
         "previous": {
           "close": "3005f65e9c08af5be141d5e9",
           "day": "a49d1995bdd629367a7ac739",
+          "detail": "834ff72a31238c4e1f745457",
           "groups": "f62bbbefd11d5724617c6740",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "fb331af5833d0a3cca7fa450"
         },
         "sig": "274e04ca8c56a9b8d199bef1"
       },
@@ -3532,8 +4194,10 @@
         "previous": {
           "close": "8613a48c099ed525c5d64026",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "f8b347369eb4bf92f5c00264",
           "groups": "330f221072694b917ef6deba",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "8c5c54f9392524bf6919cc49"
         },
         "sig": "d6d61d306a352b7882bb2bab"
       },
@@ -3544,8 +4208,10 @@
         "previous": {
           "close": "c6430afca7ff4138663f54bd",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "548a537dad8b01e555d05b05",
           "groups": "1afbe8adeb8f7c6988eaa622",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "34ed855cdfad6aecf784988d"
         },
         "sig": "9eca0e48a429b200df2b8328"
       },
@@ -3555,7 +4221,9 @@
         ],
         "previous": {
           "day": "3caaa577f05ee4ed05eeecd4",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "310fe6e0dad7a7b56b1fb61c",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "d0f297d77c33c13dbaca2fb9"
         },
         "sig": "4c400e91440180039360b916"
       },
@@ -3566,8 +4234,10 @@
         "previous": {
           "close": "d7498f7732bbc9e64b10fe30",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "98a8a24187f6752f3fac65f6",
           "groups": "c2c4daccd8f286adf0b827e4",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "e42f315dd0ec5ae223a87fc7"
         },
         "sig": "2536d8713c9438a4f666bcca"
       },
@@ -3578,8 +4248,10 @@
         "previous": {
           "close": "31a7b81ee247af339b376e5c",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "68c2a5e8badeacaa6313c526",
           "groups": "a5cf5da404b3d5ee67754def",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "0968b4e82bc62967cf3648a3"
         },
         "sig": "f0f7feed51463974443fcc26"
       },
@@ -3589,7 +4261,9 @@
         ],
         "previous": {
           "day": "d078798e8e4ef7bbd8ae9703",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "82a02abfb0a187050011de44",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "42c5590c116f511230af40ab"
         },
         "sig": "be294aec3063dd391a4523af"
       },
@@ -3599,7 +4273,9 @@
         ],
         "previous": {
           "day": "c6198200482c16baca8d1082",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "d044b4ec90686f14555f3b0d",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "61040476fc339adc3a583fd1"
         },
         "sig": "b8495ae39d770d7f6976d75c"
       },
@@ -3609,7 +4285,9 @@
         ],
         "previous": {
           "day": "9c33ad92e4287dad14a4f713",
-          "groups": "06bab723528e7dfc19ca7f07"
+          "detail": "70ad606e229624e0d54cc1d6",
+          "groups": "06bab723528e7dfc19ca7f07",
+          "race": "8ef6b2698c0b9b5217055d88"
         },
         "sig": "d4deb0cfa6252bc699ec3004"
       },
@@ -3619,7 +4297,9 @@
         ],
         "previous": {
           "day": "15ed3e3f805f737e0d7fb2ed",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "167265267bc969abc9dafe08",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "0c8eae88e54c6f8c119b54b7"
         },
         "sig": "c805e1e38036e102fae92d6a"
       },
@@ -3630,8 +4310,10 @@
         "previous": {
           "close": "6b1f321d1f8f83de8844dcc4",
           "day": "c985f5b58b2c1c3094b7b9fb",
+          "detail": "c0e623273457fa13ed0681d3",
           "groups": "bce7f9a88b71570af7bbd26f",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "378f3a8706e54605d804cd67"
         },
         "sig": "67816653e0b6b77ea0323c94"
       },
@@ -3641,7 +4323,9 @@
         ],
         "previous": {
           "day": "2bef8bf16a09c9e0637a2309",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "9a1d697f742d905d75ec9412",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "72fbd5cdcfa8997bc8251b2c"
         },
         "sig": "090c586a746592e44ae7fc68"
       },
@@ -3652,8 +4336,10 @@
         "previous": {
           "close": "071a4a924e17cf6633b31567",
           "day": "edb5c26564b11b1998f9da2c",
+          "detail": "bcd14a9e90a682f5ece2828a",
           "groups": "e3013c8d42f30294616c8071",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "53515df18396f57e280b0278"
         },
         "sig": "58cc13ab9e7275392de56f04"
       },
@@ -3664,8 +4350,10 @@
         "previous": {
           "close": "ecaeb520aaad32efe2c467de",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "b2f5205e5a862f1c56928ffe",
           "groups": "50ad8c32838343dd39f768d1",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "868707f20fb380e52720210a"
         },
         "sig": "209a4ff9ed9d4d9d7d568420"
       },
@@ -3676,8 +4364,10 @@
         "previous": {
           "close": "409fd5c4df274ce2565e89d8",
           "day": "d221c5e90ca9792976346967",
+          "detail": "4f90e897aab9b8e9c6126c6f",
           "groups": "41ae2cb58e5ff3409a5c1352",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "63f72700a747c04f26affaf4"
         },
         "sig": "942bccc521a58aa989095b51"
       },
@@ -3687,7 +4377,9 @@
         ],
         "previous": {
           "day": "23d7468d872001458e15d1c0",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "53c69ee11d21ce25f1d7e666",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "983516255af7dd99638e615a"
         },
         "sig": "30f00a09f44a3c1052b83c33"
       },
@@ -3697,7 +4389,9 @@
         ],
         "previous": {
           "day": "5df5a56bf56e51159918e774",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "cfa5beb4b962d7df68bbf771",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "1e2913a694128464d8bfe49e"
         },
         "sig": "7ed95e04e58e26d2b6745b90"
       },
@@ -3708,8 +4402,10 @@
         "previous": {
           "close": "8b577bef124b6743a0a83f56",
           "day": "7fd685ad91a762cc7ae3a06b",
+          "detail": "036b0b5c32c2fe2714e1f2d9",
           "groups": "adda91f84ba370f5bb8443ac",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f03659ac90b20f894103e7da"
         },
         "sig": "a1af56583fc7170e2a44e019"
       },
@@ -3720,8 +4416,10 @@
         "previous": {
           "close": "b1194aada675bb439ec62350",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
+          "detail": "397b563a56afed2ab21e180d",
           "groups": "6191b69fe3d2af7f2ee35f8a",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "76d586407c69c5667ea1ea80"
         },
         "sig": "2d95c6a8cbaa58cc3ccaa2da"
       },
@@ -3731,7 +4429,9 @@
         ],
         "previous": {
           "day": "d1f278e4785be0ab997e0751",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "003fffb4c8320db42867ce60",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "c66e9fa20ebe98ef7c4d92db"
         },
         "sig": "a602db476d0dab4307ab1cdb"
       },
@@ -3741,7 +4441,9 @@
         ],
         "previous": {
           "day": "c00ff6788db57d78dcc81046",
-          "groups": "bd928916ccbacdaa5b8c5b28"
+          "detail": "365239f9a099ee7c05f3e650",
+          "groups": "bd928916ccbacdaa5b8c5b28",
+          "race": "1f99b59105c9af2d07662fb8"
         },
         "sig": "a54013a0a1099dbd48fc3e18"
       },
@@ -3752,8 +4454,10 @@
         "previous": {
           "close": "30c3a8ff8ae6e75a6d475944",
           "day": "7c4bd8ab159a4b4289c26486",
+          "detail": "858995e1f2d605599d25c03c",
           "groups": "8ea445e952965ad0b4af05c0",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "03f7270e156230b5a72dbad5"
         },
         "sig": "45b85d2f4e127e4f3bd9eb7b"
       },
@@ -3767,8 +4471,10 @@
         "previous": {
           "close": "06c1d86615b396b0172c5061",
           "day": "2ff6af52270e8f05db705a48",
+          "detail": "21dc9fa56e9242061091fb79",
           "groups": "3fc7c62a15e48fbc46e35908",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "589540d83faede1363a77081"
         },
         "sig": "9a745c587511c149172d84e4"
       },
@@ -3778,7 +4484,9 @@
         ],
         "previous": {
           "day": "020782e96f6cc65c44851ddd",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "c2ca53d9f935b83e7c439db2",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "f3f5d55dc4dc8d4b8e2806f8"
         },
         "sig": "c55768a847bdb64119287737"
       },
@@ -3789,8 +4497,10 @@
         "previous": {
           "close": "edef4f03b03e556d187751fc",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "5d84bfd13f3bbe5dfe273153",
           "groups": "893d9bd204e44c6faae501a6",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "5a36b2ff28beda8abf83ef58"
         },
         "sig": "36c224bdf85563dc58e2fdef"
       },
@@ -3802,7 +4512,9 @@
         ],
         "previous": {
           "day": "25b3a7b0eef44b488e3692f3",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "c2a1360dca28c660bac697d5",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "1dfc12b69e12a345429c8843"
         },
         "sig": "782480e1eec5e96e5868e889"
       },
@@ -3812,7 +4524,9 @@
         ],
         "previous": {
           "day": "6ab2fad507cf8d67e48952e7",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "9c96ea1d905df8f5733b36eb",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "3cc782a185aaa47c12ad031e"
         },
         "sig": "b2cb309c94eab7333268e2e5"
       },
@@ -3823,8 +4537,10 @@
         "previous": {
           "close": "5e6347d63330a916ec7abd36",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "6d4045e64f8bfee3838ae620",
           "groups": "d68818478cafb5d8b8ab87c6",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "465463d70f2fe7ce1ed15907"
         },
         "sig": "a3c5ecf4bbc1369a3dc1a9f8"
       },
@@ -3837,8 +4553,10 @@
         "previous": {
           "close": "461146d9d913995d81eb6768",
           "day": "f9dc7f52eb389f6e4996090f",
+          "detail": "87eaf3dd1a58d7d92d758ca3",
           "groups": "1540ec613ef6562aa9806a3a",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "0df64ab8d84809a655d6a2e5"
         },
         "sig": "c5667870433644881a8e36c5"
       },
@@ -3848,7 +4566,9 @@
         ],
         "previous": {
           "day": "7ab391a77e935f375cdcc7fb",
-          "groups": "4539ad3387712a7a60b4ffb4"
+          "detail": "03f2c1a143d113331bcb546c",
+          "groups": "4539ad3387712a7a60b4ffb4",
+          "race": "67c04c4bc85b320fd7d1030d"
         },
         "sig": "fe274e3da3c4ca9151cf1f8b"
       },
@@ -3859,8 +4579,10 @@
         "previous": {
           "close": "659579433a3889f0804d4bb9",
           "day": "f460a9f2e45d5582db4b6431",
+          "detail": "a07edddd1caadcdc7df39722",
           "groups": "90b83e5ee27866ff5eedc7d5",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "8dc01df5722012bb2d72a143"
         },
         "sig": "d35dcf99fecf07808754f151"
       },
@@ -3871,8 +4593,10 @@
         "previous": {
           "close": "a976d58d6659c983db6224bb",
           "day": "f94f1cfb43e1888ea7a1e39d",
+          "detail": "d6eed9e99ee599f91df2fd15",
           "groups": "f9be2ae2945275c87f75aa1a",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "298cad0f31b556a913fb8d8b"
         },
         "sig": "6d4e8f35744fe4fbd0efa5f1"
       },
@@ -3882,7 +4606,9 @@
         ],
         "previous": {
           "day": "3cc82938cb8bd57ec98c375f",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "05799ca7fa50aa4efc00160f",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "4fe3f0191807b33a7bd16e11"
         },
         "sig": "0bc3fbce6fdbedb16951fe41"
       },
@@ -3892,7 +4618,9 @@
         ],
         "previous": {
           "day": "bbcb097b69901c46c5a5e711",
-          "groups": "80492e6218822a2894c0a654"
+          "detail": "61d1abf015471087ca396880",
+          "groups": "80492e6218822a2894c0a654",
+          "race": "096f98ecb1c23e18dba96d9f"
         },
         "sig": "2624d55406eea313e10a2aec"
       },
@@ -3903,8 +4631,10 @@
         "previous": {
           "close": "3967371a1f1743a3665d2543",
           "day": "c985f5b58b2c1c3094b7b9fb",
+          "detail": "7d03fa62909b7f64b77ba4f5",
           "groups": "b8a6f11cbb5c40e3630d75b5",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "c86222de7ff5b0d7facd3beb"
         },
         "sig": "5c01aef7fac50f8aa336c98f"
       },
@@ -3914,7 +4644,9 @@
         ],
         "previous": {
           "day": "23bd9f67a02272ecd9ad06ac",
-          "groups": "ac46d31a9cfc67f5ceed3cf2"
+          "detail": "9cddf78944de0361dbabb81c",
+          "groups": "ac46d31a9cfc67f5ceed3cf2",
+          "race": "bdbcdfb36587da42bc14c83a"
         },
         "sig": "175f9da5db78527452fb3385"
       },
@@ -3924,7 +4656,9 @@
         ],
         "previous": {
           "day": "d51a18bd729e7c7d483a0d36",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "87f63bb7113999cbfab01d98",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "7322c97a627ee99ca09f6d88"
         },
         "sig": "e0da3f65229baa9f8fc6fb75"
       },
@@ -3934,7 +4668,9 @@
         ],
         "previous": {
           "day": "3f5ba8372cb6b79dc1c10f13",
-          "groups": "ab066cc6c6b881e09dd11a2a"
+          "detail": "323b15bdd555787ed998e310",
+          "groups": "ab066cc6c6b881e09dd11a2a",
+          "race": "81a85875baf0edf0e9063c78"
         },
         "sig": "10c690b4816b9eb24f3fb686"
       },
@@ -3945,8 +4681,10 @@
         "previous": {
           "close": "033b5e847503a21b80a1a27f",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "14b5db2f332fd697fe23655c",
           "groups": "a344b38c6eec13c18a3dee9d",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "67cef17ead300fe5a3f3e4fe"
         },
         "sig": "3068a5d42368f7abdc744593"
       },
@@ -3957,8 +4695,10 @@
         "previous": {
           "close": "d4f0fbed4ac759fac0053a06",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "8c24007bde937f30fecce4a6",
           "groups": "dbd42dcb52f521103f5ead45",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "b7c8a3baf9a73adb3ff1ab73"
         },
         "sig": "42ccf19198c1fec39be58f20"
       },
@@ -3969,8 +4709,10 @@
         "previous": {
           "close": "6c79c08de45815fc2b110161",
           "day": "8b6fb02ab95d766646053ea5",
+          "detail": "0a79c55b41e808886d503820",
           "groups": "bd0d5f695a2bc432a78ac9ff",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "9f13c3b557f2cb2cac6dc689"
         },
         "sig": "866598db3f5e2719b6167e6d"
       },
@@ -3980,7 +4722,9 @@
         ],
         "previous": {
           "day": "64c08f6ad5c40887355da251",
-          "groups": "0ff553bd46c99cd189a5e01a"
+          "detail": "c0c3b5d1ff91239766922565",
+          "groups": "0ff553bd46c99cd189a5e01a",
+          "race": "b39de715a4ff20c3c857713b"
         },
         "sig": "9595ebf3a02951bf25febd21"
       },
@@ -3991,8 +4735,10 @@
         "previous": {
           "close": "31a7b81ee247af339b376e5c",
           "day": "c5534fe0477f92e28007f961",
+          "detail": "cd80739cd931a02b2a612fab",
           "groups": "8e2d9d8322f133427102d8b1",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "9cf3ecd6693dc9e8d586068a"
         },
         "sig": "b8a6d2acb3ab2e629eb22524"
       },
@@ -4002,7 +4748,9 @@
         ],
         "previous": {
           "day": "56d88b4f2c28702e7f3d5fad",
-          "groups": "ecd536503ade2cf744fd7cc7"
+          "detail": "838a19664928347586ac945b",
+          "groups": "ecd536503ade2cf744fd7cc7",
+          "race": "7d610c0872818d07d6689163"
         },
         "sig": "389bbc3912858e751c1de31d"
       },
@@ -4013,8 +4761,10 @@
         "previous": {
           "close": "a4e8fe14404078df14204b28",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "3f1715cb87331976db6911ac",
           "groups": "ffd7865f32b290a3429620f5",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "0b8ad34ee43b8c20d83641d2"
         },
         "sig": "4d92382e07d5c0a94bae86c2"
       },
@@ -4024,7 +4774,9 @@
         ],
         "previous": {
           "day": "94175e67e69135a7b74486c1",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "d860172cd881558e9f1a595c",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "1ececcb7d76b74ed527eb382"
         },
         "sig": "9225cce203ce642f45d32e09"
       },
@@ -4034,7 +4786,9 @@
         ],
         "previous": {
           "day": "c5534fe0477f92e28007f961",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "a3288918afab81d73b546522",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "a08cc3c9c722c51c7e10eccd"
         },
         "sig": "e79de4bad9bca37841b28b69"
       },
@@ -4045,8 +4799,10 @@
         "previous": {
           "close": "df2dc3f850028588fd227878",
           "day": "ab21bb641979671d32a708df",
+          "detail": "ba327ecbfdcf447f6cc0d47d",
           "groups": "f90fa66ead8b238fcc7571b4",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "ac282f95270cbb4050c4c8f7"
         },
         "sig": "543181bb71f2a763f9ec45a1"
       },
@@ -4056,7 +4812,9 @@
         ],
         "previous": {
           "day": "66d27a8e846e153d9fccc482",
-          "groups": "b48727b538636ed9bc6e9019"
+          "detail": "188bc21876bc94e177a7db6c",
+          "groups": "b48727b538636ed9bc6e9019",
+          "race": "c786ca6c7ca12daa8e6a8d1e"
         },
         "sig": "3750cdc549f64f847d6993a9"
       },
@@ -4066,7 +4824,9 @@
         ],
         "previous": {
           "day": "cc6d42018fa8265894f783bb",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "6f0693e38d368d9f2a9179e0",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "8169e9e9f49909ab09ad1751"
         },
         "sig": "e3201a92d7856dcef436cf2a"
       },
@@ -4076,7 +4836,9 @@
         ],
         "previous": {
           "day": "c9af1a69d9ac9029a23bdcee",
-          "groups": "d57cbefb3436550a88eaa520"
+          "detail": "c52f9208cd300af8365b3cec",
+          "groups": "d57cbefb3436550a88eaa520",
+          "race": "ed0d88812e677711c43f431f"
         },
         "sig": "ca3a204298338b270b84fe46"
       },
@@ -4086,7 +4848,9 @@
         ],
         "previous": {
           "day": "ca689bfd49b115a3d42a2a2b",
-          "groups": "d22b6f79252ced6295f6ceb8"
+          "detail": "dfa89843c549ee25c1d24502",
+          "groups": "d22b6f79252ced6295f6ceb8",
+          "race": "3427f4a6a34ac20a3440486e"
         },
         "sig": "51a6a635f2bb6ad39e0f41b6"
       },
@@ -4096,7 +4860,9 @@
         ],
         "previous": {
           "day": "168ad85c0a04658bb8298c03",
-          "groups": "8ed48cac2a999a3880119a3e"
+          "detail": "327df8dda62b5b987c0246cb",
+          "groups": "8ed48cac2a999a3880119a3e",
+          "race": "23707c6fb217c57d6648f262"
         },
         "sig": "fc4bf4954fb093d5ba856e8f"
       },
@@ -4107,8 +4873,10 @@
         "previous": {
           "close": "f8c5e6e5e5e4c7dc0ec11e5d",
           "day": "76ad06b55d5b721383ffc76f",
+          "detail": "f58683b7a87edd09665b6552",
           "groups": "f1ee646b3db9169397e60513",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "beb534c39c1fe1e03025bfd2"
         },
         "sig": "48ebaa8e1bd96ae578df7c0b"
       },
@@ -4118,7 +4886,9 @@
         ],
         "previous": {
           "day": "c413bbaaca96e40a5b2626e9",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "86fc3a19f45601ee495b4d84",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "54bc0b559f0410a93353a055"
         },
         "sig": "b9f987e6440f329cbf1e77fc"
       },
@@ -4129,8 +4899,10 @@
         "previous": {
           "close": "31a7b81ee247af339b376e5c",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
+          "detail": "97a5de40837523843fdc6760",
           "groups": "41dd700b36fa8b36e9717a5c",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "7d8d5babae33e9e27b47bfe3"
         },
         "sig": "e357460c23452c6b6dbc9523"
       },
@@ -4141,8 +4913,10 @@
         "previous": {
           "close": "d3f271259d231e46a005d15c",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "a0535530fd21dd3df3c89bad",
           "groups": "a086e540d47930a89a83b6a2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "d34ecaee2819092e62435e8c"
         },
         "sig": "7f34fa19ff3c527115fa5073"
       },
@@ -4153,8 +4927,10 @@
         "previous": {
           "close": "cbab9c1c0a9030c110d23c30",
           "day": "184b91b5f4ad4a3fc66f856e",
+          "detail": "67bbfacde5b2f487277960ae",
           "groups": "6ffaa1d89d0124c081aa0e1c",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2f0be506c1b57463db651fcb"
         },
         "sig": "bcd79b09cefd326f1953c152"
       },
@@ -4164,7 +4940,9 @@
         ],
         "previous": {
           "day": "bb26764127f8a255a6de457a",
-          "groups": "c8ee54c1609711cf9873448b"
+          "detail": "70ad606e229624e0d54cc1d6",
+          "groups": "c8ee54c1609711cf9873448b",
+          "race": "a58deab2fba59c077724671f"
         },
         "sig": "6c5117189e0c9954c7e92df6"
       },
@@ -4175,8 +4953,10 @@
         "previous": {
           "close": "3abb345e29c971b7984aa6f1",
           "day": "969f579d95c885836a4c7dcd",
+          "detail": "992aca57f382ddca6ebf0c32",
           "groups": "17a8763a1c0e2e4481377b17",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "72eb7a207fddbdd00f652b20"
         },
         "sig": "00b668103ee2d695d2d3e397"
       },
@@ -4186,7 +4966,9 @@
         ],
         "previous": {
           "day": "074c6c14d7fe37657e512020",
-          "groups": "d545b64f1eb228fadf795ce0"
+          "detail": "6b6bafea3fe6e8d69688e9b3",
+          "groups": "d545b64f1eb228fadf795ce0",
+          "race": "65312675f638aa1970c063ee"
         },
         "sig": "aee5448db3be68b52012614e"
       },
@@ -4196,7 +4978,9 @@
         ],
         "previous": {
           "day": "00cc25587e99242bf0f55fc5",
-          "groups": "83f21f39f46a340175d7597d"
+          "detail": "61d1abf015471087ca396880",
+          "groups": "83f21f39f46a340175d7597d",
+          "race": "4a2b1a1195a7f7812ad214a3"
         },
         "sig": "554f4dce772592dedbfad68e"
       },
@@ -4207,8 +4991,10 @@
         "previous": {
           "close": "464622e24c1ebeab77e44d0f",
           "day": "76ad06b55d5b721383ffc76f",
+          "detail": "7533ee16114b33dd2165a5b9",
           "groups": "3b0629ac72aa8a1171fb54d2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2491f010dc3049485771e291"
         },
         "sig": "07e574b67184366f5971e14b"
       },
@@ -4219,8 +5005,10 @@
         "previous": {
           "close": "454a73e986c24a253fcb63da",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "31d48ed51cf83b073c177465",
           "groups": "4747968f6cd79f27e7033f21",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "45926095c3554f1332db8387"
         },
         "sig": "97fabee2457dcd80870bcf27"
       },
@@ -4230,7 +5018,9 @@
         ],
         "previous": {
           "day": "26c28516918999ad77260f89",
-          "groups": "898e89539f469b3448b59f9c"
+          "detail": "e515d9d0c00fd178a5889d09",
+          "groups": "898e89539f469b3448b59f9c",
+          "race": "f93be6f3239353a88f1f859f"
         },
         "sig": "530d1192ffaab6051b211311"
       },
@@ -4240,7 +5030,9 @@
         ],
         "previous": {
           "day": "9fe8190861dc00b311861870",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "2ddc479a61c455a6708c94d7",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "30ced84eb733b26785c0919e"
         },
         "sig": "d8a354cb03fedc347c3d6731"
       },
@@ -4251,8 +5043,10 @@
         "previous": {
           "close": "a2d64793921534399591fbe5",
           "day": "f460a9f2e45d5582db4b6431",
+          "detail": "850a4ea36502c08927b0ce0b",
           "groups": "e7808791cf53685a67dc8e37",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "670152c663912f4adc38a313"
         },
         "sig": "62e3a54230b7cbcba2457f63"
       },
@@ -4263,8 +5057,10 @@
         "previous": {
           "close": "ae4a6294bfeb1fc52e2b11f8",
           "day": "edb5c26564b11b1998f9da2c",
+          "detail": "606b0171e8c26627819b8157",
           "groups": "848b41ad23cbc699a7350ba0",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "cb72292c09901cd24703fbd5"
         },
         "sig": "db49057c872e165566647848"
       },
@@ -4274,7 +5070,9 @@
         ],
         "previous": {
           "day": "c6198200482c16baca8d1082",
-          "groups": "155656883f698b82e15e89a9"
+          "detail": "63329f2d443cee1ce06e8240",
+          "groups": "155656883f698b82e15e89a9",
+          "race": "74248b69c7fd6d711a46763e"
         },
         "sig": "c991c30231d28b1f39904924"
       },
@@ -4284,7 +5082,9 @@
         ],
         "previous": {
           "day": "2e092392531f7d528ef640ca",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "40b1088e7e45dd883701699f",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "346451bf5499aa69fab6459b"
         },
         "sig": "95611ada0df0e897c14970ef"
       },
@@ -4295,8 +5095,10 @@
         "previous": {
           "close": "4bd7f061f4a22ae475b5edc4",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "646d07a47f342b259fa7cd1f",
           "groups": "c1b3de89543c40ea43f1cc8d",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "60ccd5b521eaf15ea1351935"
         },
         "sig": "27859eba5c35623e5d54d65e"
       },
@@ -4307,8 +5109,10 @@
         "previous": {
           "close": "580d74f19554f2930a182705",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "20a1d9cc6ee44c2abdc612a0",
           "groups": "17664cff903e1fdcc2710047",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "9995525ff57d9f62e94e9e93"
         },
         "sig": "a0b368a4573778a94275f6f4"
       },
@@ -4319,8 +5123,10 @@
         "previous": {
           "close": "b680f14080dd02a6950b40d3",
           "day": "7c4bd8ab159a4b4289c26486",
+          "detail": "f20afa3339ff5429762a35a5",
           "groups": "8629ccaecc0807e7500d5906",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2e44cc36856fc5aff91a56b5"
         },
         "sig": "827da01728e1ed97e1067e3b"
       },
@@ -4331,8 +5137,10 @@
         "previous": {
           "close": "033b5e847503a21b80a1a27f",
           "day": "5e6d2cd290d473cb4a97b98e",
+          "detail": "14b5db2f332fd697fe23655c",
           "groups": "a344b38c6eec13c18a3dee9d",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f876a507d7041b9f88b037ea"
         },
         "sig": "c3fc9384ef5a50a30b61c098"
       },
@@ -4343,8 +5151,10 @@
         "previous": {
           "close": "088500f3e1a2e74f6a4915f7",
           "day": "8b6fb02ab95d766646053ea5",
+          "detail": "31abd23a89a729295909ce8f",
           "groups": "3b797a8e2cdda971369c32b1",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f3d3e9deb68d24e378b5ebec"
         },
         "sig": "27f5a9240f670aabf01f74c3"
       },
@@ -4354,7 +5164,9 @@
         ],
         "previous": {
           "day": "9fbf59017d19d82584806775",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "b2c28b141f03e0eb3da892b6",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "c8b394b0e832513ee130ebc7"
         },
         "sig": "fac5d415f6a4c5974c1e7910"
       },
@@ -4365,8 +5177,10 @@
         "previous": {
           "close": "088500f3e1a2e74f6a4915f7",
           "day": "9f9841d1ca09562810dacebc",
+          "detail": "237647c9bc8675ec4e4a8c72",
           "groups": "c5810663ef0ca808d9aa7162",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "5c391c240c6229e326051d83"
         },
         "sig": "9294d92dfd9f200f0a9125f3"
       },
@@ -4376,7 +5190,9 @@
         ],
         "previous": {
           "day": "62b22e8351533758fd3a1b99",
-          "groups": "000a3f5b676ba2461b85f067"
+          "detail": "c0c3b5d1ff91239766922565",
+          "groups": "000a3f5b676ba2461b85f067",
+          "race": "f2f82f6feb6762aed16fc832"
         },
         "sig": "2190fd8858f39e226bcc84b6"
       },
@@ -4386,7 +5202,9 @@
         ],
         "previous": {
           "day": "bbb26cd62398908c162c72ed",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "673e39f9ed53c926974b7ed5",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "73998048240bcdaef0d0772d"
         },
         "sig": "79b1f81c950ecac16877c21d"
       },
@@ -4397,8 +5215,10 @@
         "previous": {
           "close": "8f62ee39e652bdec9d92e35c",
           "day": "6042e22f388f579e9a0b6b28",
+          "detail": "68eeaf14b7206760aa7c44b0",
           "groups": "5e10f86b007e1008cf05c676",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "08b3be53492be21e09ffbddc"
         },
         "sig": "2b7987477611b13da264e41b"
       },
@@ -4408,7 +5228,9 @@
         ],
         "previous": {
           "day": "cc6d42018fa8265894f783bb",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "a022e542e7704f51ce9e6c44",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "a9905b9cb5fef626b7d438dc"
         },
         "sig": "abc42fb7b8b158387a9da644"
       },
@@ -4418,7 +5240,9 @@
         ],
         "previous": {
           "day": "c6198200482c16baca8d1082",
-          "groups": "891e35203cd758eeb10ff708"
+          "detail": "63329f2d443cee1ce06e8240",
+          "groups": "891e35203cd758eeb10ff708",
+          "race": "0d7a4eceb6641851f2b60aee"
         },
         "sig": "ea4dab7c8c4f60c1a27a25b1"
       },
@@ -4429,8 +5253,10 @@
         "previous": {
           "close": "de6869dbbc57bd428d42801f",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "16a708640be1c367a00caf2b",
           "groups": "4f9a5894f563a5eb996a0702",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "87fd00069337a501faf98bba"
         },
         "sig": "f9e6990bef240d4f1ee83a1c"
       },
@@ -4440,7 +5266,9 @@
         ],
         "previous": {
           "day": "b0d0af052fa4ecf201942cd9",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "56e5817c78d21dc96ddeb64b",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "2bded24a653da104f9e6351f"
         },
         "sig": "b0174fc5ebb26899483684f0"
       },
@@ -4450,7 +5278,9 @@
         ],
         "previous": {
           "day": "1a9024ce92bf2ef42296d6bc",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "024a10d8a497a6e1dd9a9929",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "2aa9018fffd79d49ea9c4a0c"
         },
         "sig": "a36bb94011b146fe75e1f512"
       },
@@ -4461,8 +5291,10 @@
         "previous": {
           "close": "ae4a6294bfeb1fc52e2b11f8",
           "day": "5acc9f63fc4ee5b5a78c1498",
+          "detail": "9352b778e3d2c71b39849a55",
           "groups": "2ffb182871ae6f75813f1f9b",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "84e31ab09b74febeabed56e2"
         },
         "sig": "683783225c1d4d44c8040cc4"
       },
@@ -4473,8 +5305,10 @@
         "previous": {
           "close": "282038b691284fab2fed9324",
           "day": "f460a9f2e45d5582db4b6431",
+          "detail": "1655f56bf33e901e20291ec4",
           "groups": "637574f72ced5c4642b58900",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "c200b994a35b6a624059ee25"
         },
         "sig": "37b8092b82dd8497f7bfae0b"
       },
@@ -4484,7 +5318,9 @@
         ],
         "previous": {
           "day": "395d322f24072442fd197547",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "618a81d37e25542b52308efd",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "bba6649671b2c50a036e0fa6"
         },
         "sig": "997f392c92ca6f4d3b13762a"
       },
@@ -4495,8 +5331,10 @@
         "previous": {
           "close": "5c6c8746944560a37a19beed",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
+          "detail": "3e7d2bebbfa19a02d33fd273",
           "groups": "9ec3b1b53ef3bae626d9fa75",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "158e858da4977a5049160e4f"
         },
         "sig": "237d48a8120516217539d033"
       },
@@ -4506,7 +5344,9 @@
         ],
         "previous": {
           "day": "26c28516918999ad77260f89",
-          "groups": "4761c80883eda3deb4af0bc9"
+          "detail": "e515d9d0c00fd178a5889d09",
+          "groups": "4761c80883eda3deb4af0bc9",
+          "race": "fc0beb5f50208c99d8a76494"
         },
         "sig": "2dbde2620eb0037b9df048b3"
       },
@@ -4517,8 +5357,10 @@
         "previous": {
           "close": "d1ea8c38db60898e28bfea59",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "090d6da0167cb2f4f15836bc",
           "groups": "5037c2b7eb2fc42f977d89d7",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "bc3cb2faccaccf2797dd0815"
         },
         "sig": "729bb6ef9b95e60aadd45ba8"
       },
@@ -4529,8 +5371,10 @@
         "previous": {
           "close": "31a7b81ee247af339b376e5c",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "4404d7e14076c2bac100d2d7",
           "groups": "b5282135521800c1014f901f",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "0c6c89e1fbedf774d247d42c"
         },
         "sig": "38d3a076ea6a7f400053db23"
       },
@@ -4540,7 +5384,9 @@
         ],
         "previous": {
           "day": "3f5ba8372cb6b79dc1c10f13",
-          "groups": "3f477a002d1c3bcd23698094"
+          "detail": "0c6ecca1b71ee7391e8717e5",
+          "groups": "3f477a002d1c3bcd23698094",
+          "race": "eab03aca48dcd4532f7d3bbc"
         },
         "sig": "7873fdb10917ec80ce9728e4"
       },
@@ -4550,7 +5396,9 @@
         ],
         "previous": {
           "day": "03caacdff857bd73e10b099a",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "1265bff8375c186cef3a8623",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "3015c84af381bd240f52f5f4"
         },
         "sig": "40988aef124904544f88d221"
       },
@@ -4561,8 +5409,10 @@
         "previous": {
           "close": "d0c02f2bcfff44b7fa797cec",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "4c192f88338c5e4115765edc",
           "groups": "7c82bf4424a9489389b372b6",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "70876f74eb3e3ef7048f70fa"
         },
         "sig": "f609ce6b0493e8200c73115a"
       },
@@ -4572,7 +5422,9 @@
         ],
         "previous": {
           "day": "143cea18d694894f981a56b2",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "a5547c4c46be7df1870b157c",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "899454c1e9363de25e3984ae"
         },
         "sig": "748019efdeab211d63b9c8da"
       },
@@ -4583,8 +5435,10 @@
         "previous": {
           "close": "50929afa86cf2a07a8071909",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "d5c7906f3a90238a22e1ef02",
           "groups": "4d09c60bfb67a0fa17069286",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2e9ffd79b51e5a8c111db87c"
         },
         "sig": "52df8a42640e038793461200"
       },
@@ -4595,8 +5449,10 @@
         "previous": {
           "close": "90fdaf83c450d74340a5769b",
           "day": "7ab391a77e935f375cdcc7fb",
+          "detail": "3eb6baf7563e2c517e22b25a",
           "groups": "164f6cf18a775042f9b4b0e5",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "898bd1fa925c2aeadeeaca74"
         },
         "sig": "3454723c43ce1963f54ae5b7"
       },
@@ -4607,8 +5463,10 @@
         "previous": {
           "close": "bbc420785a72088ae590943c",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "ce5577203cbda0bf7cfb789c",
           "groups": "7cb14c6d75e8f2db967fe910",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "a40c3d7621e646d738a4e53a"
         },
         "sig": "7660c0e15ab1a7cd7dfc1d7f"
       },
@@ -4618,7 +5476,9 @@
         ],
         "previous": {
           "day": "cfe7b8d88b89a42ca8f54749",
-          "groups": "c23758f5d606d666d9050331"
+          "detail": "70ad606e229624e0d54cc1d6",
+          "groups": "c23758f5d606d666d9050331",
+          "race": "7bc4ebc98073476c5dd05210"
         },
         "sig": "a8a0af41dedfb024e4099580"
       },
@@ -4628,7 +5488,9 @@
         ],
         "previous": {
           "day": "94bdf3421698efcae6756af8",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "2926b400f037f03537f132d5",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "9f76b333951ad3c4378562ce"
         },
         "sig": "936bd9ea7818f3f6ad9fdde4"
       },
@@ -4639,8 +5501,10 @@
         "previous": {
           "close": "24b68c26a84a225e958e37eb",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "3672921732c8492197ace702",
           "groups": "7958a013be1aa8ab0e7b8042",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2a150b68c5a0681384892ad7"
         },
         "sig": "73262ffabfa849f5b3384b55"
       },
@@ -4651,8 +5515,10 @@
         "previous": {
           "close": "4cb949ce3fd59e152d116601",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "caf279d9c26fc35e0177d34c",
           "groups": "24863e35d024b74eec412d8a",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "08b963dfea1d013d491fcfcd"
         },
         "sig": "5b3107f174f996ac6096f002"
       },
@@ -4663,8 +5529,10 @@
         "previous": {
           "close": "31a7b81ee247af339b376e5c",
           "day": "6ae90512d4610504eb40f30a",
+          "detail": "963dda50e87ead05721262da",
           "groups": "0571d96ab468c86c452fa834",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "114496db2963f3bc49f3e79c"
         },
         "sig": "235282eb62d09dc7f83374af"
       },
@@ -4675,8 +5543,10 @@
         "previous": {
           "close": "9edf5d8678eb0f86d4e12f59",
           "day": "9b073ef17f00199e1a8c56b2",
+          "detail": "ff91762522c9549f87093b20",
           "groups": "f3289164e9f9f83734b4557a",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "9d90af61543f1db45688e648"
         },
         "sig": "2bb48750b5fc5a8d7e758e69"
       },
@@ -4686,7 +5556,9 @@
         ],
         "previous": {
           "day": "6e0a5f108a64e90f9baa8c3c",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "02fd23dc04e7b618ab7bdc92",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "19044666d42257f0bff00011"
         },
         "sig": "9017c5b90f1cfec0a530f2a8"
       },
@@ -4697,8 +5569,10 @@
         "previous": {
           "close": "9f57c675bd6e4d8f77c3f394",
           "day": "d221c5e90ca9792976346967",
+          "detail": "e0351a50faeadb8e3177f35e",
           "groups": "4b82ee64e9eccbe1406fd97a",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "b4592ef1c2e3166f13b158ea"
         },
         "sig": "81b6b3e5abf6735bc66d4b5b"
       },
@@ -4709,8 +5583,10 @@
         "previous": {
           "close": "282038b691284fab2fed9324",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "30455cd60bbdb0e97814bada",
           "groups": "962b255607199725ba1d44dd",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "cf02cf79d9baea3e81c2efd4"
         },
         "sig": "0dbd24b4f432908d98851826"
       },
@@ -4720,7 +5596,9 @@
         ],
         "previous": {
           "day": "c6198200482c16baca8d1082",
-          "groups": "47cc74935e8f09dcdbd5afba"
+          "detail": "63329f2d443cee1ce06e8240",
+          "groups": "47cc74935e8f09dcdbd5afba",
+          "race": "435a68da4e62c0f250b35422"
         },
         "sig": "cb39cc0cb742b6f45cb7da70"
       },
@@ -4731,8 +5609,10 @@
         "previous": {
           "close": "f3d79d0c96963f9fde3c20d6",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "331f9585ff2bcc0303ed94e5",
           "groups": "c335eea49a61c9641df4860c",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "e37f3dfcf5306b62197fb1e9"
         },
         "sig": "9280017def540903916c55c5"
       },
@@ -4742,7 +5622,9 @@
         ],
         "previous": {
           "day": "a993dd9efe5fdb30530b5621",
-          "groups": "d011026bc323574cdcb28652"
+          "detail": "c0c3b5d1ff91239766922565",
+          "groups": "d011026bc323574cdcb28652",
+          "race": "218e16e844b271181ba8c658"
         },
         "sig": "42d8b076658ed4b92be178ac"
       },
@@ -4751,7 +5633,9 @@
           "z-2027-29669"
         ],
         "previous": {
-          "day": "839536cd40a1bff266a8cd54"
+          "day": "839536cd40a1bff266a8cd54",
+          "detail": "fa2637d6c7d5c47dc0a2f317",
+          "race": "8951ce0b4726630fa09c1e1e"
         },
         "sig": "e965dda15b6a27a50f58d775"
       },
@@ -4762,8 +5646,10 @@
         "previous": {
           "close": "4b1f9c29a363f99178ded088",
           "day": "5a13f6cac6e6dc9b3aeeb73c",
+          "detail": "ce838ad0f71b25aaeb2a5c55",
           "groups": "997b3a6e57f975122f5b06f1",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "649c7ec6ed3eced859ec9bb3"
         },
         "sig": "20c547f97e7699c9105e3bc9"
       },
@@ -4773,7 +5659,9 @@
         ],
         "previous": {
           "day": "1774c54a3f49ca69be687ea8",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "25ba56872b114e0d7b88a638",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "228353f6df7dc6d2f533fdb0"
         },
         "sig": "53b7b91dfd9aaef91ab344b0"
       },
@@ -4783,7 +5671,9 @@
         ],
         "previous": {
           "day": "73d9a42ac9988e8d05effc49",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "0c321618dbf2401c95057080",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "be3d4b3e967f67e8080ff3e6"
         },
         "sig": "65ac980414f912e9f3bba440"
       },
@@ -4793,7 +5683,9 @@
         ],
         "previous": {
           "day": "eb4f26e694f2d6764136b1bf",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "bfb9e85c317e131b0b261ad7",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "be7a220ac796bad71da82546"
         },
         "sig": "73c676851cfc73bd928364b9"
       },
@@ -4804,8 +5696,10 @@
         "previous": {
           "close": "a5984467a20440629d9458f8",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "a2361739bacd788d172c2c95",
           "groups": "544cb78c5e43eaa733dfa51d",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "aaf85ed3071b8c4b527454c5"
         },
         "sig": "e6b4e6043ec86b8e0921df4f"
       },
@@ -4816,8 +5710,10 @@
         "previous": {
           "close": "116d28707bdc1bcc126b9a3c",
           "day": "969f579d95c885836a4c7dcd",
+          "detail": "ca613e8315e4821c580e914d",
           "groups": "a3c81774ccf7aeadcdf4a11c",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "35724b3fd6d3b7788c39153c"
         },
         "sig": "cae858fbc3992885c7f74492"
       },
@@ -4828,8 +5724,10 @@
         "previous": {
           "close": "3cd562a32d4daf0535845740",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "eabd04f6eec48cdc435c29b7",
           "groups": "35f5f89d39c669b0095fe846",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "5aa4f8c0fb6b4b5235680a34"
         },
         "sig": "5d329cc26283f6e6b64c7c87"
       },
@@ -4840,8 +5738,10 @@
         "previous": {
           "close": "bf3b68d4c764fc04f6d6ad63",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "c84c6b3c177570fb704a3939",
           "groups": "40d659733d9efad2b2fc592b",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "97e989cf2c5f3d4f24a077f3"
         },
         "sig": "f39c5ce09f6c277d862173be"
       },
@@ -4852,8 +5752,10 @@
         "previous": {
           "close": "367685af6af128fc2bd4b5a3",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "a32d0d5bf0d954d64bedb57c",
           "groups": "52b1ed86fea2578a8b219cf7",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "b6856228f15618e0b2272f91"
         },
         "sig": "8dc9d883a513adf7f790ce17"
       },
@@ -4864,8 +5766,10 @@
         "previous": {
           "close": "263c9c716f0d0aa826f4b893",
           "day": "d4d4be6af998d08ed6ebb3d2",
+          "detail": "1d741a290cd908835c6f0a10",
           "groups": "9efacbf5a8b83a83925ad3b2",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "3bbc381bccef92546b3a1558"
         },
         "sig": "3090df4c1f62d6f22ba6911f"
       },
@@ -4875,7 +5779,9 @@
         ],
         "previous": {
           "day": "f2d4dba171ea9dff1008e8ee",
-          "groups": "d37b36a1c5eb1d7b9e9e3820"
+          "detail": "06da8560f84fb4e104dd3af3",
+          "groups": "d37b36a1c5eb1d7b9e9e3820",
+          "race": "17bd099ec626ba5905c4352d"
         },
         "sig": "bb665a45c3f847fbe71cfeec"
       },
@@ -4885,7 +5791,9 @@
         ],
         "previous": {
           "day": "1733d41c933f297f3a5f5062",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "588b65e85e8fc77a40845ed2",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "13deb2a1c090352cd024c922"
         },
         "sig": "5042a31883b386843746b0e8"
       },
@@ -4896,8 +5804,10 @@
         "previous": {
           "close": "7ff9c5e91816b68a875ffc34",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "a8be1d5f89c2aea445a2be6d",
           "groups": "9d830703f39fbdaebad5d3ca",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "e9b6244e43ad71afcd0afe5b"
         },
         "sig": "150e151ae2f8030f24befff0"
       },
@@ -4908,8 +5818,10 @@
         "previous": {
           "close": "d3f271259d231e46a005d15c",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "a4194062622bdaf0b52cec3f",
           "groups": "5f586a5aa6eb2b8d21ab844f",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "4b72831242d784442f935f0b"
         },
         "sig": "8d1bde6083170aa26f1f5261"
       },
@@ -4918,7 +5830,9 @@
           "z-2027-48257"
         ],
         "previous": {
-          "day": "8976ff59b3013e66a191e234"
+          "day": "8976ff59b3013e66a191e234",
+          "detail": "f85914872bbbf433472288d5",
+          "race": "00c17755481a11a9863264e8"
         },
         "sig": "8c56c75791ddf9bccec0b171"
       },
@@ -4929,8 +5843,10 @@
         "previous": {
           "close": "209acf0d16ec2a3d7a03ad7e",
           "day": "211132027c15b277ba76db50",
+          "detail": "cd1c3d84a1f30c7a96529c07",
           "groups": "5267a2a7ebde0fa9919ee1db",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "df06f2afa377f545f24a590f"
         },
         "sig": "8aa9b94260e3c977c9e63c43"
       },
@@ -4940,7 +5856,9 @@
         ],
         "previous": {
           "day": "26c28516918999ad77260f89",
-          "groups": "d4e7ab1f360fa8f04e298a46"
+          "detail": "e515d9d0c00fd178a5889d09",
+          "groups": "d4e7ab1f360fa8f04e298a46",
+          "race": "50aa626280b4e5c177c254ca"
         },
         "sig": "0254743d65493d9a91a9eda0"
       },
@@ -4950,7 +5868,9 @@
         ],
         "previous": {
           "day": "cd779c24c2f90723a41093e2",
-          "groups": "a1b20430491d8075a9b5786c"
+          "detail": "0fc97c5d7b056fd39a36869c",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "ea639c156d09b969bc1e8c01"
         },
         "sig": "1a74a17915b4db810cc8f34c"
       },
@@ -4960,7 +5880,9 @@
         ],
         "previous": {
           "day": "4b10038aa8ffe23acd670bf3",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "94dfcc856006d9a4aa38dfc8",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "f9b5cfd5267d9a52aafd381d"
         },
         "sig": "1e9cd11af8ec02a68ed8764d"
       },
@@ -4971,8 +5893,10 @@
         "previous": {
           "close": "62d5b3237d8eecbb4726cb2f",
           "day": "cd779c24c2f90723a41093e2",
+          "detail": "27be43a8e1067d6b2da2cf74",
           "groups": "8e108d0230ca5f87a5dc9625",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "af5305ac68463bc71c2a5923"
         },
         "sig": "9a42c749690299b2fd905dde"
       },
@@ -4983,8 +5907,10 @@
         "previous": {
           "close": "680c1e0d9fcd1baa20454f8b",
           "day": "82e52215e20721d7ba16a09e",
+          "detail": "b8c5d3ed0796d14a06ef1332",
           "groups": "3a0ffd164a3eb2e16dc8aeec",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "ddb3eaa03f25be385a8f8665"
         },
         "sig": "1fdfda339840c705555d6684"
       },
@@ -4995,8 +5921,10 @@
         "previous": {
           "close": "b23224fa8b3715001596f06e",
           "day": "7ab391a77e935f375cdcc7fb",
+          "detail": "483ee257dfe04e6cc6287bab",
           "groups": "63a353046f0c5c81f5345fb3",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "48ea5074552b1dd12b975907"
         },
         "sig": "a09f1a9f8afdf6bd3e59e808"
       },
@@ -5007,8 +5935,10 @@
         "previous": {
           "close": "4bb774c7343d0b57456e8f1b",
           "day": "fedbc833a529d5951377d3b5",
+          "detail": "a1bf0714b45d56eb04136ba0",
           "groups": "59f657660d13074dc9720076",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "f6b46e47f11d8052b8cc9d26"
         },
         "sig": "d75e90e50889f56d86eea7a6"
       },
@@ -5018,7 +5948,9 @@
         ],
         "previous": {
           "day": "8a38f1f09eef2611dcb80a57",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "3dbaafdc076b9769ff3fa1c2",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "b5aab4cc4246f3d6aac45420"
         },
         "sig": "cbf6376b91178133fd512acb"
       },
@@ -5028,7 +5960,9 @@
         ],
         "previous": {
           "day": "9dabc066eb8fc4be3e42fbfd",
-          "groups": "d57cbefb3436550a88eaa520"
+          "detail": "a602c574b91669b43ddfce36",
+          "groups": "d57cbefb3436550a88eaa520",
+          "race": "3eedcbef1241c1242bf9d1be"
         },
         "sig": "f1bb55856fed98896d19c63b"
       },
@@ -5039,8 +5973,10 @@
         "previous": {
           "close": "e93e51144e2912c6f2779c62",
           "day": "74150891b8b01a7c3f590c9f",
+          "detail": "c7b865d643cd65c05dcc170b",
           "groups": "779239eb62c82b4d13dc998e",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2de26e0d71d147c50466d7ed"
         },
         "sig": "d079a1ae0319414d55a69ce7"
       },
@@ -5050,7 +5986,9 @@
         ],
         "previous": {
           "day": "d362e9f72b9d92e51a04de08",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "a07647045555dcb9f13c4dc9",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "32623c27497602b791d347d0"
         },
         "sig": "717efdba861ee5247e822279"
       },
@@ -5061,8 +5999,10 @@
         "previous": {
           "close": "de53901b1beaf0b8efbcdadc",
           "day": "a49d1995bdd629367a7ac739",
+          "detail": "dec5b0e3a1ae89cb57db7dcc",
           "groups": "75e7ca41dba81a856d6bfad5",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "461385817ec0bdf0550cf0c0"
         },
         "sig": "3dfb48cf10df481ce20ce25f"
       },
@@ -5078,8 +6018,10 @@
         "previous": {
           "close": "d4f0fbed4ac759fac0053a06",
           "day": "c6e96cbadf288de8b341adf3",
+          "detail": "ff7b33867a11a97b11d72ffa",
           "groups": "26b2209d8615bf2a60360eca",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "1168095511803a66d58648bf"
         },
         "sig": "c1242b565cc626e82b2c7bd2"
       },
@@ -5090,8 +6032,10 @@
         "previous": {
           "close": "8febd28f6505f579af7c39e6",
           "day": "8b6fb02ab95d766646053ea5",
+          "detail": "3f18dc66b5ef942d8fddd83f",
           "groups": "e602763064b4ab2e031defa7",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "252899586a3a28fb69531e5f"
         },
         "sig": "a872057014001f76273fae19"
       },
@@ -5101,7 +6045,9 @@
         ],
         "previous": {
           "day": "2bd0ec569bf0216f4776ec11",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "75a6cac7e12ddf1150ef0432",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "c47e639d2ce0efeac6106121"
         },
         "sig": "7a921348074eb479b050c05a"
       },
@@ -5111,7 +6057,9 @@
         ],
         "previous": {
           "day": "7548a1e73ccc4f645e530be1",
-          "groups": "b223c63ef31db51d2f865f8c"
+          "detail": "6b6bafea3fe6e8d69688e9b3",
+          "groups": "b223c63ef31db51d2f865f8c",
+          "race": "1b4c29177f47e341a3a4ffe9"
         },
         "sig": "bcde41e9e513765480b39d93"
       },
@@ -5121,7 +6069,9 @@
         ],
         "previous": {
           "day": "eeacadb9be23bbbedaaba4d5",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "0e33b98b7ea20993d38d9d19",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "db26a5f69c3dba7cbcfd718d"
         },
         "sig": "3ca220e5566685724ba85a65"
       },
@@ -5131,7 +6081,9 @@
         ],
         "previous": {
           "day": "00cc25587e99242bf0f55fc5",
-          "groups": "c23758f5d606d666d9050331"
+          "detail": "70ad606e229624e0d54cc1d6",
+          "groups": "c23758f5d606d666d9050331",
+          "race": "764ffd2094f9d430e3a8dcbb"
         },
         "sig": "14638039207ad5839325cc8b"
       },
@@ -5142,8 +6094,10 @@
         "previous": {
           "close": "0da02de439dd9033595ef70f",
           "day": "d221c5e90ca9792976346967",
+          "detail": "bc0b995de52741e1396c80bd",
           "groups": "2ae542871d2402ccaaed6b4e",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "d775b5bfc8031b229df4339f"
         },
         "sig": "11aae4fa598c83c29c621f59"
       },
@@ -5154,8 +6108,10 @@
         "previous": {
           "close": "a0c065f83335ee369eac7ac7",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "96ecc6b22140d3535824e0b7",
           "groups": "3daeb86971252a32cb619fa5",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "cfbf5af163db17b5f9e1b692"
         },
         "sig": "aa722a4a995257c3667d5213"
       },
@@ -5165,7 +6121,9 @@
         ],
         "previous": {
           "day": "26c28516918999ad77260f89",
-          "groups": "984f7f841567eaf3dd8c500a"
+          "detail": "e515d9d0c00fd178a5889d09",
+          "groups": "984f7f841567eaf3dd8c500a",
+          "race": "aa56a19d305fa94a620bac22"
         },
         "sig": "2f911a7340e1a052ecf15f29"
       },
@@ -5175,7 +6133,9 @@
         ],
         "previous": {
           "day": "bb26764127f8a255a6de457a",
-          "groups": "c8ee54c1609711cf9873448b"
+          "detail": "70ad606e229624e0d54cc1d6",
+          "groups": "c8ee54c1609711cf9873448b",
+          "race": "ac3265dfb222a8238ce64182"
         },
         "sig": "962aea7b797508615477547e"
       },
@@ -5186,8 +6146,10 @@
         "previous": {
           "close": "e960a1899cdbc354b8705add",
           "day": "c985f5b58b2c1c3094b7b9fb",
+          "detail": "bce7b7be745628d47794ef9d",
           "groups": "3531e7195d39d15968ebabca",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "3686a82ec8dde13ed916afec"
         },
         "sig": "c7fc986a160b226997a3c00e"
       },
@@ -5198,8 +6160,10 @@
         "previous": {
           "close": "3cd562a32d4daf0535845740",
           "day": "3f028dffd2e1d39212732567",
+          "detail": "6b45a35cb5b07bc3948326ed",
           "groups": "48063c279cec69e55bf41a35",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "e151554c13b270fe348f83b4"
         },
         "sig": "cc39dc293b23de85d140f8a9"
       },
@@ -5209,7 +6173,9 @@
         ],
         "previous": {
           "day": "adac8c4c578aa33d1c4da128",
-          "groups": "4ceddbecb78052a7c55ff730"
+          "detail": "17f8abdad133f072673e6699",
+          "groups": "4ceddbecb78052a7c55ff730",
+          "race": "9ccd497daaf0a92d3cd7196e"
         },
         "sig": "1cd266e67b8e39b8ef92a13c"
       },
@@ -5219,7 +6185,9 @@
         ],
         "previous": {
           "day": "c9af1a69d9ac9029a23bdcee",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "21a5abab46f2d91adbf9fd89",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "eeec04a81f7d250ac6a60c66"
         },
         "sig": "064a311f5000f9c987034253"
       },
@@ -5229,7 +6197,9 @@
         ],
         "previous": {
           "day": "4159a453ec0ac12159f2c97b",
-          "groups": "5bc985b172dbec2fcfe7a6c9"
+          "detail": "10d684a3f0f7576d4625d37e",
+          "groups": "5bc985b172dbec2fcfe7a6c9",
+          "race": "c8c95e0a8147771ec4d8e2f9"
         },
         "sig": "f20cffb1b522e62cd7052f4a"
       },
@@ -5240,8 +6210,10 @@
         "previous": {
           "close": "953b7cba3e10f402f1e2bcdb",
           "day": "66e65e4146f64db8cec735b3",
+          "detail": "8acf87c23dde3b3e0194222c",
           "groups": "74b065a5888e2100d0eef75a",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "a127e446c7a887945bd211f1"
         },
         "sig": "4b2a44d6cac08aac32909258"
       },
@@ -5251,7 +6223,9 @@
         ],
         "previous": {
           "day": "2e3d2a4c4733ba7c82b7f7bc",
-          "groups": "3c3a84a6fc549169472d1ba8"
+          "detail": "6b6bafea3fe6e8d69688e9b3",
+          "groups": "3c3a84a6fc549169472d1ba8",
+          "race": "4462fccea190b2888aa875a3"
         },
         "sig": "8f2dd84f8752093993cb64ee"
       },
@@ -5261,7 +6235,9 @@
         ],
         "previous": {
           "day": "46f7f6b00ade034ca9eaa78a",
-          "groups": "5046b2d26c28a6b461d33bae"
+          "detail": "6b6bafea3fe6e8d69688e9b3",
+          "groups": "5046b2d26c28a6b461d33bae",
+          "race": "44b45ecd38556ea0c0a59ae2"
         },
         "sig": "6d743c9bceb881efa8d08462"
       },
@@ -5271,7 +6247,9 @@
         ],
         "previous": {
           "day": "d221c5e90ca9792976346967",
-          "groups": "2f783dacf1e79bcdfdbc65a8"
+          "detail": "50c2929b8c61c9973bc407fa",
+          "groups": "2f783dacf1e79bcdfdbc65a8",
+          "race": "c3ac74c7faec84a4567aa749"
         },
         "sig": "5f6de1680933dc2a0c7c1a0f"
       },
@@ -5282,8 +6260,10 @@
         "previous": {
           "close": "039c877f6ec3385118bfa749",
           "day": "060ff5e60e648354c2500ff4",
+          "detail": "7e8379ea3fd0e98d7221094c",
           "groups": "11d11899ae0304d9e1c513e4",
-          "note": "a97026916aed32cfb3e623d9"
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "65f4e90cb4aebbe121bae95f"
         },
         "sig": "3206939475570ebabe8b0661"
       },
@@ -5293,7 +6273,9 @@
         ],
         "previous": {
           "day": "074c6c14d7fe37657e512020",
-          "groups": "fb709e9dc6ebc46f98b30549"
+          "detail": "6b6bafea3fe6e8d69688e9b3",
+          "groups": "fb709e9dc6ebc46f98b30549",
+          "race": "ee78db71cdd1f63e234901ec"
         },
         "sig": "f230291f4be5eaeb2173379d"
       },
@@ -5302,7 +6284,9 @@
           "z-2027-90004"
         ],
         "previous": {
-          "day": "79e7a325d0cbda46fbf080ea"
+          "day": "79e7a325d0cbda46fbf080ea",
+          "detail": "2a72c887ac0edc6028f6cbad",
+          "race": "37afe4512ab200ba5d914408"
         },
         "sig": "84c84b88d264c3979105d094"
       }
