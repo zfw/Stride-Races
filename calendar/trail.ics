@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 X-WR-CALNAME:行迹 · 越野赛事
 BEGIN:VEVENT
 UID:emei-2027-10@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270411
 SUMMARY:深行 · The North Face 100 峨眉山越野挑战赛 · 问道周
@@ -13,15 +13,16 @@ SUMMARY:深行 · The North Face 100 峨眉山越野挑战赛 · 问道周
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n深行户外\n开始报名 2026-12-11 10:00:00+08:00\n
  报名截止 2026-12-18 16:30:00+08:00\n预报名已结束，抽签结果
- 时间待核对。按所在组别分枪。\n问道6K、问道18K。预报
- 名已截止，分枪见各组说明。请关注「峨眉山越野挑战
- 赛」公众号，强装与 GPX 待当届官方确认。\nhttps://zuicool.
- com/event/35028
+ 时间待核对。按所在组别分枪。 按当届分组规程列赛日
+ 。运营方年度计划与规程日期不一致，出行前请核对最
+ 新公告。\n问道6K、问道18K。预报名已截止，分枪见各组
+ 说明。请关注「峨眉山越野挑战赛」公众号，强装与 GPX
+  待当届官方确认。\nhttps://zuicool.com/event/35028
 URL:https://zfw.github.io/Stride-Races/#emei-2027-10
 END:VEVENT
 BEGIN:VEVENT
 UID:emei-2027-11@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:深行 · The North Face 100 峨眉山越野挑战赛 · 问道周
@@ -29,15 +30,16 @@ SUMMARY:深行 · The North Face 100 峨眉山越野挑战赛 · 问道周
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n深行户外\n开始报名 2026-12-11 10:00:00+08:00\n
  报名截止 2026-12-18 16:30:00+08:00\n预报名已结束，抽签结果
- 时间待核对。按所在组别分枪。\n问道28K、问道42K。预报
- 名已截止，分枪见各组说明。请关注「峨眉山越野挑战
- 赛」公众号，强装与 GPX 待当届官方确认。\nhttps://zuicool.
- com/event/35028
+ 时间待核对。按所在组别分枪。 按当届分组规程列赛日
+ 。运营方年度计划与规程日期不一致，出行前请核对最
+ 新公告。\n问道28K、问道42K。预报名已截止，分枪见各组
+ 说明。请关注「峨眉山越野挑战赛」公众号，强装与 GPX
+  待当届官方确认。\nhttps://zuicool.com/event/35028
 URL:https://zfw.github.io/Stride-Races/#emei-2027-11
 END:VEVENT
 BEGIN:VEVENT
 UID:emei-2027-17@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:深行 · The North Face 100 峨眉山越野挑战赛 · 巅峰周
@@ -45,15 +47,16 @@ SUMMARY:深行 · The North Face 100 峨眉山越野挑战赛 · 巅峰周
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n深行户外\n开始报名 2026-12-11 10:00:00+08:00\n
  报名截止 2026-12-18 16:30:00+08:00\n预报名已结束，抽签结果
- 时间待核对。按所在组别分枪。\n巅峰102K、巅峰102K四人
- 接力。预报名已截止，分枪见各组说明。请关注「峨眉
- 山越野挑战赛」公众号，强装与 GPX 待当届官方确认。\nh
- ttps://zuicool.com/event/35028
+ 时间待核对。按所在组别分枪。 按当届分组规程列赛日
+ 。运营方年度计划与规程日期不一致，出行前请核对最
+ 新公告。\n巅峰102K、巅峰102K四人接力。预报名已截止，
+ 分枪见各组说明。请关注「峨眉山越野挑战赛」公众号
+ ，强装与 GPX 待当届官方确认。\nhttps://zuicool.com/event/35028
 URL:https://zfw.github.io/Stride-Races/#emei-2027-17
 END:VEVENT
 BEGIN:VEVENT
 UID:emei-2027-18@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:深行 · The North Face 100 峨眉山越野挑战赛 · 巅峰周
@@ -61,15 +64,16 @@ SUMMARY:深行 · The North Face 100 峨眉山越野挑战赛 · 巅峰周
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n深行户外\n开始报名 2026-12-11 10:00:00+08:00\n
  报名截止 2026-12-18 16:30:00+08:00\n预报名已结束，抽签结果
- 时间待核对。按所在组别分枪。\n巅峰27K、巅峰50K。预报
- 名已截止，分枪见各组说明。请关注「峨眉山越野挑战
- 赛」公众号，强装与 GPX 待当届官方确认。\nhttps://zuicool.
- com/event/35028
+ 时间待核对。按所在组别分枪。 按当届分组规程列赛日
+ 。运营方年度计划与规程日期不一致，出行前请核对最
+ 新公告。\n巅峰27K、巅峰50K。预报名已截止，分枪见各组
+ 说明。请关注「峨眉山越野挑战赛」公众号，强装与 GPX
+  待当届官方确认。\nhttps://zuicool.com/event/35028
 URL:https://zfw.github.io/Stride-Races/#emei-2027-18
 END:VEVENT
 BEGIN:VEVENT
 UID:gz100-27@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270115
 DTEND;VALUE=DATE:20270118
 SUMMARY:广州100 · 各组电子轨迹
@@ -85,7 +89,7 @@ URL:https://zfw.github.io/Stride-Races/#gz100-27
 END:VEVENT
 BEGIN:VEVENT
 UID:hk100-27@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
 SUMMARY:香港100 · HK100
@@ -99,7 +103,7 @@ URL:https://zfw.github.io/Stride-Races/#hk100-27
 END:VEVENT
 BEGIN:VEVENT
 UID:hkhalf-27@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270122
 DTEND;VALUE=DATE:20270123
 SUMMARY:香港100 · The Half
@@ -113,7 +117,7 @@ URL:https://zfw.github.io/Stride-Races/#hkhalf-27
 END:VEVENT
 BEGIN:VEVENT
 UID:hkthird-27@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270121
 DTEND;VALUE=DATE:20270122
 SUMMARY:香港100 · The Third
@@ -126,7 +130,7 @@ URL:https://zfw.github.io/Stride-Races/#hkthird-27
 END:VEVENT
 BEGIN:VEVENT
 UID:hs-27@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270329
 SUMMARY:黄山徽州古城百公里越野赛
@@ -139,7 +143,7 @@ URL:https://zfw.github.io/Stride-Races/#hs-27
 END:VEVENT
 BEGIN:VEVENT
 UID:huanglong-newyear-2027@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:黄龙五彩池新年登高赛
@@ -152,43 +156,49 @@ URL:https://zfw.github.io/Stride-Races/#huanglong-newyear-2027
 END:VEVENT
 BEGIN:VEVENT
 UID:major-2027-canyons@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270422
 DTEND;VALUE=DATE:20270426
 SUMMARY:UTMB Major · Canyons Endurance Runs
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n美洲 Major。日期为当地赛事周，各组起跑
  日请以分站公告为准。持续跟踪报名、强装、赛道及关
- 门调整。\nhttps://utmb.world/UTMB-World-Series-Majors
+ 门调整。 United States of America·Auburn\, California。组别名称
+ 为距离级别，实际里程、组别及发枪时间以当届规程为
+ 准。\nhttps://utmb.world/UTMB-World-Series-Majors
 URL:https://zfw.github.io/Stride-Races/#major-2027-canyons
 END:VEVENT
 BEGIN:VEVENT
 UID:major-2027-kodiak@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20271007
 DTEND;VALUE=DATE:20271011
 SUMMARY:UTMB Major · Kodiak Ultra Marathons
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n美洲 Major。日期为当地赛事周，各组起跑
  日请以分站公告为准。持续跟踪报名、强装、赛道及关
- 门调整。\nhttps://utmb.world/UTMB-World-Series-Majors
+ 门调整。 United States of America·Big Bear Lake\, California。组别
+ 名称为距离级别，实际里程、组别及发枪时间以当届规
+ 程为准。\nhttps://utmb.world/UTMB-World-Series-Majors
 URL:https://zfw.github.io/Stride-Races/#major-2027-kodiak
 END:VEVENT
 BEGIN:VEVENT
 UID:major-2027-uta@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270513
 DTEND;VALUE=DATE:20270517
 SUMMARY:UTMB Major · Ultra-Trail Australia
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n大洋洲 Major。日期为当地赛事周，各组起
  跑日请以分站公告为准。持续跟踪报名、强装、赛道及
- 关门调整。\nhttps://utmb.world/UTMB-World-Series-Majors
+ 关门调整。 Australia·Katoomba\, New South Wales。组别名称为距
+ 离级别，实际里程、组别及发枪时间以当届规程为准。\n
+ https://utmb.world/UTMB-World-Series-Majors
 URL:https://zfw.github.io/Stride-Races/#major-2027-uta
 END:VEVENT
 BEGIN:VEVENT
 UID:major-2027-valdaran@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270707
 DTEND;VALUE=DATE:20270712
 SUMMARY:UTMB Major · Val d’Aran
@@ -197,13 +207,14 @@ DESCRIPTION:越野\nUTMB Iberia\n开始报名 2026-09-23\n报名截止 2026
  -09-29\n仅 TDL、PDA、EXP 抽签，均为当地 11:00 开始与截止。
  其余组别 10 月 7 日优先、9 日普通报名。\n欧洲 Major。日
  期为当地赛事周，各组起跑日请以分站公告为准。持续
- 跟踪报名、强装、赛道及关门调整。\nhttps://utmb.world/UTMB-
- World-Series-Majors
+ 跟踪报名、强装、赛道及关门调整。 Spain·Vielha - Val d'Ara
+ n。组别名称为距离级别，实际里程、组别及发枪时间以
+ 当届规程为准。\nhttps://utmb.world/UTMB-World-Series-Majors
 URL:https://zfw.github.io/Stride-Races/#major-2027-valdaran
 END:VEVENT
 BEGIN:VEVENT
 UID:major-2027-wildstrubel@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270909
 DTEND;VALUE=DATE:20270913
 SUMMARY:UTMB Major · Wildstrubel
@@ -211,13 +222,15 @@ TRANSP:TRANSPARENT
 DESCRIPTION:越野\n开始报名 2026-11-17 10:00:00+01:00\n瑞士时间。
  有效 UTMB Index 持有人优先 48 小时，直接报名，无抽签。\
  n欧洲 Major。日期为当地赛事周，各组起跑日请以分站公
- 告为准。持续跟踪报名、强装、赛道及关门调整。\nhttps:
- //utmb.world/UTMB-World-Series-Majors
+ 告为准。持续跟踪报名、强装、赛道及关门调整。 Switzer
+ land·Crans Montana。组别名称为距离级别，实际里程、组别
+ 及发枪时间以当届规程为准。\nhttps://utmb.world/UTMB-World-Ser
+ ies-Majors
 URL:https://zfw.github.io/Stride-Races/#major-2027-wildstrubel
 END:VEVENT
 BEGIN:VEVENT
 UID:mogan-27-cmg@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:莫干山 by UTMB · CMG
@@ -232,7 +245,7 @@ URL:https://zfw.github.io/Stride-Races/#mogan-27-cmg
 END:VEVENT
 BEGIN:VEVENT
 UID:mogan-27-dmg@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:莫干山 by UTMB · DMG
@@ -247,7 +260,7 @@ URL:https://zfw.github.io/Stride-Races/#mogan-27-dmg
 END:VEVENT
 BEGIN:VEVENT
 UID:mogan-27-emg@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:莫干山 by UTMB · EMG
@@ -261,7 +274,7 @@ URL:https://zfw.github.io/Stride-Races/#mogan-27-emg
 END:VEVENT
 BEGIN:VEVENT
 UID:mogan-27-fmg@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270418
 DTEND;VALUE=DATE:20270419
 SUMMARY:莫干山 by UTMB · FMG
@@ -275,7 +288,7 @@ URL:https://zfw.github.io/Stride-Races/#mogan-27-fmg
 END:VEVENT
 BEGIN:VEVENT
 UID:mogan-27-mmg@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270416
 DTEND;VALUE=DATE:20270417
 SUMMARY:莫干山 by UTMB · MMG
@@ -290,7 +303,7 @@ URL:https://zfw.github.io/Stride-Races/#mogan-27-mmg
 END:VEVENT
 BEGIN:VEVENT
 UID:mogan-27-nmg@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:莫干山 by UTMB · NMG
@@ -303,7 +316,7 @@ URL:https://zfw.github.io/Stride-Races/#mogan-27-nmg
 END:VEVENT
 BEGIN:VEVENT
 UID:nh-dh-27@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270322
 SUMMARY:宁海 · 东海云顶跑山赛
@@ -317,7 +330,7 @@ URL:https://zfw.github.io/Stride-Races/#nh-dh-27
 END:VEVENT
 BEGIN:VEVENT
 UID:panda-2027@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270326
 DTEND;VALUE=DATE:20270329
 SUMMARY:2027熊猫蜀道山超级越野赛
@@ -332,8 +345,404 @@ DESCRIPTION:越野\n柴古唐斯\n开始报名 2026-10-03 10:00:00+08:00\n
 URL:https://zfw.github.io/Stride-Races/#panda-2027
 END:VEVENT
 BEGIN:VEVENT
+UID:trail-2027-06159ca3bab3@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+SUMMARY:2027 Hornindalsrokken SkyRace®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nNorway。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/hornindalsrokken-skyrace-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-06159ca3bab3
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-138966652752@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:2027 Merbabu SkyUltra
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nIndonesia。组别名称为距离级别，实际里程
+ 及发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single
+ -race/merbabu-skyultra-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-138966652752
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-39e19c35e409@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270807
+DTEND;VALUE=DATE:20270808
+SUMMARY:2027 Syv Søstre SkyRace®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nNorway。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/syv-sostre-skyrace-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-39e19c35e409
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-3a2cbda9d6b9@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:2027 Stoked Scramble
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCanada。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/stoked-scramble-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-3a2cbda9d6b9
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-42c9b3a2c31d@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270827
+DTEND;VALUE=DATE:20270828
+SUMMARY:2027 Stoked VK
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCanada。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/stoked-vk-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-42c9b3a2c31d
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-4675e97b1fa5@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:2027 Monte Rosa SkySummit
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nItaly。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/monte-rosa-skysummit-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-4675e97b1fa5
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-490f869bce26@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:2027 Paggaio Trail Run
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nGreece。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/paggaio-trail-run-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-490f869bce26
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-522fbc120633@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:2027 Skyrunning European Championships - SKY
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSpain。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。 欧洲天空跑锦标赛，仅限国
+ 家队。\nhttps://www.skyrunning.com/single-race/2027-skyrunning-european
+ -championships-sky/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-522fbc120633
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-56154cd21261@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:2027 Merbabu SkyRace®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nIndonesia。组别名称为距离级别，实际里程
+ 及发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single
+ -race/merbabu-skyrace-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-56154cd21261
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-5c5a47afad70@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270717
+DTEND;VALUE=DATE:20270718
+SUMMARY:2027 Wildside SkyRace®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCanada。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/wildside-skyrace-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-5c5a47afad70
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-66ae23f75109@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270507
+SUMMARY:2027 Skyrunning European Championships - VERTICAL
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSpain。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。 欧洲天空跑锦标赛，仅限国
+ 家队。\nhttps://www.skyrunning.com/single-race/2027-skyrunning-european
+ -championships-vertical/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-66ae23f75109
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-6fc02dcf2583@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:2027 Monte Rosa SkyMarathon
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nItaly。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/monte-rosa-skymarathon-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-6fc02dcf2583
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-7034fdbe3ded@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270626
+SUMMARY:2027 Minotaur VK
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCanada。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/minotaur-vk-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-7034fdbe3ded
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-74ef4b2f481f@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:2027 The Stoked Ultra
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCanada。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/the-stoked-ultra-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-74ef4b2f481f
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-84829b52f87f@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:2027 North Bend Trail Fest
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nUSA。组别名称为距离级别，实际里程及发
+ 枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-race/
+ north-bend-trail-fest-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-84829b52f87f
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-89c23c94ef30@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:2027 Merbabu SkyMarathon
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nIndonesia。组别名称为距离级别，实际里程
+ 及发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single
+ -race/merbabu-skymarathon-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-89c23c94ef30
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-92566dec1fdc@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:2027 AMA VK2
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nItaly。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/ama-vk2-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-92566dec1fdc
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-927bc55c143e@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270814
+DTEND;VALUE=DATE:20270815
+SUMMARY:2027 Skånevik SkyRace®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nNorway。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/skanevik-skyrace-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-927bc55c143e
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-9ad81f0eb456@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:2027 Kambos Mountain Race
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCyprus。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/kambos-mountain-race-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-9ad81f0eb456
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-a0c096b62ca3@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+SUMMARY:2027 Snow Running Sierra Nevada
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSpain。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/snow-running-sierra-nevada-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-a0c096b62ca3
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-a2d9744ae77a@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:2027 Domusa Teknik 15MLK
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSpain。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/domusa-teknik-15mlk-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-a2d9744ae77a
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-a452a4816df2@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270612
+DTEND;VALUE=DATE:20270613
+SUMMARY:2027 Monte Rosa SkyRace®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nItaly。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/monte-rosa-skyrace-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-a452a4816df2
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-ab86ff5e7a56@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270508
+DTEND;VALUE=DATE:20270509
+SUMMARY:2027 Domusa Teknik 40MLK
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSpain。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。 同期举办欧洲天空跑锦标赛
+  SKYULTRA，锦标赛仅限国家队。\nhttps://www.skyrunning.com/single
+ -race/domusa-teknik-40mlk-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-ab86ff5e7a56
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-e2b93b741d9f@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270918
+SUMMARY:2027 TORX® TOR60 - LA VAPELENENTSE
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nValpelline - Valle d'Aosta - Italy。组别名称为距
+ 离级别，实际里程及发枪时间以当届规程为准。\nhttps://t
+ orxtrail.com/tor60-la-vapelenentse/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-e2b93b741d9f
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-e9e0d47a7cb8@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270507
+DTEND;VALUE=DATE:20270508
+SUMMARY:2027 Domusa Teknik KB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSpain。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/domusa-teknik-kb-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-e9e0d47a7cb8
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-ec7d81f29183@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:2027 Helicon Mountain Race
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nGreece。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/helicon-mountain-race-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-ec7d81f29183
+END:VEVENT
+BEGIN:VEVENT
+UID:trail-2027-ef866379ff06@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:2027 Minotaur SkyRace®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCanada。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://www.skyrunning.com/single-ra
+ ce/minotaur-skyrace-2027/
+URL:https://zfw.github.io/Stride-Races/#trail-2027-ef866379ff06
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-alsace@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270517
+SUMMARY:Trail Alsace by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nFrance·Obernai。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://alsace.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-alsace
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-amazean@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270503
+SUMMARY:Amazean Jungle Thailand by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nThailand·Betong。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://amazean.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-amazean
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-andorra@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270610
+DTEND;VALUE=DATE:20270614
+SUMMARY:Trail 100 Andorra by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nAndorra·Ordino。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://andorra.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-andorra
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-arcofattrition@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270122
+DTEND;VALUE=DATE:20270125
+SUMMARY:Arc of Attrition by UTMB®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nUnited Kingdom·Perranporth\, Cornwall\, UK。组别名
+ 称为距离级别，实际里程及发枪时间以当届规程为准。\n
+ https://arcofattrition.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-arcofattrition
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-borealys@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270813
+DTEND;VALUE=DATE:20270816
+SUMMARY:Boréalys Mont-Tremblant by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCanada·Mont-Tremblant \, Quebec\, Canada。组别名
+ 称为距离级别，实际里程及发枪时间以当届规程为准。\n
+ https://borealys.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-borealys
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-bucovina@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270723
+DTEND;VALUE=DATE:20270726
+SUMMARY:Bucovina Ultra Rocks by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nRomania·Câmpulung Moldovenesc。组别名称为距离
+ 级别，实际里程及发枪时间以当届规程为准。\nhttps://buco
+ vina.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-bucovina
+END:VEVENT
+BEGIN:VEVENT
 UID:utmb-2027-ccc@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:霞慕尼总决赛 · CCC（100K）
@@ -347,8 +756,224 @@ DESCRIPTION:越野\nUTMB Group\n开始报名 2027-01-19\n报名截止 2027-
 URL:https://zfw.github.io/Stride-Races/#utmb-2027-ccc
 END:VEVENT
 BEGIN:VEVENT
+UID:utmb-2027-chianti@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270318
+DTEND;VALUE=DATE:20270322
+SUMMARY:Chianti Ultra Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nItaly·Radda in Chianti。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://chianti.ut
+ mb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-chianti
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-chihuahua@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270924
+DTEND;VALUE=DATE:20270927
+SUMMARY:Chihuahua by UTMB®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nMexico·Chihuahua。组别名称为距离级别，实
+ 际里程及发枪时间以当届规程为准。\nhttps://chihuahua.utmb.w
+ orld
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-chihuahua
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-desertrats@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270412
+SUMMARY:Desert RATS Trail Running Festival by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nUnited States of America·Fruita\, Colorado。组别名
+ 称为距离级别，实际里程及发枪时间以当届规程为准。\n
+ https://desertrats.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-desertrats
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-eiger@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270714
+DTEND;VALUE=DATE:20270719
+SUMMARY:Eiger Ultra Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSwitzerland·Grindelwald。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://eiger.utmb
+ .world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-eiger
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-gauja@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270806
+DTEND;VALUE=DATE:20270809
+SUMMARY:Gauja Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nLatvia·Cesis\, Latvia。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://gauja.utmb.wo
+ rld
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-gauja
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-grindstone@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270927
+SUMMARY:Grindstone Trail Running Festival
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nUnited States of America·Natural Chimneys Park\, VA。
+ 组别名称为距离级别，实际里程及发枪时间以当届规程
+ 为准。\nhttps://grindstone.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-grindstone
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-istria@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270405
+SUMMARY:Istria 100 by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCroatia·Umag\, Istria。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://istria.utmb.w
+ orld
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-istria
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-julianalps@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270917
+DTEND;VALUE=DATE:20270920
+SUMMARY:Julian Alps Trail Run by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSlovenia·Kranjska Gora。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://julianalps
+ .utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-julianalps
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-kackar@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270910
+DTEND;VALUE=DATE:20270913
+SUMMARY:Kaçkar by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nTürkiye·Ayder Village。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://kackar.utm
+ b.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-kackar
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-kagaspa@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270621
+SUMMARY:Kagaspa Trail Endurance 100 by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nJapan·Yamanaka Onsen\, Yamanaka-za。组别名称为
+ 距离级别，实际里程及发枪时间以当届规程为准。\nhttps:
+ //kagaspa.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-kagaspa
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-kat@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270808
+SUMMARY:KAT100 by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nAustria·Fieberbrunn。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://kat.utmb.worl
+ d
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-kat
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-kullamannen@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271107
+SUMMARY:Kullamannen by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSweden·Mölle。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://kullamannen.utmb.wo
+ rld
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-kullamannen
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-laketoba@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270611
+DTEND;VALUE=DATE:20270614
+SUMMARY:Trail of the Kings - Lake Toba by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nIndonesia·Samosir\, Lake Toba。组别名称为距离
+ 级别，实际里程及发枪时间以当届规程为准。\nhttps://lake
+ toba.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-laketoba
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-lavaredo@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270623
+DTEND;VALUE=DATE:20270628
+SUMMARY:La Sportiva Lavaredo Ultra Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nItaly·Cortina d'Ampezzo。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://lavaredo.u
+ tmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-lavaredo
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-malaysia@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270904
+DTEND;VALUE=DATE:20270906
+SUMMARY:Malaysia Ultra-Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nMalaysia·Taiping\, Perak。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://malaysia.u
+ tmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-malaysia
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-mozart@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:mozart 100 by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nAustria·Fuschl am see。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://mozart.utmb.w
+ orld
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-mozart
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-mrww@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270719
+SUMMARY:Monte Rosa Walserwaeg by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nItaly·Gressoney Saint Jean。组别名称为距离级
+ 别，实际里程及发枪时间以当届规程为准。\nhttps://mrww.ut
+ mb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-mrww
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-mut@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270527
+DTEND;VALUE=DATE:20270531
+SUMMARY:Mountain Ultra Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSouth Africa·George。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://mut.utmb.worl
+ d
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-mut
+END:VEVENT
+BEGIN:VEVENT
 UID:utmb-2027-occ@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270828
 DTEND;VALUE=DATE:20270829
 SUMMARY:霞慕尼总决赛 · OCC（50K）
@@ -362,8 +987,161 @@ DESCRIPTION:越野\nUTMB Group\n开始报名 2027-01-19\n报名截止 2027-
 URL:https://zfw.github.io/Stride-Races/#utmb-2027-occ
 END:VEVENT
 BEGIN:VEVENT
+UID:utmb-2027-ohmeudeus@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270503
+SUMMARY:Oh Meu Deus by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nPortugal·Seia。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://ohmeudeus.utmb.worl
+ d
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-ohmeudeus
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-paraty@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270927
+SUMMARY:Paraty Brazil by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nBrazil·Paraty。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://paraty.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-paraty
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-puerto-vallarta@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270304
+DTEND;VALUE=DATE:20270307
+SUMMARY:Puerto Vallarta by UTMB®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nMexico·Puerto Vallarta。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://puerto-val
+ larta.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-puerto-vallarta
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-quito@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270730
+DTEND;VALUE=DATE:20270802
+SUMMARY:Quito Trail Ecuador by UTMB®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nEcuador·Quito。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://quito.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-quito
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-restonica@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270708
+DTEND;VALUE=DATE:20270711
+SUMMARY:Restonica Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nFrance·Corte。组别名称为距离级别，实际里
+ 程及发枪时间以当届规程为准。\nhttps://restonica.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-restonica
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-rothrock@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Rothrock by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nUnited States of America·State College\, PA。组别
+ 名称为距离级别，实际里程及发枪时间以当届规程为准
+ 。\nhttps://rothrock.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-rothrock
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-saint-jacques@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270618
+DTEND;VALUE=DATE:20270621
+SUMMARY:Trail du Saint Jacques by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nFrance·Le Puy en Velay。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://saint-jacq
+ ues.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-saint-jacques
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-snowbasin@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270916
+DTEND;VALUE=DATE:20270919
+SUMMARY:Snowbasin by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nUnited States of America·Ogden\, UT。组别名称为
+ 距离级别，实际里程及发枪时间以当届规程为准。\nhttps:
+ //snowbasin.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-snowbasin
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-snowdonia@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270514
+DTEND;VALUE=DATE:20270517
+SUMMARY:Eryri by UTMB®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nUnited Kingdom·Llanberis\, North Wales。组别名称
+ 为距离级别，实际里程及发枪时间以当届规程为准。\nhtt
+ ps://snowdonia.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-snowdonia
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-speedgoat@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270722
+DTEND;VALUE=DATE:20270725
+SUMMARY:Speedgoat Mountain Races by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nUnited States of America·Sandy\, Utah。组别名称
+ 为距离级别，实际里程及发枪时间以当届规程为准。\nhtt
+ ps://speedgoat.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-speedgoat
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-tarawera@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270213
+DTEND;VALUE=DATE:20270215
+SUMMARY:Tarawera Ultra-Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nNew Zealand·Rotorua\, New Zealand。组别名称为距
+ 离级别，实际里程及发枪时间以当届规程为准。\nhttps://t
+ arawera.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-tarawera
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-tenerife@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270411
+SUMMARY:Tenerife Bluetrail by UTMB®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSpain·Puerto de La Cruz - Tenerife。组别名称为
+ 距离级别，实际里程及发枪时间以当届规程为准。\nhttps:
+ //tenerife.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-tenerife
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-torrencial@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270624
+DTEND;VALUE=DATE:20270628
+SUMMARY:Torrencial Chile by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nChile·Valdivia\, Chile。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://torrencial
+ .utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-torrencial
+END:VEVENT
+BEGIN:VEVENT
 UID:utmb-2027-utmb@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270825
 DTEND;VALUE=DATE:20270826
 SUMMARY:霞慕尼总决赛 · UTMB（100M）
@@ -377,8 +1155,79 @@ DESCRIPTION:越野\nUTMB Group\n开始报名 2027-01-19\n报名截止 2027-
 URL:https://zfw.github.io/Stride-Races/#utmb-2027-utmb
 END:VEVENT
 BEGIN:VEVENT
+UID:utmb-2027-ventoux@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270423
+DTEND;VALUE=DATE:20270426
+SUMMARY:Grand Raid Ventoux by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nFrance·Malaucène。组别名称为距离级别，实
+ 际里程及发枪时间以当届规程为准。\nhttps://ventoux.utmb.wor
+ ld
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-ventoux
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-verbier@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270709
+DTEND;VALUE=DATE:20270712
+SUMMARY:Trail Verbier St Bernard by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nSwitzerland·Verbier。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://verbier.utmb.
+ world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-verbier
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-vietnamhighlands@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270111
+SUMMARY:Vietnam Highlands Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nVietnam。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。\nhttps://vietnamhighlands.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-vietnamhighlands
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-whistler@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270625
+DTEND;VALUE=DATE:20270628
+SUMMARY:Ultra Trail Whistler by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nCanada·Creekside Plaza。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://whistler.u
+ tmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-whistler
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-xtrail@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270305
+DTEND;VALUE=DATE:20270308
+SUMMARY:Xtrail by UTMB®
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n台湾 · Chinese Taipei·Kenting。组别名称为距
+ 离级别，实际里程及发枪时间以当届规程为准。\nhttps://x
+ trail.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-xtrail
+END:VEVENT
+BEGIN:VEVENT
+UID:utmb-2027-zugspitz@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270617
+DTEND;VALUE=DATE:20270620
+SUMMARY:Zugspitz Ultra Trail by UTMB
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\nGermany·Garmisch-Partenkirchen。组别名称为距离
+ 级别，实际里程及发枪时间以当届规程为准。\nhttps://zugs
+ pitz.utmb.world
+URL:https://zfw.github.io/Stride-Races/#utmb-2027-zugspitz
+END:VEVENT
+BEGIN:VEVENT
 UID:weihai100-27@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270423
 DTEND;VALUE=DATE:20270426
 SUMMARY:威海100超级越野赛
@@ -391,7 +1240,7 @@ URL:https://zfw.github.io/Stride-Races/#weihai100-27
 END:VEVENT
 BEGIN:VEVENT
 UID:xmtrail-27-kit@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270312
 DTEND;VALUE=DATE:20270315
 SUMMARY:战马厦门越野赛
@@ -405,22 +1254,76 @@ DESCRIPTION:越野\n开始报名 2026-12-22 10:00:00+08:00\n报名截止 20
 URL:https://zfw.github.io/Stride-Races/#xmtrail-27-kit
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2026-22160@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270102
+SUMMARY:2026-2027香港跨年越野赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-13 23:59:00+08:00\n发枪 2026-12-
+ 31 23:59:59+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 香港岛大潭郊野公园烧烤场。跨年起跑，名额 500 人。\nh
+ ttps://zuicool.com/event/22160
+URL:https://zfw.github.io/Stride-Races/#z-2026-22160
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-11564@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270123
+DTEND;VALUE=DATE:20270124
+SUMMARY:2027 SALT 广州阿那亚·九龙湖He BURGER越野训练跑
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-16 23:59:00+08:00\n发枪 2027-01-
+ 23 08:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 广东 广州市 广州阿那亚。组别名称为距离级别，实际里
+ 程及发枪时间以当届规程为准。\nhttps://zuicool.com/event/1156
+ 4
+URL:https://zfw.github.io/Stride-Races/#z-2027-11564
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-12330@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:2027FUGA训练赛东山站暨2027东山迎新跑
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-11-11 18:00:00+08:00\n发枪 2027-01-
+ 10 09:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏·苏州·东山。组别名称为距离级别，实际里程及发
+ 枪时间以当届规程为准。\nhttps://zuicool.com/event/12330
+URL:https://zfw.github.io/Stride-Races/#z-2027-12330
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-12688@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:拓路者2027环湖云顶越野赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2027-02-15 23:59:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n浙江
-  台州市 黄岩区 北洋镇长潭村野山浪客大洋彼岸营地。
- 原定日期已延期，现按调整后的比赛日期显示。\nhttps://z
- uicool.com/event/12688
+DESCRIPTION:越野\n报名截止 2027-02-15 23:59:00+08:00\n发枪 2027-03-
+ 07 09:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n浙江 台州市 黄岩区 北洋镇长潭村
+ 野山浪客大洋彼岸营地。原定日期已延期，现按调整后
+ 的比赛日期显示。\nhttps://zuicool.com/event/12688
 URL:https://zfw.github.io/Stride-Races/#z-2027-12688
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-13255@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:2027余姚四明山登山系列赛（陆埠站）暨第八届迎新
+ 登高大会
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-15 17:00:00+08:00\n截止为最酷
+ 渠道信息，可能提前满额。\n浙江·宁波·余姚市陆埠镇
+ 阳明温泉山庄。组别名称为距离级别，实际里程及发枪
+ 时间以当届规程为准。\nhttps://zuicool.com/event/13255
+URL:https://zfw.github.io/Stride-Races/#z-2027-13255
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-15362@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270313
 DTEND;VALUE=DATE:20270315
 SUMMARY:越野东海—2027舟山群岛穿越之旅暨黄金联赛中国系
@@ -433,32 +1336,35 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-15362
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-16011@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270314
 DTEND;VALUE=DATE:20270315
 SUMMARY:杨时故里·2027将乐100越野挑战赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n开始报名 2026-12-01 08:00:00+08:00\n福建 三明
- 市 将乐县 将乐县人民政府前广场。赛期以当届组委会公
- 告为准。\nhttps://zuicool.com/event/16011
+DESCRIPTION:越野\n开始报名 2026-12-01 08:00:00+08:00\n报名截止 20
+ 27-01-01 23:59:00+08:00\n发枪 2027-03-14 06:30:00+08:00\n截止为最酷
+ 渠道信息，可能提前满额。\n福建 三明市 将乐县 将乐县
+ 人民政府前广场。赛期以当届组委会公告为准。\nhttps://z
+ uicool.com/event/16011
 URL:https://zfw.github.io/Stride-Races/#z-2027-16011
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-17963@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:冰超·2027林海雪原穿越赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2026-12-27 23:59:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n黑龙
- 江 牡丹江市 海林市 林海雪原风景区（治山火车站）。
- 赛期以当届组委会公告为准。\nhttps://zuicool.com/event/17963
+DESCRIPTION:越野\n报名截止 2026-12-27 23:59:00+08:00\n发枪 2027-01-
+ 02 10:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n黑龙江 牡丹江市 海林市 林海雪原
+ 风景区（治山火车站）。赛期以当届组委会公告为准。\n
+ https://zuicool.com/event/17963
 URL:https://zfw.github.io/Stride-Races/#z-2027-17963
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-20783@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:2027 MAMMUT山野荣耀调兵山越野赛
@@ -470,20 +1376,35 @@ DESCRIPTION:越野\n报名截止 2027-01-08 23:59:00+08:00\n先报先得，
 URL:https://zfw.github.io/Stride-Races/#z-2027-20783
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-21579@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:哲壹道-第八届西山登高祈福跑
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-25 18:53:00+08:00\n截止为最酷
+ 渠道信息，可能提前满额。\n北京 海淀区 北京西山国家
+ 森林。组别名称为距离级别，实际里程及发枪时间以当
+ 届规程为准。\nhttps://zuicool.com/event/21579
+URL:https://zfw.github.io/Stride-Races/#z-2027-21579
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-21601@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:无锡走马观湖马山行
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n先报先得，额满即止。\n江苏 无锡市 滨湖
- 区 无锡马山如愿客栈。原定日期已延期，现按调整后的
- 比赛日期显示。\nhttps://zuicool.com/event/21601
+DESCRIPTION:越野\n报名截止 2026-11-10 11:04:00+08:00\n发枪 2027-03-
+ 28 08:00:00+08:00\n先报先得，额满即止。 截止为最酷渠道信
+ 息，可能提前满额。\n江苏 无锡市 滨湖区 无锡马山如愿
+ 客栈。原定日期已延期，现按调整后的比赛日期显示。\n
+ https://zuicool.com/event/21601
 URL:https://zfw.github.io/Stride-Races/#z-2027-21601
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-24669@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:2027苏州穹窿山迎新跑山赛
@@ -497,21 +1418,36 @@ DESCRIPTION:越野\n开始报名 2026-11-04 08:58:00+08:00\n报名截止 20
 URL:https://zfw.github.io/Stride-Races/#z-2027-24669
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-25222@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:2027思凯乐瓢虫越野跑训练赛·连云港站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-31 23:59:00+08:00\n发枪 2027-02-
+ 28 07:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏 连云港市 海州区 海州凤凰山公园南门。组别名称
+ 为距离级别，实际里程及发枪时间以当届规程为准。\nhtt
+ ps://zuicool.com/event/25222
+URL:https://zfw.github.io/Stride-Races/#z-2027-25222
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-25991@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:户外特工·2027西宏越野系列赛之打鼓岭站
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2026-12-31 12:00:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n安徽
-  黄山市 黟县 打鼓岭景区。原定日期已延期，现按调整
- 后的比赛日期显示。\nhttps://zuicool.com/event/25991
+DESCRIPTION:越野\n报名截止 2026-12-31 12:00:00+08:00\n发枪 2027-01-
+ 17 08:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n安徽 黄山市 黟县 打鼓岭景区。原
+ 定日期已延期，现按调整后的比赛日期显示。\nhttps://zuic
+ ool.com/event/25991
 URL:https://zfw.github.io/Stride-Races/#z-2027-25991
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-25997@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
 SUMMARY:2027辽阳弓长岭越野赛
@@ -521,8 +1457,34 @@ DESCRIPTION:越野\n开始报名 2027-01-11\n辽宁弓长岭，组别详见
 URL:https://zfw.github.io/Stride-Races/#z-2027-25997
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-26043@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:2027 FUGA训练赛-虞山站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-01 18:00:00+08:00\n发枪 2027-03-
+ 07 07:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏 · 常熟市·虞山言子墓广场。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://zuicool.co
+ m/event/26043
+URL:https://zfw.github.io/Stride-Races/#z-2027-26043
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-26485@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270113
+DTEND;VALUE=DATE:20270121
+SUMMARY:Ultra Gobi AlUla 2027
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n沙特阿拉伯 AlUla。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://zuicool.com/e
+ vent/26485
+URL:https://zfw.github.io/Stride-Races/#z-2027-26485
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-27348@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:马特宏·2027“虎纠100”鼓山·鼓岭山径赛暨趣野少
@@ -536,7 +1498,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-27348
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-27433@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270307
 DTEND;VALUE=DATE:20270308
 SUMMARY:悍途户外·2027晋江穿越三山越野赛
@@ -549,7 +1511,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-27433
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-27784@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:2027Outopia 抱福脚跑山赛
@@ -561,8 +1523,36 @@ DESCRIPTION:越野\n西湖跑山赛组委会\n开始报名 2026-12-09 10:00
 URL:https://zfw.github.io/Stride-Races/#z-2027-27784
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-28156@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:珠峰2027铜锣湾天使之翼训练赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-31 23:59:00+08:00\n发枪 2027-01-
+ 10 07:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 广东 深圳市 龙华区 招商银行雅宝支行。组别名称为距
+ 离级别，实际里程及发枪时间以当届规程为准。\nhttps://z
+ uicool.com/event/28156
+URL:https://zfw.github.io/Stride-Races/#z-2027-28156
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-28480@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:2026深圳KidsTrail青少年越野赛（冬季赛）
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-03 23:59:00+08:00\n发枪 2027-01-
+ 10 08:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 广东 深圳市 东湖公园 自由女神像广场。组别名称为距
+ 离级别，实际里程及发枪时间以当届规程为准。\nhttps://z
+ uicool.com/event/28480
+URL:https://zfw.github.io/Stride-Races/#z-2027-28480
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-29139@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270124
 DTEND;VALUE=DATE:20270125
 SUMMARY:2027清流大丰山越野赛
@@ -575,7 +1565,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-29139
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-29669@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270516
 DTEND;VALUE=DATE:20270517
 SUMMARY:2027吉安武功山越野赛
@@ -587,7 +1577,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-29669
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-30036@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:2027山鬼大坡系列活动“冬藏锋”-藏锋出鞘
@@ -601,7 +1591,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-30036
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-35776@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270528
 DTEND;VALUE=DATE:20270531
 SUMMARY:2027FUGA巴图鲁关门山壹佰越野赛
@@ -614,7 +1604,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-35776
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-36667@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270327
 DTEND;VALUE=DATE:20270328
 SUMMARY:2027第三届环泰山春季越野赛
@@ -626,8 +1616,36 @@ DESCRIPTION:越野\n报名截止 2027-01-05 23:59:00+08:00\n先报先得，
 URL:https://zfw.github.io/Stride-Races/#z-2027-36667
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-38211@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270207
+DTEND;VALUE=DATE:20270208
+SUMMARY:2027海州石棚山·新春登高祈福行
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-31 23:59:00+08:00\n发枪 2027-02-
+ 07 09:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏 · 连云港市海州区石棚山风景区北门。组别名称为
+ 距离级别，实际里程及发枪时间以当届规程为准。\nhttps:
+ //zuicool.com/event/38211
+URL:https://zfw.github.io/Stride-Races/#z-2027-38211
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-41397@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:葛仙山龙门径寻仙步道2027第二届新年登高
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-28 23:59:00+08:00\n发枪 2027-01-
+ 10 09:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 四川·成都·彭州·葛仙山地区。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://zuicool.com/e
+ vent/41397
+URL:https://zfw.github.io/Stride-Races/#z-2027-41397
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-41616@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:2027千山越野赛
@@ -641,7 +1659,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-41616
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-43864@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
 SUMMARY:2027黄山环新安江百公里越野赛
@@ -653,7 +1671,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-43864
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-43886@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:2027“蜀山木兰行”仙峰山冰雪挑战赛
@@ -666,8 +1684,22 @@ DESCRIPTION:越野\n报名截止 2026-12-21 23:59:00+08:00\n发枪 2027-01-
 URL:https://zfw.github.io/Stride-Races/#z-2027-43886
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-44836@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:2027户外特工山顶见训练赛-无锡翠屏山站惊蛰越野
+ 赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-02-16 23:59:00+08:00\n截止为最酷
+ 渠道信息，可能提前满额。\n江苏·无锡·无锡现代农业
+ 博览园。组别名称为距离级别，实际里程及发枪时间以
+ 当届规程为准。\nhttps://zuicool.com/event/44836
+URL:https://zfw.github.io/Stride-Races/#z-2027-44836
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-45338@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:“奔跑卤阳·健康启航”2027渭南经开区环湖越野赛
@@ -681,21 +1713,21 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-45338
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-45573@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:拓路者·越半山跑山赛(南京长城站)
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2026-12-26 12:00:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n江苏
-  南京市 浦口区 南京珍珠泉风景区大草坪。原定日期已
- 延期，现按调整后的比赛日期显示。\nhttps://zuicool.com/even
- t/45573
+DESCRIPTION:越野\n报名截止 2026-12-26 12:00:00+08:00\n发枪 2027-01-
+ 02 09:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n江苏 南京市 浦口区 南京珍珠泉风
+ 景区大草坪。原定日期已延期，现按调整后的比赛日期
+ 显示。\nhttps://zuicool.com/event/45573
 URL:https://zfw.github.io/Stride-Races/#z-2027-45573
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-46637@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
 SUMMARY:2027黄岩九峰越野大师赛暨黄金联赛中国系列赛（九
@@ -713,8 +1745,22 @@ DESCRIPTION:越野\n柴古唐斯\n开始报名 2026-12-31 10:00:00+08:00\n
 URL:https://zfw.github.io/Stride-Races/#z-2027-46637
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-47136@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270227
+DTEND;VALUE=DATE:20270228
+SUMMARY:2027庆元宵·武汉九峰跑山ITRA训练赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-02-15 23:59:00+08:00\n发枪 2027-02-
+ 27 07:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 湖北 · 武汉九峰国家森林公园大门。组别名称为距离级
+ 别，实际里程及发枪时间以当届规程为准。\nhttps://zuicool
+ .com/event/47136
+URL:https://zfw.github.io/Stride-Races/#z-2027-47136
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-47816@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
 SUMMARY:泉州银行·2027清源山越野赛
@@ -730,20 +1776,22 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-47816
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-47828@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270328
 DTEND;VALUE=DATE:20270329
 SUMMARY:2027 Outopia莫干山云间花径越野跑
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n深行户外\n开始报名 2026-11-19 10:00:00+08:00\n
- 先到先得。3 月 26、27 日为报到，28 日比赛。\n浙江 湖州
- 市 德清县 莫干山国际旅游度假区 莫干山郡安里。赛期
- 以当届组委会公告为准。\nhttps://zuicool.com/event/47828
+ 报名截止 2026-11-30 23:59:00+08:00\n先到先得。3 月 26、27 日
+ 为报到，28 日比赛。 截止为最酷渠道信息，可能提前满
+ 额。\n浙江 湖州市 德清县 莫干山国际旅游度假区 莫干
+ 山郡安里。赛期以当届组委会公告为准。\nhttps://zuicool.co
+ m/event/47828
 URL:https://zfw.github.io/Stride-Races/#z-2027-47828
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-48257@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20271120
 DTEND;VALUE=DATE:20271121
 SUMMARY:2027穿越山海百公里越野赛
@@ -755,7 +1803,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-48257
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-51397@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270322
 SUMMARY:户外特工2027黄山西宏越野春季赛
@@ -768,32 +1816,34 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-51397
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-53545@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:2027侠们跑山·合肥大潜山站
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2026-12-25 14:30:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n安徽
-  合肥市 肥西县 铭传乡启明社区。赛期以当届组委会公
- 告为准。\nhttps://zuicool.com/event/53545
+DESCRIPTION:越野\n报名截止 2026-12-25 14:30:00+08:00\n发枪 2027-01-
+ 10 08:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n安徽 合肥市 肥西县 铭传乡启明社
+ 区。赛期以当届组委会公告为准。\nhttps://zuicool.com/event/5
+ 3545
 URL:https://zfw.github.io/Stride-Races/#z-2027-53545
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-56256@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:2027文县白马山寨跑山赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n开始报名 2026-12-21 10:00:00+08:00\n甘肃 陇南
- 市 文县 铁楼藏族乡 白马山寨。赛期以当届组委会公告
- 为准。\nhttps://zuicool.com/event/56256
+DESCRIPTION:越野\n开始报名 2026-12-21 10:00:00+08:00\n报名截止 20
+ 27-01-04 23:59:00+08:00\n截止为最酷渠道信息，可能提前满额
+ 。\n甘肃 陇南市 文县 铁楼藏族乡 白马山寨。赛期以当
+ 届组委会公告为准。\nhttps://zuicool.com/event/56256
 URL:https://zfw.github.io/Stride-Races/#z-2027-56256
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-57655@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270130
 DTEND;VALUE=DATE:20270131
 SUMMARY:2027猫仔洗面迎春趣跑
@@ -807,7 +1857,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-57655
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-57735@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:2027北京昌平居庸关长城垂直挑战赛
@@ -820,20 +1870,21 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-57735
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-58124@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:2027莫干山竹海山径赛暨PB扎根计划迎新跑
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2026-12-20 23:59:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n浙江
-  湖州市 德清县 莫干山镇庾村公园。赛期以当届组委会
- 公告为准。\nhttps://zuicool.com/event/58124
+DESCRIPTION:越野\n报名截止 2026-12-20 23:59:00+08:00\n发枪 2027-01-
+ 01 09:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n浙江 湖州市 德清县 莫干山镇庾村
+ 公园。赛期以当届组委会公告为准。\nhttps://zuicool.com/even
+ t/58124
 URL:https://zfw.github.io/Stride-Races/#z-2027-58124
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-58303@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:2027第五届穹窿天下山径赛
@@ -845,22 +1896,51 @@ DESCRIPTION:越野\n开始报名 2026-12-16\n报名截止 2027-02-22 23:59:
 URL:https://zfw.github.io/Stride-Races/#z-2027-58303
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-58679@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+SUMMARY:2027丫髻圣境跑山赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-31 23:59:00+08:00\n发枪 2027-02-
+ 21 08:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏·常州·溧阳·丫髻山。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://zuicool.com/event/5
+ 8679
+URL:https://zfw.github.io/Stride-Races/#z-2027-58679
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-58949@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270124
+DTEND;VALUE=DATE:20270125
+SUMMARY:2026纵情山野年终总决赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-13 20:00:00+08:00\n发枪 2027-01-
+ 24 08:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏 · 南京老山国家森林公园。组别名称为距离级别，
+ 实际里程及发枪时间以当届规程为准。\nhttps://zuicool.com/e
+ vent/58949
+URL:https://zfw.github.io/Stride-Races/#z-2027-58949
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-63535@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:Outopia·2027得意羊羊虞山新年轻越野跑
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2027-02-14 23:59:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n江苏
-  苏州市 常熟市 虞山街道虞山北路朱巷86-88号 蓝氧气森
- 林体育产业园 月畔山河集物文创户外店。赛期以当届组
- 委会公告为准。\nhttps://zuicool.com/event/63535
+DESCRIPTION:越野\n报名截止 2027-02-14 23:59:00+08:00\n发枪 2027-02-
+ 28 08:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n江苏 苏州市 常熟市 虞山街道虞山
+ 北路朱巷86-88号 蓝氧气森林体育产业园 月畔山河集物文
+ 创户外店。赛期以当届组委会公告为准。\nhttps://zuicool.co
+ m/event/63535
 URL:https://zfw.github.io/Stride-Races/#z-2027-63535
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-65697@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:2027怒小咖·怒江大峡谷咖啡越野赛
@@ -873,7 +1953,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-65697
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-66020@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270524
 SUMMARY:2027安踏冠军大连100越野赛
@@ -886,20 +1966,21 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-66020
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-67769@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270117
 DTEND;VALUE=DATE:20270118
 SUMMARY:2027第三届“酷爱山野·朝圣径山”越野赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2027-01-01 22:00:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n浙江
-  杭州市 临安区 白水涧景区停车场。赛期以当届组委会
- 公告为准。\nhttps://zuicool.com/event/67769
+DESCRIPTION:越野\n报名截止 2027-01-01 22:00:00+08:00\n发枪 2027-01-
+ 17 07:30:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n浙江 杭州市 临安区 白水涧景区停
+ 车场。赛期以当届组委会公告为准。\nhttps://zuicool.com/even
+ t/67769
 URL:https://zfw.github.io/Stride-Races/#z-2027-67769
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-69042@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270104
 SUMMARY:2027西双版纳勐海越野赛
@@ -911,47 +1992,134 @@ DESCRIPTION:越野\n报名截止 2026-12-01 23:59:00+08:00\n先报先得，
 URL:https://zfw.github.io/Stride-Races/#z-2027-69042
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-73168@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:2027 FUGA训练赛·重庆中梁山（中梁镇）站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-31 23:59:00+08:00\n发枪 2027-01-
+ 17 09:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 重庆市沙坪坝区中梁镇海石奇镜。组别名称为距离级别
+ ，实际里程及发枪时间以当届规程为准。\nhttps://zuicool.co
+ m/event/73168
+URL:https://zfw.github.io/Stride-Races/#z-2027-73168
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-73173@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:2027年UTO助力首百越野训练赛-宜兴站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-04 12:00:00+08:00\n发枪 2027-01-
+ 17 09:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏省宜兴市雅达小镇。组别名称为距离级别，实际里
+ 程及发枪时间以当届规程为准。\nhttps://zuicool.com/event/7317
+ 3
+URL:https://zfw.github.io/Stride-Races/#z-2027-73173
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-73619@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:2027飞鸟之约四季越野挑战赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2026-12-24 23:59:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n江苏
-  无锡市 宜兴市 阳羡雅达小镇中心广场。赛期以当届组
- 委会公告为准。\nhttps://zuicool.com/event/73619
+DESCRIPTION:越野\n报名截止 2026-12-24 23:59:00+08:00\n发枪 2027-01-
+ 03 09:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n江苏 无锡市 宜兴市 阳羡雅达小镇
+ 中心广场。赛期以当届组委会公告为准。\nhttps://zuicool.co
+ m/event/73619
 URL:https://zfw.github.io/Stride-Races/#z-2027-73619
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-74442@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270404
+DTEND;VALUE=DATE:20270405
+SUMMARY:2027FUGA训练赛光福站暨2027光福樱花跑
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-22 14:43:00+08:00\n发枪 2027-04-
+ 04 07:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏省苏州市吴中区光福镇。组别名称为距离级别，实
+ 际里程及发枪时间以当届规程为准。\nhttps://zuicool.com/even
+ t/74442
+URL:https://zfw.github.io/Stride-Races/#z-2027-74442
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-78587@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:2027杜鹃花海·阳江阳春鸡笼顶越野赛暨黄金联赛中
+ 国系列赛（鸡笼顶站）
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n开始报名 2027-01-14\n大众组报名超额抽签。
+ \n广东 阳江市 阳春市 鸡笼顶。组别名称为距离级别，实
+ 际里程及发枪时间以当届规程为准。 黄金联赛中国系列
+ 赛，起终点均为黄江小学。\nhttps://zuicool.com/event/78587
+URL:https://zfw.github.io/Stride-Races/#z-2027-78587
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-79064@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:2027春山锡行
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-03-14 23:59:00+08:00\n截止为最酷
+ 渠道信息，可能提前满额。\n江苏 · 无锡雪浪山风景区
+ 。组别名称为距离级别，实际里程及发枪时间以当届规
+ 程为准。\nhttps://zuicool.com/event/79064
+URL:https://zfw.github.io/Stride-Races/#z-2027-79064
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-79498@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270322
 SUMMARY:“丰扬杯”2027温岭黄金海岸跑山赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n开始报名 2026-12-17 10:00:00+08:00\n先报先得，
- 额满即止。\n浙江 台州市 温岭市 温岭石塘海上公路。赛
- 期以当届组委会公告为准。\nhttps://zuicool.com/event/79498
+DESCRIPTION:越野\n开始报名 2026-12-17 10:00:00+08:00\n报名截止 20
+ 26-12-17 16:05:00+08:00\n先报先得，额满即止。 截止为最酷渠
+ 道信息，可能提前满额。\n浙江 台州市 温岭市 温岭石塘
+ 海上公路。赛期以当届组委会公告为准。\nhttps://zuicool.co
+ m/event/79498
 URL:https://zfw.github.io/Stride-Races/#z-2027-79498
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-81550@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270109
+DTEND;VALUE=DATE:20270111
+SUMMARY:2026黄埔知识城越野赛暨户外特工广州山野挑战赛知
+ 识城站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-27 12:00:00+08:00\n截止为最酷
+ 渠道信息，可能提前满额。\n广州黄埔九龙坊古村。延期
+ 后 1 月 9 日为小勇士组，10 日为 24K 和 13K，36K 为两日赛
+ 。\nhttps://zuicool.com/event/81550
+URL:https://zfw.github.io/Stride-Races/#z-2027-81550
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-82901@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270125
 SUMMARY:UTCR·郁南站暨2027郁南越野赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n耐吉赛事\n正文为 1 月 23 至 24 日，与列表
- 日期冲突。1 月 5 日 18:00 仅为早鸟截止。\n广东 云浮市
-  郁南县 大王山国家森林公园-磨刀山考古遗址公园。列
- 表月份与正文有冲突，按正文列出 1 月，待组委会复核
- 。\nhttps://zuicool.com/event/82901
+DESCRIPTION:越野\n耐吉赛事\n报名截止 2027-01-05 18:00:00+08:00\n
+ 正文为 1 月 23 至 24 日，与列表日期冲突。1 月 5 日 18:00
+  仅为早鸟截止。 截止为最酷渠道信息，可能提前满额。
+ \n广东 云浮市 郁南县 大王山国家森林公园-磨刀山考古
+ 遗址公园。列表月份与正文有冲突，按正文列出 1 月，
+ 待组委会复核。\nhttps://zuicool.com/event/82901
 URL:https://zfw.github.io/Stride-Races/#z-2027-82901
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-84057@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:2027无锡惠山元旦迎新跑-云起惠山
@@ -964,7 +2132,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-84057
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-84747@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
 SUMMARY:2027百里杜鹃花径越野挑战赛
@@ -977,7 +2145,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-84747
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-84761@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:2027楠溪江跑山赛
@@ -989,8 +2157,22 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-84761
 STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-84830@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:2027有风·深汕合作区鲘门百安半岛山海徒步赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-05 22:00:00+08:00\n发枪 2027-01-
+ 17 07:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 广东深汕特别合作区鲘门百安半岛。组别名称为距离级
+ 别，实际里程及发枪时间以当届规程为准。\nhttps://zuicool
+ .com/event/84830
+URL:https://zfw.github.io/Stride-Races/#z-2027-84830
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-85320@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270319
 DTEND;VALUE=DATE:20270322
 SUMMARY:2027安踏冠军腾冲高黎贡超级山径赛
@@ -1004,8 +2186,22 @@ DESCRIPTION:越野\n开始报名 2026-12-12 18:00:00+08:00\n报名截止 20
 URL:https://zfw.github.io/Stride-Races/#z-2027-85320
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-85521@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:2027启航跑山训练营第47期——北尖站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-04 20:00:00+08:00\n发枪 2027-01-
+ 10 09:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 北京大觉寺停车场。组别名称为距离级别，实际里程及
+ 发枪时间以当届规程为准。 第 47 期由 2026 年 12 月延期
+ 至本日。\nhttps://zuicool.com/event/85521
+URL:https://zfw.github.io/Stride-Races/#z-2027-85521
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-85841@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
 SUMMARY:2027大K探索系列赛 | 第二届西施壁湖越野挑战赛
@@ -1018,7 +2214,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-85841
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-86671@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
 SUMMARY:2027五郎青羊神农架山径赛暨黄金联赛中国系列赛 (
@@ -1030,8 +2226,22 @@ DESCRIPTION:越野\n开始报名 2026-12-31 12:31:00+08:00\n湖北 神农
 URL:https://zfw.github.io/Stride-Races/#z-2027-86671
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-87162@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:2027探山越野虞山少儿山径赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-11-16 18:00:00+08:00\n发枪 2027-01-
+ 01 08:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏·常熟·虞山龙潭景区。组别名称为距离级别，实际
+ 里程及发枪时间以当届规程为准。\nhttps://zuicool.com/event/8
+ 7162
+URL:https://zfw.github.io/Stride-Races/#z-2027-87162
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-87535@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:SALOMON军嶂古道山川行
@@ -1044,7 +2254,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-87535
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-87719@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:FINAL月畔户外虞山收官赛
@@ -1059,7 +2269,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-87719
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-87841@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270110
 DTEND;VALUE=DATE:20270111
 SUMMARY:LaSportiva 2027迎新登高跑山赛
@@ -1072,33 +2282,49 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-87841
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-88215@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270103
 DTEND;VALUE=DATE:20270104
 SUMMARY:2027盐都之源·铁山古道山径赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2026-12-15 10:34:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n四川
-  自贡市 荣县 长山镇友爱社区居委会。赛期以当届组委
- 会公告为准。\nhttps://zuicool.com/event/88215
+DESCRIPTION:越野\n报名截止 2026-12-15 10:34:00+08:00\n发枪 2027-01-
+ 03 10:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n四川 自贡市 荣县 长山镇友爱社区
+ 居委会。赛期以当届组委会公告为准。\nhttps://zuicool.com/e
+ vent/88215
 URL:https://zfw.github.io/Stride-Races/#z-2027-88215
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-88804@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:崃户外·2026古道越野训练赛
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-15 23:59:00+08:00\n发枪 2027-01-
+ 01 08:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 四川省成都市邛崃南宝山旅游区游客中心。组别名称为
+ 距离级别，实际里程及发枪时间以当届规程为准。\nhttps:
+ //zuicool.com/event/88804
+URL:https://zfw.github.io/Stride-Races/#z-2027-88804
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-88880@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270102
 DTEND;VALUE=DATE:20270103
 SUMMARY:思凯乐2027翠云山SnowRun冰雪越野挑战赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n报名截止 2026-12-01 16:08:00+08:00\n先报先得，
- 额满即止。截止为最酷渠道时间，可能提前满额。\n河北
-  张家口市 崇礼区 翠云山旅游度假区。赛期以当届组委
- 会公告为准。\nhttps://zuicool.com/event/88880
+DESCRIPTION:越野\n报名截止 2026-12-01 16:08:00+08:00\n发枪 2027-01-
+ 02 09:00:00+08:00\n先报先得，额满即止。截止为最酷渠道时
+ 间，可能提前满额。\n河北 张家口市 崇礼区 翠云山旅游
+ 度假区。赛期以当届组委会公告为准。\nhttps://zuicool.com/e
+ vent/88880
 URL:https://zfw.github.io/Stride-Races/#z-2027-88880
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-89456@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:2027冲峰赛-广州天鹿湖站
@@ -1111,7 +2337,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-89456
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-90004@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
 SUMMARY:2027崇礼100越野赛
@@ -1123,7 +2349,7 @@ URL:https://zfw.github.io/Stride-Races/#z-2027-90004
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-90821@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270905
 DTEND;VALUE=DATE:20270906
 SUMMARY:2027崇礼之巅越野赛
@@ -1134,8 +2360,35 @@ DESCRIPTION:越野\n怪兽小太阳赛事\n年度赛历，报名与抽签
 URL:https://zfw.github.io/Stride-Races/#z-2027-90821
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-90863@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:2027年1月2日UTO助力首百越野训练赛·南京老山站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-25 16:39:00+08:00\n发枪 2027-01-
+ 02 09:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏 · 南京汤泉九龙湖。组别名称为距离级别，实际里
+ 程及发枪时间以当届规程为准。\nhttps://zuicool.com/event/9086
+ 3
+URL:https://zfw.github.io/Stride-Races/#z-2027-90863
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-91224@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:2027FUGA训练赛·北京香山迎新跑
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2026-12-01 13:55:00+08:00\n截止为最酷
+ 渠道信息，可能提前满额。\n北京 海淀区 北京香山玉皇
+ 百果。组别名称为距离级别，实际里程及发枪时间以当
+ 届规程为准。\nhttps://zuicool.com/event/91224
+URL:https://zfw.github.io/Stride-Races/#z-2027-91224
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-92819@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270101
 DTEND;VALUE=DATE:20270102
 SUMMARY:2027江阴暨阳花山新年越野跑
@@ -1148,43 +2401,75 @@ STATUS:CANCELLED
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-93084@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270410
 DTEND;VALUE=DATE:20270412
 SUMMARY:思凯乐·2027第五届下花园超级越野赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n开始报名 2026-12-16 10:00:00+08:00\n河北 张家
- 口市 下花园区 下花园区体育场。赛期以当届组委会公告
- 为准。\nhttps://zuicool.com/event/93084
+DESCRIPTION:越野\n开始报名 2026-12-16 10:00:00+08:00\n报名截止 20
+ 27-03-01 18:00:00+08:00\n截止为最酷渠道信息，可能提前满额
+ 。\n河北 张家口市 下花园区 下花园区体育场。赛期以当
+ 届组委会公告为准。\nhttps://zuicool.com/event/93084
 URL:https://zfw.github.io/Stride-Races/#z-2027-93084
 END:VEVENT
 BEGIN:VEVENT
 UID:z-2027-94385@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270624
 DTEND;VALUE=DATE:20270628
 SUMMARY:2027 Outopia 黄龙极限耐力赛
 TRANSP:TRANSPARENT
 DESCRIPTION:越野\n深行户外\n开始报名 2026-12-25 10:00:00+08:00\n
- 额满即止，含单日、双日及三日赛。\n四川 阿坝藏族羌
- 族自治州 松潘县 黄龙国家级风景名胜区-松潘古城。赛
- 期以当届组委会公告为准。\nhttps://zuicool.com/event/94385
+ 报名截止 2026-12-31 23:59:00+08:00\n额满即止，含单日、双日
+ 及三日赛。 截止为最酷渠道信息，可能提前满额。\n四
+ 川 阿坝藏族羌族自治州 松潘县 黄龙国家级风景名胜区-
+ 松潘古城。赛期以当届组委会公告为准。\nhttps://zuicool.co
+ m/event/94385
 URL:https://zfw.github.io/Stride-Races/#z-2027-94385
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-94472@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:2027户外特工山顶见越野训练赛-无锡惠山站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-03-05 18:00:00+08:00\n截止为最酷
+ 渠道信息，可能提前满额。\n江苏·无锡·无锡动物园停
+ 车场。组别名称为距离级别，实际里程及发枪时间以当
+ 届规程为准。\nhttps://zuicool.com/event/94472
+URL:https://zfw.github.io/Stride-Races/#z-2027-94472
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-94907@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270411
 DTEND;VALUE=DATE:20270412
 SUMMARY:2027蜀道·青泥岭山地挑战赛
 TRANSP:TRANSPARENT
-DESCRIPTION:越野\n先到先得，额满截止。\n甘肃徽县泰湖公
- 园，组别详见当届赛事页。\nhttps://zuicool.com/event/94907
+DESCRIPTION:越野\n报名截止 2026-11-27 17:29:00+08:00\n先到先得，
+ 额满截止。 截止为最酷渠道信息，可能提前满额。\n甘
+ 肃徽县泰湖公园，组别详见当届赛事页。\nhttps://zuicool.co
+ m/event/94907
 URL:https://zfw.github.io/Stride-Races/#z-2027-94907
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-95234@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:2027 UTO助力首百越野训练赛-无锡九龙湾站
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-01 11:00:00+08:00\n发枪 2027-01-
+ 10 09:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏 · 无锡市滨湖区胡埭九龙湾花园丽呈酒店。组别名
+ 称为距离级别，实际里程及发枪时间以当届规程为准。\n
+ https://zuicool.com/event/95234
+URL:https://zfw.github.io/Stride-Races/#z-2027-95234
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-96262@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270228
 DTEND;VALUE=DATE:20270301
 SUMMARY:RELO·2027杭州越野赛
@@ -1197,8 +2482,22 @@ DESCRIPTION:越野\n开始报名 2026-12-15 10:00:00+08:00\n报名截止 20
 URL:https://zfw.github.io/Stride-Races/#z-2027-96262
 END:VEVENT
 BEGIN:VEVENT
+UID:z-2027-96333@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:2027年FUGA训练赛-南京站（1月）
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-04 23:59:00+08:00\n发枪 2027-01-
+ 10 08:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 江苏省南京市浦口区江浦街道象山湖公园文化广场。组
+ 别名称为距离级别，实际里程及发枪时间以当届规程为
+ 准。\nhttps://zuicool.com/event/96333
+URL:https://zfw.github.io/Stride-Races/#z-2027-96333
+END:VEVENT
+BEGIN:VEVENT
 UID:z-2027-97188@zfw.github.io
-DTSTAMP:20261229T021800Z
+DTSTAMP:20261229T025400Z
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270517
 SUMMARY:2027HELLY HANSEN 司马台100长城越野赛
@@ -1207,5 +2506,33 @@ DESCRIPTION:越野\n8km 亲子先到先得，其他组超额抽签，5 月
   14 日领物。\n北京古北水镇，组别详见当届赛事页。\nhtt
  ps://zuicool.com/event/97188
 URL:https://zfw.github.io/Stride-Races/#z-2027-97188
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-97437@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:2027迎新登高活动暨2026年会活动
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-10 23:59:00+08:00\n发枪 2027-01-
+ 16 07:00:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 浙江 绍兴市 诸暨市 东白湖镇廖宅村鹊桥。组别名称为
+ 距离级别，实际里程及发枪时间以当届规程为准。\nhttps:
+ //zuicool.com/event/97437
+URL:https://zfw.github.io/Stride-Races/#z-2027-97437
+END:VEVENT
+BEGIN:VEVENT
+UID:z-2027-99054@zfw.github.io
+DTSTAMP:20261229T025400Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:哲壹道-2027第八届京西香巴拉迎春祈福跑
+TRANSP:TRANSPARENT
+DESCRIPTION:越野\n报名截止 2027-01-20 23:59:00+08:00\n发枪 2027-02-
+ 28 08:30:00+08:00\n截止为最酷渠道信息，可能提前满额。\n
+ 北京市石景山区八大处公园柳流山房文化剧场。组别名
+ 称为距离级别，实际里程及发枪时间以当届规程为准。\n
+ https://zuicool.com/event/99054
+URL:https://zfw.github.io/Stride-Races/#z-2027-99054
 END:VEVENT
 END:VCALENDAR
