@@ -1,0 +1,2952 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Stride//Race Calendar//ZH
+CALSCALE:GREGORIAN
+X-WR-CALNAME:行迹 · 马拉松赛事
+BEGIN:VEVENT
+UID:caa-2027-1@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:顺义后沙峪人才社区半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 1 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-1
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-101@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:南京半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n南京善跑\n开始报名 2026-12-21 10:00:00+08:00
+ \n报名截止 2027-01-04 18:00:00+08:00\n抽签 2027-01-18\n发枪 2027-0
+ 3-14 08:00:00+08:00\n首轮结果公布后至 1 月 23 日 18:00 缴费，
+ 未中签者可缴费参加二轮，1 月 29 日公布二轮结果。\n202
+ 7 年全国马拉松赛事名录第 101 项，江苏，半程。计划赛
+ 期以组委会后续公告为准。\nhttps://www.thepaper.cn/newsDetail_f
+ orward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-101
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-102@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:南京北岸马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 102 项，江
+ 苏，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-102
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-103@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:江阴半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 103 项，江
+ 苏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-103
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-104@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:盐城马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n南京善跑\n开始报名 2026-12-18 10:00:00+08:00
+ \n报名截止 2027-01-05 17:00:00+08:00\n发枪 2027-03-28 07:30:00+08:00
+ \n超额抽签，预计 1 月下旬公布。\n2027 年全国马拉松赛
+ 事名录第 104 项，江苏，全程/半程。计划赛期以组委会
+ 后续公告为准。\nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-104
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-105@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:世界田联路跑锦标赛暨扬州半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 105 项，江
+ 苏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-105
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-106@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:宿迁马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n南京善跑\n开始报名 2026-12-25 10:00:00+08:00
+ \n报名截止 2027-01-18 18:00:00+08:00\n发枪 2027-03-28 07:30:00+08:00
+ \n预计 2 月初公布抽签结果。\n2027 年全国马拉松赛事名
+ 录第 106 项，江苏，全程/半程。计划赛期以组委会后续
+ 公告为准。\nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-106
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-107@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:黄海森林半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 107 项，江
+ 苏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-107
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-108@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:淮安马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 108 项，江
+ 苏，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-108
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-109@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:连云港赣榆半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 109 项，江
+ 苏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-109
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-110@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:东海半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 110 项，江
+ 苏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-110
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-115@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:高淳半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 115 项，江
+ 苏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-115
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-116@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:扬州高邮大运河半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 116 项，江
+ 苏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-116
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-124@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:连云港·连岛半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 124 项，江
+ 苏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-124
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-125@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:南京马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 125 项，江
+ 苏，全程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-125
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-128@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:宁海马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n南京极致体育\n开始报名 2026-12-18 10:00:00
+ +08:00\n报名截止 2027-01-05 17:00:00+08:00\n抽签 2027-01-12 14:00:00
+ +08:00\n发枪 2027-03-07 07:30:00+08:00\n中签缴费至 1 月 15 日 17:
+ 00。\n2027 年全国马拉松赛事名录第 128 项，浙江，全程/
+ 半程。计划赛期以组委会后续公告为准。\nhttps://www.thepap
+ er.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-128
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-129@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:乐清半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-24 10:00:00+08:00\n报名截止
+  2026-12-31 10:00:00+08:00\n抽签 2027-01-01 10:00:00+08:00\n发枪 2027-
+ 03-07 07:30:00+08:00\n超额抽签并设候补，中签缴费至 1 月 5
+  日 10:00。\n2027 年全国马拉松赛事名录第 129 项，浙江，
+ 半程。计划赛期以组委会后续公告为准。\nhttps://www.thepap
+ er.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-129
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-13@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:怀柔长城马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 13 项，北
+ 京，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-13
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-130@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:温州龙湾半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n浙江青鸟捷出体育\n开始报名 2026-12-18 10
+ :00:00+08:00\n报名截止 2027-01-03 17:00:00+08:00\n预计 1 月上旬
+ 公布抽签结果。\n2027 年全国马拉松赛事名录第 130 项，
+ 浙江，半程。计划赛期以组委会后续公告为准。\nhttps://w
+ ww.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-130
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-131@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:桐乡半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-01 10:00:00+08:00\n报名截止
+  2026-12-18 18:00:00+08:00\n抽签 2026-12-25 10:00:00+08:00\n发枪 2027-
+ 03-14 07:30:00+08:00\n预报名时缴费，未中签原路退款。\n2027
+  年全国马拉松赛事名录第 131 项，浙江，半程。计划赛
+ 期以组委会后续公告为准。\nhttps://www.thepaper.cn/newsDetail_f
+ orward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-131
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-132@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:宁波马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 132 项，浙
+ 江，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-132
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-133@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:西湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 133 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-133
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-134@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:岱山海岬半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 134 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-134
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-135@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:丽水马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 135 项，浙
+ 江，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-135
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-136@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:奉化马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n路越（上海）体育发展有限公司\n开始
+ 报名 2026-12-22 10:00:00+08:00\n报名截止 2027-01-05 18:00:00+08:00\n
+ 发枪 2027-03-21 07:00:00+08:00\n先缴费，超额抽签。结果于 1
+  月 13 日前公布，具体时刻待定。\n2027 年全国马拉松赛
+ 事名录第 136 项，浙江，全程/半程。计划赛期以组委会
+ 后续公告为准。\nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-136
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-137@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:临平半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 137 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-137
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-138@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:杭州梦想小镇半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 138 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-138
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-139@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:龙游半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 139 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-139
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-14@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:海淀马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 14 项，北
+ 京，全程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-14
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-140@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:绍兴上虞半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 140 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-140
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-148@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:横店马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 148 项，浙
+ 江，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-148
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-15@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:北京房山良乡大学城半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 15 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-15
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-157@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:开化钱江源马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 157 项，浙
+ 江，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-157
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-158@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:太湖图影半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 158 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-158
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-159@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:诸暨西施半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 159 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-159
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-16@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:“两园一河”·永定河半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 16 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-16
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-160@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:平湖金山半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 160 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-160
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-161@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:舟山群岛马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 161 项，浙
+ 江，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-161
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-162@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:衢州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 162 项，浙
+ 江，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-162
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-163@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:义乌半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 163 项，浙
+ 江，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-163
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-164@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:杭州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 164 项，浙
+ 江，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-164
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-167@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:花亭湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 167 项，安
+ 徽，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-167
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-168@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:合肥半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 168 项，安
+ 徽，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-168
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-17@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:北京京西永定河马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 17 项，北
+ 京，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-17
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-171@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:合肥紫蓬山半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 171 项，安
+ 徽，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-171
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-172@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:铜陵半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 172 项，安
+ 徽，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-172
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-173@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:和县半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 173 项，安
+ 徽，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-173
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-174@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:阜阳马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 174 项，安
+ 徽，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-174
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-175@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:蚌埠马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 175 项，安
+ 徽，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-175
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-176@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:怀宁半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 176 项，安
+ 徽，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-176
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-181@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:淮南半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 181 项，安
+ 徽，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-181
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-182@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:六安马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 182 项，安
+ 徽，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-182
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-183@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:泉州石狮半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n路越（上海）体育发展有限公司\n开始
+ 报名 2026-11-18 10:00:00+08:00\n报名截止 2026-12-10 18:00:00+08:00\n
+ 发枪 2027-01-02 07:30:00+08:00\n超额抽签，规程要求 12 月 15
+  日 18:00 前公布结果。\n2027 年全国马拉松赛事名录第 183
+  项，福建，半程。计划赛期以组委会后续公告为准。\nht
+ tps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-183
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-188@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:光泽半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 188 项，福
+ 建，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-188
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-189@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:泰宁半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 189 项，福
+ 建，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-189
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-191@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:漳州·华安土楼半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 191 项，福
+ 建，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-191
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-192@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:福建永定土楼半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 192 项，福
+ 建，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-192
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-193@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:仙游马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 193 项，福
+ 建，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-193
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-195@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:厦门海沧半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 195 项，福
+ 建，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-195
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-196@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:泉州晋江马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 196 项，福
+ 建，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-196
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-197@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:武夷山马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 197 项，福
+ 建，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-197
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-198@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:宁德马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 198 项，福
+ 建，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-198
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-199@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271219
+DTEND;VALUE=DATE:20271220
+SUMMARY:厦门环东半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 199 项，福
+ 建，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-199
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-2@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:北京国际长跑节-北京半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 2 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-2
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-200@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:福州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 200 项，福
+ 建，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-200
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-201@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:吉安青原山半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 201 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-201
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-202@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:宜春半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 202 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-202
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-203@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:南昌鄱阳湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 203 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-203
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-204@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:九江马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 204 项，江
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-204
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-205@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:鹰潭龙虎山马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2027-01-01 09:00:00+08:00\n发枪 2027-
+ 04-11 07:30:00+08:00\n名录原计划 3 月 28 日，报名页列 4 月 11
+  日，待官方复核。\n2027 年全国马拉松赛事名录第 205 项
+ ，江西，全程/半程。计划赛期以组委会后续公告为准。\
+ nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-205
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-206@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:江西永修半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 206 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-206
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-207@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:遂川半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 207 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-207
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-208@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:萍乡武功山半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 208 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-208
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-209@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:于都半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 209 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-209
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-21@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:天津东丽湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 21 项，天
+ 津，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-21
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-210@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:大觉山半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 210 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-210
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-211@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270516
+SUMMARY:铜鼓县半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 211 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-211
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-218@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:南昌赣江半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 218 项，江
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-218
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-219@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:南昌马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 219 项，江
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-219
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-22@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:蓟州半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 22 项，天
+ 津，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-22
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-220@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:赣州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 220 项，江
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-220
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-221@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:济宁马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n济宁惠民体育\n开始报名 2026-12-16 10:00:00
+ +08:00\n报名截止 2027-02-23 10:00:00+08:00\n发枪 2027-03-21 07:30:00
+ +08:00\n名录仅列 3 月，报名页已细化至 3 月 21 日。额满
+ 即止。\n2027 年全国马拉松赛事名录第 221 项，山东，全
+ 程/半程。计划赛期以组委会后续公告为准。\nhttps://www.th
+ epaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-221
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-228@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:青岛马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 228 项，山
+ 东，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-228
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-247@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:安阳马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 247 项，河
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-247
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-252@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:郑州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 252 项，河
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-252
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-253@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:汤阴半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 253 项，河
+ 南，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-253
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-255@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:远安半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 255 项，湖
+ 北，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-255
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-256@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:荆州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 256 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-256
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-258@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:咸宁马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 258 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-258
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-259@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:仙桃马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 259 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-259
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-260@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:鄂州梁子湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 260 项，湖
+ 北，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-260
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-261@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:十堰马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 261 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-261
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-262@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:潜江返湾湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 262 项，湖
+ 北，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-262
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-263@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:巴东野三关半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 263 项，湖
+ 北，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-263
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-264@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:襄阳马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 264 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-264
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-265@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:宜都半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 265 项，湖
+ 北，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-265
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-266@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:宜昌马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 266 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-266
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-267@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:洪湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 267 项，湖
+ 北，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-267
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-270@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:黄冈半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 270 项，湖
+ 北，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-270
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-271@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:孝感马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 271 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-271
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-272@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:荆门半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 272 项，湖
+ 北，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-272
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-273@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:随州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 273 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-273
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-274@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:黄石马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 274 项，湖
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-274
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-28@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:石家庄马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 28 项，河
+ 北，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-28
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-284@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:长沙马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 284 项，湖
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-284
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-289@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:郴州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 289 项，湖
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-289
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-290@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:常德柳叶湖马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 290 项，湖
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-290
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-291@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:橘子洲红色半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 291 项，湖
+ 南，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-291
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-292@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:粤港澳大湾区女子半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n广州双鱼体育文化发展有限公司、广东
+ 新中体育集团有限公司\n开始报名 2026-11-02 10:00:00+08:00\n
+ 报名截止 2026-11-22 18:00:00+08:00\n抽签 2026-12-01 10:00:00+08:00\n
+ 发枪 2027-01-01 07:30:00+08:00\n广州增城，设女子个人组和双
+ 人闺蜜组，预报名缴费后抽签。\n2027 年全国马拉松赛事
+ 名录第 292 项，广东，半程。计划赛期以组委会后续公告
+ 为准。\nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-292
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-293@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270103
+DTEND;VALUE=DATE:20270104
+SUMMARY:顺德容桂马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n广东新中体育集团有限公司\n开始报名 2
+ 026-09-08 14:00:00+08:00\n报名截止 2026-09-30 18:00:00+08:00\n抽签 2
+ 026-10-12 10:00:00+08:00\n发枪 2027-01-03 07:00:00+08:00\n首轮缴费
+ 至 10 月 16 日 18:00，10 月 20 日 10:00 公布二次抽签，缴费
+ 至 10 月 26 日 18:00。\n2027 年全国马拉松赛事名录第 293 项
+ ，广东，全程/半程。计划赛期以组委会后续公告为准。\
+ nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-293
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-295@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:佛山马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-22 14:00:00+08:00\n报名截止
+  2027-01-05 23:59:00+08:00\n发枪 2027-02-28 07:00:00+08:00\n超额抽签
+ ，公布时间另行通知。\n2027 年全国马拉松赛事名录第 295
+  项，广东，全程/半程。计划赛期以组委会后续公告为准
+ 。\nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-295
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-296@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:清远马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 296 项，广
+ 东，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-296
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-297@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:中山（三乡）半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 297 项，广
+ 东，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-297
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-298@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:连南半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 298 项，广
+ 东，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-298
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-3@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:北京城市副中心马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 3 项，北
+ 京，全程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-3
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-302@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:中山翠亨新区半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 302 项，广
+ 东，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-302
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-303@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:肇庆马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 303 项，广
+ 东，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-303
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-304@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:阳江海陵岛马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 304 项，广
+ 东，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-304
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-318@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271212
+DTEND;VALUE=DATE:20271213
+SUMMARY:丹霞山马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 318 项，广
+ 东，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-318
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-319@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:黄埔马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 319 项，广
+ 东，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-319
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-320@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:横琴马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 320 项，广
+ 东，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-320
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-321@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:南宁半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 321 项，广
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-321
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-323@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:武宣半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 323 项，广
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-323
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-327@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:三江半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 327 项，广
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-327
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-334@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:罗城半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 334 项，广
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-334
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-335@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:富川半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 335 项，广
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-335
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-336@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:桂林马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 336 项，广
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-336
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-337@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:防城港马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 337 项，广
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-337
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-341@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:南宁马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 341 项，广
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-341
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-350@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:重庆铜梁马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-07\n报名截止 2027-01-24\n
+ 发枪 2027-02-28 08:00:00+08:00\n先报先得，额满即止。\n2027 年
+ 全国马拉松赛事名录第 350 项，重庆，全程/半程。计划
+ 赛期以组委会后续公告为准。\nhttps://www.thepaper.cn/newsDetai
+ l_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-350
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-351@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:重庆垫江马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 351 项，重
+ 庆，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-351
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-352@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:大渡口半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 352 项，重
+ 庆，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-352
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-353@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:重庆荣昌半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 353 项，重
+ 庆，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-353
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-354@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:重庆沙坪坝半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 354 项，重
+ 庆，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-354
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-355@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:重庆女子半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 355 项，重
+ 庆，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-355
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-357@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:大足龙水湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 357 项，重
+ 庆，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-357
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-358@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:重庆开州汉丰湖马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 358 项，重
+ 庆，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-358
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-359@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271024
+DTEND;VALUE=DATE:20271025
+SUMMARY:重庆潼南滨江田园半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 359 项，重
+ 庆，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-359
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-362@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271114
+DTEND;VALUE=DATE:20271115
+SUMMARY:重庆长寿湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 362 项，重
+ 庆，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-362
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-363@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:璧山马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 363 项，重
+ 庆，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-363
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-365@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:重庆忠县马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 365 项，重
+ 庆，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-365
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-366@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270118
+SUMMARY:攀枝花·盐边半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n盐边文旅投资集团有限公司\n开始报名 2
+ 026-12-08 10:00:00+08:00\n报名截止 2026-12-18 18:00:00+08:00\n发枪 2
+ 027-01-17 08:30:00+08:00\n不抽签，额满即止。\n2027 年全国马
+ 拉松赛事名录第 366 项，四川，半程。计划赛期以组委会
+ 后续公告为准。\nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-366
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-367@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:眉山仁寿半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n博捷体育\n开始报名 2026-11-18 14:00:00+08:00
+ \n报名截止 2026-12-20 22:00:00+08:00\n抽签 2027-01-01 14:00:00+08:00
+ \n发枪 2027-02-28 08:30:00+08:00\n中签和候补缴费至 1 月 3 日 2
+ 2:00，1 月 6 日 14:00 公布候补。\n2027 年全国马拉松赛事名
+ 录第 367 项，四川，半程。计划赛期以组委会后续公告为
+ 准。\nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-367
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-368@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:江油马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-25 10:00:00+08:00\n报名截止
+  2027-01-24 14:00:00+08:00\n抽签 2027-01-29 14:00:00+08:00\n发枪 2027-
+ 02-28 07:30:00+08:00\n超额抽签。\n2027 年全国马拉松赛事名录
+ 第 368 项，四川，全程/半程。计划赛期以组委会后续公
+ 告为准。\nhttps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-368
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-370@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:宜宾马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-29 10:00:00+08:00\n报名截止
+  2027-02-04 18:00:00+08:00\n宜宾长江首城马拉松，全马与半马
+ 共 16000 人。\n2027 年全国马拉松赛事名录第 370 项，四川
+ ，全程/半程。计划赛期以组委会后续公告为准。\nhttps://
+ www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-370
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-371@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:自贡恐龙半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-31 10:00:00+08:00\n半程项目
+ ，计划 6800 人。\n2027 年全国马拉松赛事名录第 371 项，
+ 四川，半程。计划赛期以组委会后续公告为准。\nhttps://w
+ ww.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-371
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-372@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+SUMMARY:汉源湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 372 项，四
+ 川，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-372
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-373@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:成都世遗马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 373 项，四
+ 川，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-373
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-374@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:乐山犍为茉莉之乡半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 374 项，四
+ 川，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-374
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-375@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:广元半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 375 项，四
+ 川，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-375
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-38@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:稷山半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 38 项，山
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-38
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-384@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271010
+DTEND;VALUE=DATE:20271011
+SUMMARY:资阳安岳半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 384 项，四
+ 川，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-384
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-385@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:眉山东坡马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 385 项，四
+ 川，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-385
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-386@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271031
+DTEND;VALUE=DATE:20271101
+SUMMARY:成都马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 386 项，四
+ 川，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-386
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-394@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271226
+DTEND;VALUE=DATE:20271227
+SUMMARY:雅安雨城半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 394 项，四
+ 川，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-394
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-395@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:万峰林马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 395 项，贵
+ 州，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-395
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-396@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:贵阳贵安樱花半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 396 项，贵
+ 州，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-396
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-397@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:贵州·仁怀马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 397 项，贵
+ 州，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-397
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-398@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:贵州·习水半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 398 项，贵
+ 州，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-398
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-399@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270502
+DTEND;VALUE=DATE:20270503
+SUMMARY:黔西半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 399 项，贵
+ 州，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-399
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-4@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:北京亦庄半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 4 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-4
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-40@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:阳泉娘子关半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 40 项，山
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-40
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-400@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:安顺马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 400 项，贵
+ 州，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-400
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-401@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:贵阳马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 401 项，贵
+ 州，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-401
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-402@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:贵州·镇宁黄果树半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 402 项，贵
+ 州，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-402
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-404@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270822
+DTEND;VALUE=DATE:20270823
+SUMMARY:威宁半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 404 项，贵
+ 州，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-404
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-409@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:贵州铜仁·梵净山马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 409 项，贵
+ 州，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-409
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-410@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:中缅瑞丽—木姐跨国半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-11-25 10:00:00+08:00\n报名截止
+  2026-12-21 00:00:00+08:00\n抽签 2026-12-22 16:00:00+08:00\n发枪 2027-
+ 01-02 09:00:00+08:00\n报名截止为 12 月 20 日 24:00，未中签原
+ 路退款。\n2027 年全国马拉松赛事名录第 410 项，云南，
+ 半程。计划赛期以组委会后续公告为准。\nhttps://www.thepap
+ er.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-410
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-411@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:普洱思茅马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n博捷体育\n开始报名 2026-09-10 14:00:00+08:00
+ \n报名截止 2026-11-30 22:00:00+08:00\n抽签 2026-12-08 14:00:00+08:00
+ \n发枪 2027-01-10 08:00:00+08:00\n抽签后可在官网查询并选号
+ 。\n2027 年全国马拉松赛事名录第 411 项，云南，全程/半
+ 程。计划赛期以组委会后续公告为准。\nhttps://www.thepaper.
+ cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-411
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-412@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:曲靖罗平花海马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 412 项，云
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-412
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-413@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:昆明半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 413 项，云
+ 南，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-413
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-414@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:石屏异龙湖马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 414 项，云
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-414
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-415@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:澜沧江-湄公河合作大理马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 415 项，云
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-415
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-416@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:弥勒半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 416 项，云
+ 南，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-416
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-417@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:普洱墨江半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 417 项，云
+ 南，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-417
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-418@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:楚雄马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 418 项，云
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-418
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-419@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+SUMMARY:鹤庆半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 419 项，云
+ 南，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-419
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-420@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:大理小河淌水半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 420 项，云
+ 南，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-420
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-421@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+SUMMARY:玉溪马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 421 项，云
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-421
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-422@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:玉溪抚仙湖半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 422 项，云
+ 南，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-422
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-423@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:腾冲马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 423 项，云
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-423
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-424@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:上合昆明马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 424 项，云
+ 南，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-424
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-428@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:富平半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-17 10:00:00+08:00\n报名截止
+  2026-12-31 17:00:00+08:00\n预计 1 月中旬公布抽签结果。\n2027
+  年全国马拉松赛事名录第 428 项，陕西，半程。计划赛
+ 期以组委会后续公告为准。\nhttps://www.thepaper.cn/newsDetail_f
+ orward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-428
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-430@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:杨凌农科城马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 430 项，陕
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-430
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-431@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:镇安马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 431 项，陕
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-431
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-435@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:榆林马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 435 项，陕
+ 西，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-435
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-441@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+SUMMARY:华阴半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 441 项，陕
+ 西，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-441
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-443@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:刘家峡半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 443 项，甘
+ 肃，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-443
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-444@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:兰州马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 444 项，甘
+ 肃，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-444
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-445@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:天水半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 445 项，甘
+ 肃，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-445
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-446@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:临夏马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 446 项，甘
+ 肃，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-446
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-447@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:临泽马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 447 项，甘
+ 肃，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-447
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-448@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:嘉峪关长城马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 448 项，甘
+ 肃，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-448
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-450@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270718
+DTEND;VALUE=DATE:20270719
+SUMMARY:甘南临潭（冶力关）半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 450 项，甘
+ 肃，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-450
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-451@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:甘南夏河半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 451 项，甘
+ 肃，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-451
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-452@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270808
+DTEND;VALUE=DATE:20270809
+SUMMARY:白银平川半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 452 项，甘
+ 粛，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-452
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-453@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:兰州新区半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 453 项，甘
+ 肃，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-453
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-454@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:金昌半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 454 项，甘
+ 肃，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-454
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-455@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:敦煌半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 455 项，甘
+ 肃，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-455
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-456@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:张掖黑河半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 456 项，甘
+ 肃，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-456
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-457@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270627
+DTEND;VALUE=DATE:20270628
+SUMMARY:西宁半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 457 项，青
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-457
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-459@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:宁夏贺兰山东麓半程马拉松路跑双季赛（花季赛）
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 459 项，宁
+ 夏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-459
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-461@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:宁夏中卫半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 461 项，宁
+ 夏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-461
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-466@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270912
+DTEND;VALUE=DATE:20270913
+SUMMARY:宁夏贺兰山东麓半程马拉松路跑双季赛（金秋赛）
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 466 项，宁
+ 夏，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-466
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-479@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:可克达拉半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 479 项，新
+ 疆兵团，半程。计划赛期以组委会后续公告为准。\nhttps:
+ //www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-479
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-481@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270926
+DTEND;VALUE=DATE:20270927
+SUMMARY:图木舒克半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 481 项，淅
+ 疆兵团，半程。计划赛期以组委会后续公告为准。\nhttps:
+ //www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-481
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-5@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:密云马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 5 项，北
+ 京，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-5
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-50@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270613
+DTEND;VALUE=DATE:20270614
+SUMMARY:乌兰察布马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 50 项，内
+ 蒙古，全程/半程。计划赛期以组委会后续公告为准。\nht
+ tps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-50
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-56@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270905
+DTEND;VALUE=DATE:20270906
+SUMMARY:包头马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 56 项，内
+ 蒙古，全程/半程。计划赛期以组委会后续公告为准。\nht
+ tps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-56
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-57@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:大连马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 57 项，辽
+ 宁，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-57
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-6@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270425
+DTEND;VALUE=DATE:20270426
+SUMMARY:北京石景山永定河半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 6 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-6
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-68@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270919
+DTEND;VALUE=DATE:20270920
+SUMMARY:大连长兴岛半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 68 项，辽
+ 宁，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-68
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-7@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:北京大兴半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 7 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-7
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-70@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+SUMMARY:吉林市马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 70 项，吉
+ 林，全程/半程。计划赛期以组委会后续公告为准。\nhttps
+ ://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-70
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-75@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270530
+DTEND;VALUE=DATE:20270531
+SUMMARY:宝清马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 75 项，黑
+ 龙江，全程/半程。计划赛期以组委会后续公告为准。\nht
+ tps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-75
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-78@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:黑河马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 78 项，黑
+ 龙江，全程/半程。计划赛期以组委会后续公告为准。\nht
+ tps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-78
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-8@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+SUMMARY:平谷桃花半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 8 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-8
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-81@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:哈尔滨马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 81 项，黑
+ 龙江，全程/半程。计划赛期以组委会后续公告为准。\nht
+ tps://www.thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-81
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-83@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270102
+SUMMARY:上海嘉定半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 83 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-83
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-84@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:上海苏州河半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 84 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-84
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-85@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:上海女子半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 85 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-85
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-86@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:上海半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 86 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-86
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-87@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:上海长江半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 87 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-87
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-88@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:上海湾区半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 88 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-88
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-89@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:上海黄浦半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 89 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-89
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-9@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270516
+DTEND;VALUE=DATE:20270517
+SUMMARY:延庆半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 9 项，北
+ 京，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-9
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-90@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270411
+DTEND;VALUE=DATE:20270412
+SUMMARY:上海佘山半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 90 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-90
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-91@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270418
+DTEND;VALUE=DATE:20270419
+SUMMARY:上海马桥半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 91 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-91
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-93@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271121
+DTEND;VALUE=DATE:20271122
+SUMMARY:青浦新城半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 93 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-93
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-94@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271128
+DTEND;VALUE=DATE:20271129
+SUMMARY:奉贤海湾森林半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 94 项，上
+ 海，半程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-94
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-95@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:上海马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n2027 年全国马拉松赛事名录第 95 项，上
+ 海，全程。计划赛期以组委会后续公告为准。\nhttps://www.
+ thepaper.cn/newsDetail_forward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-95
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-96@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270228
+DTEND;VALUE=DATE:20270301
+SUMMARY:南京仙林半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n南京善跑\n开始报名 2026-12-02 10:00:00+08:00
+ \n报名截止 2026-12-18 18:00:00+08:00\n抽签 2026-12-28 10:00:00+08:00
+ \n发枪 2027-02-28 08:00:00+08:00\n首轮中签及参加二轮抽签均
+ 须在 1 月 3 日 18:00 前缴费，1 月 5 日公布二轮结果。\n202
+ 7 年全国马拉松赛事名录第 96 项，江苏，半程。计划赛
+ 期以组委会后续公告为准。\nhttps://www.thepaper.cn/newsDetail_f
+ orward_34745532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-96
+END:VEVENT
+BEGIN:VEVENT
+UID:caa-2027-99@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270307
+DTEND;VALUE=DATE:20270308
+SUMMARY:南京溧水半程马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-18 18:00:00+08:00\n报名截止
+  2027-01-15 18:00:00+08:00\n抽签 2027-01-20 18:00:00+08:00\n发枪 2027-
+ 03-07 08:00:00+08:00\n预缴费，未中签原路退款。\n2027 年全国
+ 马拉松赛事名录第 99 项，江苏，半程。计划赛期以组委
+ 会后续公告为准。\nhttps://www.thepaper.cn/newsDetail_forward_34745
+ 532
+URL:https://zfw.github.io/Stride-Races/#caa-2027-99
+END:VEVENT
+BEGIN:VEVENT
+UID:chongqing-27@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:重庆马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n重马体育\n开始报名 2026-09-02\n报名截止
+  2026-09-13\n抽签 2026-10-13\n2027重马定于1月10日举办。\nhttps:
+ //www.cq.gov.cn/zjcq/ydjs/tyss/202609/t20260901_16017283.html
+URL:https://zfw.github.io/Stride-Races/#chongqing-27
+END:VEVENT
+BEGIN:VEVENT
+UID:maoming-27@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:茂名马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n双鱼文体、乐跑客\n发枪 2027-01-10 07:30:00
+ +08:00\n原 11 月 30 日截止，后延期。经审核合格即获名额
+ ，延期阶段先到先得。\n电白区中国第一滩，报名已截止
+ 。\nhttps://www.maoming.gov.cn/zwgk/zwhd/content/post_1664879.html
+URL:https://zfw.github.io/Stride-Races/#maoming-27
+END:VEVENT
+BEGIN:VEVENT
+UID:wh-27@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+SUMMARY:武汉马拉松 · 全马及半马
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n武汉汉马体育\n开始报名 2026-12-14 14:00:00
+ +08:00\n报名截止 2026-12-25 14:00:00+08:00\n发枪 2027-03-21 07:30:00
+ +08:00\n预计 2027 年 1 月中旬公布中签结果，视缴费情况安
+ 排二次抽签。\n7:30 起跑。沿江大道三阳路口出发，半马
+ 终点为书卷路，全马终点为青山江滩。\nhttps://www.wuhan.gov
+ .cn/sy/whyw/202612/t20261214_2893727.shtml
+URL:https://zfw.github.io/Stride-Races/#wh-27
+END:VEVENT
+BEGIN:VEVENT
+UID:wuhu-27@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270328
+DTEND;VALUE=DATE:20270329
+SUMMARY:芜湖马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-12-18 10:00:00+08:00\n报名截止
+  2027-01-22 16:00:00+08:00\n发枪 2027-03-28 07:30:00+08:00\n波动大众
+ 马拉松运营商为报名渠道之一。先抽签后缴费，结果时
+ 间待确认。\n湾沚区，报名至1月22日16时，先抽签后缴费
+ ，有候补。\nhttps://www.wuhu.gov.cn/xwzx/zwyw/41451487.html
+URL:https://zfw.github.io/Stride-Races/#wuhu-27
+END:VEVENT
+BEGIN:VEVENT
+UID:wx-27@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270314
+DTEND;VALUE=DATE:20270315
+SUMMARY:无锡马拉松 · 全马及半马
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n汇跑赛事\n开始报名 2026-12-08 10:00:00+08:00
+ \n报名截止 2026-12-31 17:00:00+08:00\n抽签 2027-01-12\n中签缴费
+ 至 1 月 17 日 17:00。\n预报名截止时间为 2026 年 12 月 31 日
+  17:00，请在官方页面核对成绩资格及抽签缴费安排。\nhtt
+ ps://www.wuximarathon.com/page/KeAJ9w3DgOygDqnE1o28.html
+URL:https://zfw.github.io/Stride-Races/#wx-27
+END:VEVENT
+BEGIN:VEVENT
+UID:xm-27@zfw.github.io
+DTSTAMP:20261229T021800Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270111
+SUMMARY:厦门马拉松
+TRANSP:TRANSPARENT
+DESCRIPTION:马拉松\n开始报名 2026-09-23 10:00:00+08:00\n报名截止
+  2026-10-14 18:00:00+08:00\n抽签 2026-10-22 10:00:00+08:00\n发枪 2027-
+ 01-10 07:00:00+08:00\n文广体育等渠道。中签缴费至 10 月 25
+  日 18:00。\n全马组计划 7:00 从厦门国际会展中心开跑。
+ 领物、分区和交通变化请核对赛事官网。\nhttps://m.xm.bendi
+ bao.com/news/97442.shtm
+URL:https://zfw.github.io/Stride-Races/#xm-27
+END:VEVENT
+END:VCALENDAR

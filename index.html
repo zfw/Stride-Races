@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="zh-Hans">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f2f7f7">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>行迹 · 越野跑与马拉松赛事日历</title>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="site.css">
+<script defer src="site.js"></script>
+<header><div class="wrap nav">
+  <a class="brand" href="./"><img src="mark.svg" width="38" height="38" alt="">行迹</a>
+  <span>赛事日历</span>
+  <button class="primary" id="subscribe"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 10h18m-9 3v6m-3-3h6"/></svg>订阅日历</button>
+</div></header>
+<main class="wrap">
+  <section class="filters">
+    <div class="tabs" id="kinds"><button aria-pressed="true">全部</button><button>越野跑</button><button>马拉松</button></div>
+    <label class="search"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><input type="search" placeholder="搜索赛事、城市或运营方" aria-label="搜索全部赛事" id="query"></label>
+    <select id="org" aria-label="运营方"><option value="">全部运营方</option></select>
+    <select id="distance" aria-label="距离"><option value="">全部距离</option><option>20 km 以下</option><option>20 – 49 km</option><option>50 – 99 km</option><option>100 km 以上</option></select>
+    <select id="state" aria-label="报名状态"><option value="">全部状态</option></select>
+  </section>
+  <div class="board">
+    <aside>
+      <section class="calendar">
+        <div class="ridge">
+          <div class="month"><button id="prev" aria-label="上个月">‹</button><select id="year" aria-label="年份"></select><select id="month" aria-label="月份"></select><button id="next" aria-label="下个月">›</button></div>
+          <div id="monthCount"></div>
+        </div>
+        <div id="grid" class="grid"></div>
+        <div class="legend"><span>越野跑</span><span>马拉松</span><button id="today">本月</button></div>
+      </section>
+      <div class="scopes"><button id="all">全部日期</button><button id="pending">日期待定</button><button id="reset">重置筛选</button></div>
+      <p id="checked"></p>
+    </aside>
+    <section class="results">
+      <div class="heading"><h1 id="heading">赛事列表</h1><span id="count" aria-live="polite"></span><button id="whole">查看整月</button></div>
+      <div id="races">正在读取公开赛历…</div>
+    </section>
+  </div>
+  <footer>赛期、报名及强制装备以当届组委会通知为准。<a href="https://github.com/zfw/Stride-Races">GitHub</a> · <a href="api/races.json">公开数据</a></footer>
+</main>
+<dialog id="modal"><button id="close" aria-label="关闭">×</button><article id="body"></article></dialog>
+</html>
