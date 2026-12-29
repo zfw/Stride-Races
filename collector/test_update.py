@@ -39,6 +39,15 @@ class CalendarTests(unittest.TestCase):
         self.collect(dict(ROAD, race_date="2027-02-05"))
         self.assertEqual(first["day"], "2027-02-03")
 
+    def test_corrections_keep_editorial_details(self):
+        self.collect(ROAD)
+        first = self.feed["items"][0]
+        first["detail"] = "组委会确认过的起点"
+        self.collect(dict(ROAD, name="2027 青山春季马拉松", venue="体育场"))
+        self.assertEqual(first["race"], "2027 青山春季马拉松")
+        self.assertEqual(first["detail"], "组委会确认过的起点")
+        self.assertEqual(len(self.feed["items"]), 1)
+
     def test_alias_and_official(self):
         self.collect(ROAD)
         first = self.feed["items"][0]

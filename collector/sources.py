@@ -15,7 +15,7 @@ FEEDS = {
 }
 ROAD = {"全程": ("全程马拉松", 42.195), "半程": ("半程马拉松", 21.0975), "10公里": ("10公里", 10)}
 SKIP = re.compile(r"急救培训|培训班|训练课程|酒店套餐|酒店套票|住宿套餐|酒店预订|旅行套餐|旅游套餐|名额转让|赛事摄影|装备预售")
-UNSAFE = re.compile(r"[\x00-\x1f<>@\\]|://|(?<!\d)1[3-9]\d{9}(?!\d)|\b(?:cookie|token|password)\b", re.I)
+UNSAFE = re.compile(r"[\x00-\x1f<>@\\]|://|(?<!\d)1[3-9]\d{9}(?!\d)|iCloud|dotRunID|cookie|token|password|密钥|身份证|/Users/", re.I)
 
 
 def digest(obj):

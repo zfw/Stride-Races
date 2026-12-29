@@ -51,6 +51,9 @@ def reconcile(item, row, previous):
     def transferable(field, old):
         return own and previous.get(field) == digest(old)
 
+    for field in ("race", "detail"):
+        if transferable(field, item[field]):
+            item[field] = row[field]
     if not timing.get("start") and not any(g.get("start") for g in item.get("groups", [])):
         if transferable("day", item["day"]) or (not dates(item["day"]) and item["day"][:7] == row["day"][:7]):
             item["day"] = row["day"]
@@ -68,7 +71,7 @@ def reconcile(item, row, previous):
 
 
 def record(row, keys):
-    tracked = {k: digest(row[k]) for k in ("day", "groups") if k in row}
+    tracked = {k: digest(row[k]) for k in ("day", "groups", "race", "detail") if k in row}
     tracked.update({k: digest(v) for k, v in row.get("timing", {}).items()})
     return dict(keys=keys, sig=digest(row), previous=tracked)
 
@@ -92,6 +95,7 @@ def apply(feed, state, kind, data, today):
         keys = last.get("keys") or candidates(events, row)
         check(set(keys) <= events.keys(), "missing event key")
         if last.get("sig") == digest(row):
+            known[token] = record(row, keys)
             continue
         if not keys:
             key = "race-" + row["day"][:4] + "-" + token[:16]
