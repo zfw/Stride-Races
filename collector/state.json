@@ -1,6 +1,6 @@
 {
   "road": {
-    "count": 319,
+    "count": 321,
     "records": {
       "00a52c750bb8662791786463": {
         "keys": [
@@ -2848,6 +2848,19 @@
         },
         "sig": "17e5dd21906b8c5d8953c67b"
       },
+      "b557415e08844cd4cfc6e01e": {
+        "keys": [
+          "race-2027-b557415e08844cd4"
+        ],
+        "previous": {
+          "close": "bbda9180a598851428b8c271",
+          "day": "0bddb1d999f0a56711c48c76",
+          "detail": "53afeef46bddd44cf1be12d8",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "215178a957f3ff7f7fc0ba1b"
+        },
+        "sig": "ffcaa5b64b82840cbd0aa36e"
+      },
       "b5b2908663097da5e7657e42": {
         "keys": [
           "road-2027-76116"
@@ -3161,12 +3174,14 @@
           "caa-2027-375"
         ],
         "previous": {
+          "close": "4694f5b037a6006bc1a8c2f9",
           "day": "c985f5b58b2c1c3094b7b9fb",
           "detail": "da44370a37c23d88c50ad718",
           "groups": "1fde25a4bc9a4dfc94f51b72",
+          "note": "a97026916aed32cfb3e623d9",
           "race": "b67a8e09c2321755f117f26c"
         },
-        "sig": "6a83b9633badaea10e40c642"
+        "sig": "86b542ba12431d49c106f5f4"
       },
       "cc4e57d947c20c6c7b84f4b5": {
         "keys": [
@@ -3386,12 +3401,14 @@
           "caa-2027-371"
         ],
         "previous": {
+          "close": "1c9b58356a485fc7d8c7e357",
           "day": "8b6fb02ab95d766646053ea5",
           "detail": "c5a5d6dbfc400ee5e32b168a",
           "groups": "1fde25a4bc9a4dfc94f51b72",
+          "note": "a97026916aed32cfb3e623d9",
           "race": "aa49c4f2e666ae56332f4366"
         },
-        "sig": "d287eb57e94a510f417d333c"
+        "sig": "af99eb2254a8ff39b9d64cad"
       },
       "d81303d1af1a909415748dae": {
         "keys": [
@@ -3466,6 +3483,20 @@
           "race": "7c3999966024a79b1286782d"
         },
         "sig": "77b3aaaf5ae1b4186defdace"
+      },
+      "db00b229aebc8bd6051c876c": {
+        "keys": [
+          "race-2027-db00b229aebc8bd6"
+        ],
+        "previous": {
+          "close": "82e52215e20721d7ba16a09e",
+          "day": "d221c5e90ca9792976346967",
+          "detail": "2988928987c284fb2783461d",
+          "groups": "88ede2ec52f1742e2d58f705",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "fa037f96a3079474d0b513e8"
+        },
+        "sig": "2063dfc9f3d5e334f53436dc"
       },
       "db0c46f05ab5cbb82d6fa8a0": {
         "keys": [
@@ -4005,8 +4036,22 @@
     }
   },
   "trail": {
-    "count": 1419,
+    "count": 1422,
     "records": {
+      "01c4469e5b61a6f140de1a74": {
+        "keys": [
+          "race-2027-01c4469e5b61a6f1"
+        ],
+        "previous": {
+          "close": "9edf5d8678eb0f86d4e12f59",
+          "day": "9b073ef17f00199e1a8c56b2",
+          "detail": "5fa79687de0bd4834ef9068a",
+          "groups": "262cd320dc83267e435bfd1c",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "906942e0d9986a948e02a46f"
+        },
+        "sig": "ff1de8ccc7aad79509754fa7"
+      },
       "02c3c0e71d2ed61381057414": {
         "keys": [
           "trail-2027-a2d9744ae77a"
@@ -4206,6 +4251,18 @@
         },
         "sig": "ca16c8ccd5988a03052fa504"
       },
+      "13416603f51efc1f3732d95e": {
+        "keys": [
+          "race-2027-13416603f51efc1f"
+        ],
+        "previous": {
+          "day": "c9f9a1810c44a378eb194eb6",
+          "detail": "36d13b55246eefc785fd50e7",
+          "groups": "a1b20430491d8075a9b5786c",
+          "race": "5873a7db5999c2da60b57d3a"
+        },
+        "sig": "2be4d6db7048503ee7a5962d"
+      },
       "14d2755d332cd98a3f184c22": {
         "keys": [
           "z-2027-90821"
@@ -4326,14 +4383,14 @@
           "z-2027-28156"
         ],
         "previous": {
-          "close": "31a7b81ee247af339b376e5c",
+          "close": "0905a64a3fa1603de8e35e87",
           "day": "82e52215e20721d7ba16a09e",
           "detail": "68c2a5e8badeacaa6313c526",
           "groups": "a5cf5da404b3d5ee67754def",
           "note": "a97026916aed32cfb3e623d9",
           "race": "0968b4e82bc62967cf3648a3"
         },
-        "sig": "f0f7feed51463974443fcc26"
+        "sig": "ab5c21d872eca0f2f28bf979"
       },
       "3082bcd17cbfc09bbf3decf9": {
         "keys": [
@@ -5060,11 +5117,11 @@
         ],
         "previous": {
           "day": "c3315fe016aa96344e14e4ee",
-          "detail": "b0801d9eced51d651757da2b",
+          "detail": "954e7820038a93649b48a99b",
           "groups": "2f648d843cb48c861475768c",
           "race": "8fa0f046bf7d78df6acde334"
         },
-        "sig": "c44fb1769a6edcf1423234b5"
+        "sig": "55025a2e8e54fbe902feed1c"
       },
       "717455af25ba79e6d43b5faf": {
         "keys": [
@@ -5489,26 +5546,28 @@
           "z-2027-30036"
         ],
         "previous": {
-          "close": "31a7b81ee247af339b376e5c",
+          "close": "bcc86fc28e924b94cd6811e2",
           "day": "82e52215e20721d7ba16a09e",
           "detail": "4404d7e14076c2bac100d2d7",
           "groups": "b5282135521800c1014f901f",
           "note": "a97026916aed32cfb3e623d9",
           "race": "0c6c89e1fbedf774d247d42c"
         },
-        "sig": "38d3a076ea6a7f400053db23"
+        "sig": "489e863f40e022d64802bb93"
       },
       "98f5ab4e49b26e82ab8fc613": {
         "keys": [
           "z-2027-86671"
         ],
         "previous": {
+          "close": "d17d1aa13c604f49f11c446d",
           "day": "3f5ba8372cb6b79dc1c10f13",
           "detail": "9cee81e45eb3f2a9f8eba839",
           "groups": "3f477a002d1c3bcd23698094",
+          "note": "a97026916aed32cfb3e623d9",
           "race": "eab03aca48dcd4532f7d3bbc"
         },
-        "sig": "bec8e79bfdc3a4d5df75b768"
+        "sig": "be017de74fc2d99bfc7f7a04"
       },
       "9a8d06d2265b7619169ec673": {
         "keys": [
@@ -5898,12 +5957,14 @@
           "z-2027-46637"
         ],
         "previous": {
+          "close": "ddedb3115b4e427caf7d7bf7",
           "day": "f2d4dba171ea9dff1008e8ee",
           "detail": "06da8560f84fb4e104dd3af3",
           "groups": "d37b36a1c5eb1d7b9e9e3820",
+          "note": "a97026916aed32cfb3e623d9",
           "race": "17bd099ec626ba5905c4352d"
         },
-        "sig": "bb665a45c3f847fbe71cfeec"
+        "sig": "713b6e8b0b68cfe9e3254a64"
       },
       "c1651f81c7536a7659bf8adc": {
         "keys": [
@@ -5993,6 +6054,20 @@
           "race": "ea639c156d09b969bc1e8c01"
         },
         "sig": "1a74a17915b4db810cc8f34c"
+      },
+      "c8982b875db43f79ebaad0af": {
+        "keys": [
+          "race-2027-c8982b875db43f79"
+        ],
+        "previous": {
+          "close": "d3aec2dd22c6c406f125fd70",
+          "day": "76ad06b55d5b721383ffc76f",
+          "detail": "116ecc40d948b2ae1c63f71b",
+          "groups": "84566e67797524386dd4d4f7",
+          "note": "a97026916aed32cfb3e623d9",
+          "race": "2a2f8a949c4ee7dc2869a1a6"
+        },
+        "sig": "2646cfc41b8297171df9da59"
       },
       "ce6e6193b933fb99b8a1b817": {
         "keys": [
